@@ -1,4 +1,40 @@
-# LiveBlip
+# Leonida Side Quests
+
+A personal GTA VI side-quest tracker: where to find the best guns and vehicles in Leonida, and how far along I am.
+It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. Everything LiveBlip does still works, described below.
+
+**Live:** https://jeanclawd.github.io/gtavi-map/
+
+## What the fork adds
+
+- **Side quests panel** (the checklist button, bottom right): a progress bar plus a to-do list of guns and vehicles
+  to go and get. Tap a quest to fly to it on the map.
+- Two layers, **Quests: guns** and **Quests: vehicles**, with bigger, ringed markers.
+- `data/quests.json` holds the quests. It uses the same schema as `data/points.json`, plus a `done` flag:
+  - `"done": true` is logged progress. Everyone who opens the page sees it as done.
+  - A tick added in the page stays in that browser only, like LiveBlip's found-tracking.
+- `scripts/check_points.py` checks both files.
+
+### Quest log
+
+| Quest | Where | Kind | Done |
+|---|---|---|---|
+| Legendary suppressed sniper (Black Eagle Impo…) | Black Eagle warehouse, near Balsero | gun | ☐ |
+| Suppressed AR with a gold wrap (La Polilla Negra VF-…) + $20,000 safe | Hideout, Watson Bay | gun | ☐ |
+| Army truck you can register | Same hideout, Watson Bay | vehicle | ☐ |
+| Chrome suppressed SMG (Chromium W-10) | Gang house, La Perle | gun | ☐ |
+| Gold Lamborghini Urus, no tracker | Same house, La Perle | vehicle | ☐ |
+| Legendary suppressed SMG "Little Friend" (Scarface car drives by 12–1 pm) | Hotel, Ocean Beach | gun | ☐ |
+| Suppressed SMG with a camo wrap | Iron & Oak Ammu-Nation, Stockyard | gun | ☐ |
+
+Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
+(2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
+approach as `scripts/mapshots.py`. The Iron & Oak pin lands within 10 px of LiveBlip's own Ammu-Nation marker. The
+Watson Bay frame didn't match, so those two quests sit at the area label.
+
+---
+
+## Upstream: LiveBlip
 
 An unofficial, interactive map of Leonida in GTA VI, live at https://liveblip.com. Runs in the browser on desktop and mobile.
 

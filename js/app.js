@@ -8,6 +8,9 @@
   var PLACE_ZOOM = { county: 1, town: 2.5, area: 3, place: 3.25, nature: 2.25, island: 2.75 };
   // Layers for data/points.json. Order here is the order in the layer list.
   var CATS = {
+    // Fork: my own side-quest to-do list (data/quests.json). `done` there is the public progress log.
+    quest_gun: { label: 'Quests: guns', quest: true, icon: '<path d="M2 7h18v4h-6.5c-.6 0-1 .4-1.2 1l-.6 2H8.5L7 19H3l1.5-8H2z"/>' },
+    quest_ride: { label: 'Quests: vehicles', quest: true, icon: '<path d="M5 11l1.6-4.2A2 2 0 018.5 5.5h7a2 2 0 011.9 1.3L19 11h1a1 1 0 011 1v5h-2v2h-3v-2H8v2H5v-2H3v-5a1 1 0 011-1zm2.200 0h9.600l-1.100-3.300a.5.5 0 00-.5-.3H8.800a.5.5 0 00-.5.300zM6.500 13a1.300 1.300 0 100 2.600 1.300 1.300 0 000-2.600zm11 0a1.300 1.300 0 100 2.600 1.300 1.300 0 000-2.600z"/>' },
     mission: { label: 'Hidden missions', glyph: '!' },
     money: { label: 'Money', glyph: '$' },
     easter_egg: { label: 'Easter eggs', glyph: '*' },
@@ -213,20 +216,22 @@
     ]);
   }
   function makeIcon(pt) {
-    var cat = CATS[pt.category], size = cat.svc ? 24 : 28;
-    var d = el('div', isFound(pt) ? '\u2713' : cat.icon ? null : cat.glyph, 'pt' + (cat.svc ? ' svc' : '') + (pt.status === 'confirmed' ? '' : ' unconfirmed') + (isFound(pt) ? ' found' : '') + (pt.sel ? ' sel' : ''));
-    if (cat.icon && !isFound(pt)) d.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + cat.icon + '</svg>';
+    var cat = CATS[pt.category], size = cat.svc ? 24 : cat.quest ? 32 : 28;
+    var d = el('div', isFound(pt) ? '\u2713' : cat.icon ? null : cat.glyph, 'pt' + (cat.svc ? ' svc' : '') + (cat.quest ? ' quest' : pt.status === 'confirmed' ? '' : ' unconfirmed') + (isFound(pt) ? ' found' : '') + (pt.sel ? ' sel' : ''));
+    if (cat.icon && !isFound(pt)) d.innerHTML = '<svg width="' + (cat.quest ? 18 : 15) + '" height="' + (cat.quest ? 18 : 15) + '" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + cat.icon + '</svg>';
     d.style.background = 'var(--c-' + pt.category + ')';
     return L.divIcon({ className: '', html: d.outerHTML, iconSize: [size, size], iconAnchor: [size / 2, size / 2] });
   }
   function setSel(pt, on) { pt.sel = on; if (pt.marker) pt.marker.setIcon(makeIcon(pt)); }
   // Progress: which points this player has ticked off. Kept in this browser only.
   var found = prefs.get('found', {}), hideFound = prefs.get('hideFound', false);
-  function isFound(pt) { return !!found[pt.id]; }
+  function isFound(pt) { return !!pt.done || !!found[pt.id]; }
   function toggleFound(pt) {
+    if (pt.done) return;                  // logged as done in data/quests.json
     if (found[pt.id]) delete found[pt.id]; else found[pt.id] = 1;
     prefs.set('found', found);
-    pt.marker.setIcon(makeIcon(pt)); applyLayers(); renderLayers(); showPoint(pt, false);
+    pt.marker.setIcon(makeIcon(pt)); applyLayers(); renderLayers(); renderQuests();
+    if (current && current.item === pt) showPoint(pt, false);
   }
   // Each point has its own link (#id) so it can be shared.
   function setHash(id) { try { history.replaceState(null, '', id ? '#' + id : location.pathname + location.search); } catch (e) {} }
@@ -245,6 +250,7 @@
     setSel(pt, true); applyLayers(); setHash(pt.id);
     var badges = el('div', null, 'badges');
     badges.appendChild(el('span', CATS[pt.category].label, 'badge cat'));
+    if (CATS[pt.category].quest) badges.appendChild(isFound(pt) ? el('span', 'Done', 'badge ok') : el('span', 'To do', 'badge todo'));
     badges.appendChild(pt.status === 'confirmed' ? el('span', 'Confirmed', 'badge ok') : el('span', 'Unconfirmed', 'badge warn'));
     var src = null;
     if (pt.source && /^https:\/\//.test(pt.source.url || '')) {
@@ -257,6 +263,8 @@
       pt.precision === 'map' ? el('p', 'Position taken from the in-game map.', 'note') : null,
       rows([['Grid', gridRef(pt)], distRow(pt), src ? ['Source', src] : null])
     ], [
+      pt.done ? ['Done \u2713 (logged)', function () {}] :
+      CATS[pt.category].quest ? [isFound(pt) ? 'Done \u2713 (undo)' : 'Mark as done', function () { toggleFound(pt); }, !isFound(pt)] :
       [isFound(pt) ? 'Found \u2713 (undo)' : 'Mark as found', function () { toggleFound(pt); }, !isFound(pt)],
       ['Copy link', function () { copyLink(pt, this); }]
     ].concat(posAction()));
@@ -328,8 +336,42 @@
       pt.marker = L.marker(ll(pt.x, pt.y), { title: pt.title, alt: pt.title, icon: makeIcon(pt) });
       pt.marker.on('click', function () { showPoint(pt, false); });
     });
-    if (points.length) { $('layers-btn').hidden = false; applyLayers(); renderLayers(); openFromHash(); }
+    if (points.length) { $('layers-btn').hidden = false; applyLayers(); renderLayers(); renderQuests(); openFromHash(); }
+    if (!location.hash && !prefs.get('questsSeen', false) && window.innerWidth > 560) { togglePanel('quests'); prefs.set('questsSeen', true); }
   }
+
+  // ---- Side quests: my to-do list from data/quests.json with a progress bar ----
+  function renderQuests() {
+    var box = $('quests'); box.textContent = '';
+    var qs = points.filter(function (pt) { return CATS[pt.category].quest; });
+    var done = qs.filter(isFound).length;
+    box.appendChild(el('h3', 'Side quests'));
+    var bar = el('div', null, 'bar'), fill = el('i'); fill.style.width = (qs.length ? 100 * done / qs.length : 0) + '%'; bar.appendChild(fill);
+    box.appendChild(bar);
+    box.appendChild(el('p', done + ' of ' + qs.length + ' done', 'status' + (done && done === qs.length ? ' ok' : '')));
+    Object.keys(CATS).filter(function (c) { return CATS[c].quest; }).forEach(function (c) {
+      var inCat = qs.filter(function (pt) { return pt.category === c; });
+      if (!inCat.length) return;
+      box.appendChild(el('h4', CATS[c].label.replace('Quests: ', '')));
+      var ul = el('ul');
+      inCat.sort(function (a, b) { return isFound(a) - isFound(b); }).forEach(function (pt) {
+        var li = el('li', null, isFound(pt) ? 'done' : ''), cb = el('input'); cb.type = 'checkbox'; cb.checked = isFound(pt); cb.disabled = !!pt.done;
+        cb.setAttribute('aria-label', 'Done: ' + pt.title); cb.onchange = function () { toggleFound(pt); };
+        var b = el('button', pt.title, 'go'); b.type = 'button';
+        b.appendChild(el('span', (pt.place || placeNear(pt)) + ' \u00b7 ' + gridRef(pt), 'sub'));
+        b.onclick = function () { if (window.innerWidth <= 560) togglePanel(null); showPoint(pt, true); };
+        li.appendChild(cb); li.appendChild(b); ul.appendChild(li);
+      });
+      box.appendChild(ul);
+    });
+    box.appendChild(el('p', 'Ticks you add here stay in this browser. Logged progress lives in data/quests.json.', 'note'));
+  }
+  function placeNear(p) {
+    var best = null, bd = 1e9;
+    places.forEach(function (q) { if (q.type !== 'area' && q.type !== 'town' && q.type !== 'place') return; var d = Math.hypot(q.x - p.x, q.y - p.y); if (d < bd) { bd = d; best = q; } });
+    return best ? best.name : '';
+  }
+  $('quests-btn').onclick = function () { togglePanel('quests'); };
 
   // ---- Search over place names and layer points ----
   var q = $('q'), results = $('results'), hits = [], active = 0;
@@ -497,7 +539,7 @@
     box.appendChild(el('p', 'Positions are sent only between your linked devices and are not stored.', 'note'));
   }
   function togglePanel(id) {
-    ['layers', 'link'].forEach(function (k) {
+    ['quests', 'layers', 'link'].forEach(function (k) {
       var open = k === id && $(k).hidden;
       $(k).hidden = !open; $(k + '-btn').setAttribute('aria-expanded', String(open));
     });
@@ -520,6 +562,6 @@
   })();
   function getJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }); }
   getJSON('data/places.json').then(function (d) { places = d; }).catch(function () { places = []; })
-    .then(function () { return getJSON('data/points.json'); })
-    .then(addPoints).catch(function () {});
+    .then(function () { return Promise.all([getJSON('data/quests.json').catch(function () { return []; }), getJSON('data/points.json')]); })
+    .then(function (d) { addPoints(d[0].concat(d[1])); }).catch(function () {});
 })();

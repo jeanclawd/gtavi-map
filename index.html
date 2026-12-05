@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LiveBlip</title>
-<meta name="description" content="LiveBlip is an unofficial interactive map of Leonida in GTA VI: search places and find hidden missions, money and easter eggs, each with a source.">
+<title>Leonida Side Quests</title>
+<meta name="description" content="A GTA VI side-quest tracker: where to find the best guns and vehicles in Leonida, and how far along I am. Fork of LiveBlip.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap">
@@ -28,12 +28,16 @@
       <div id="readout">
         <div id="scale"><span id="scale-txt"></span><i id="scale-bar"></i></div>
         <div id="grid" class="panel" title="Grid square on the official map"><span>Grid</span> <b id="grid-ref">–</b></div>
-        <div id="credit">LiveBlip is an unofficial fan map. Not affiliated with Rockstar Games or Take-Two. Map image © Rockstar Games.</div>
+        <div id="credit">Leonida Side Quests, a fork of <a href="https://github.com/eeebuilds/gtavimap" target="_blank" rel="noopener">LiveBlip</a>. Unofficial fan map. Not affiliated with Rockstar Games or Take-Two. Map image © Rockstar Games.</div>
       </div>
       <div id="controls">
+        <section id="quests" class="panel" hidden aria-label="Side quests"></section>
         <section id="layers" class="panel" hidden aria-label="Layers"></section>
         <section id="link" class="panel" hidden aria-label="Link devices"></section>
         <div class="panel stack">
+          <button id="quests-btn" type="button" aria-label="Side quests" title="Side quests" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6.5h9M11 12.5h9M11 18.5h9"/></svg>
+          </button>
           <button id="layers-btn" type="button" aria-label="Layers" title="Layers" aria-expanded="false" hidden>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
           </button>

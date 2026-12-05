@@ -13,6 +13,8 @@
   --warn: #a15c00;
   --shadow: 0 6px 22px rgba(4, 40, 52, .28);
   /* Marker colours per layer; the same in both themes because they sit on the map image, not on the chrome. */
+  --c-quest_gun: #1b1b1f;
+  --c-quest_ride: #3b3f9e;
   --c-mission: #6d3fd6;
   --c-money: #b97f00;
   --c-easter_egg: #d9542b;
@@ -129,12 +131,12 @@ svg.leaflet-zoom-animated{will-change:transform}
 #credit { pointer-events: none; color: #fff; font-size: 11px; text-shadow: 0 1px 2px rgba(0, 40, 55, .9); max-width: 46ch; }
 #controls { display: flex; flex-direction: column; gap: 8px; align-items: end; position: relative; }
 /* Panels float above the buttons so opening one does not squeeze the readouts beside them. */
-#layers, #link { position: absolute; right: 0; bottom: calc(100% + 8px); max-height: max(180px, calc(100vh - 350px)); max-height: max(180px, calc(100dvh - 350px)); overflow-y: auto; }
+#quests, #layers, #link { position: absolute; right: 0; bottom: calc(100% + 8px); max-height: max(180px, calc(100vh - 350px)); max-height: max(180px, calc(100dvh - 350px)); overflow-y: auto; }
 #controls .stack { display: flex; flex-direction: column; overflow: hidden; }
 #controls .stack > button { width: 44px; height: 44px; border: 0; background: transparent; color: var(--fg); cursor: pointer; display: grid; place-items: center; }
 #controls .stack > button:hover { background: var(--surface-2); }
 #controls .stack > button + button { border-top: 1px solid var(--line); }
-#locate.on, #link-btn.on, #layers-btn[aria-expanded="true"], #link-btn[aria-expanded="true"] { color: var(--accent); }
+#locate.on, #link-btn.on, #layers-btn[aria-expanded="true"], #quests-btn[aria-expanded="true"], #link-btn[aria-expanded="true"] { color: var(--accent); }
 button:focus-visible, #q:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Layer list */
@@ -175,6 +177,8 @@ button:focus-visible, #q:focus-visible, input:focus-visible { outline: 2px solid
 .pt svg { display: block; }
 .pt.sel { box-shadow: 0 0 0 3px var(--label), 0 0 0 5px #0d2c3a; }
 .pt.unconfirmed { border-style: dashed; }
+.pt.quest { width: 32px; height: 32px; border-width: 3px; box-shadow: 0 0 0 2px var(--accent), 0 2px 8px rgba(0, 0, 0, .5); z-index: 1; }
+.pt.quest.sel { box-shadow: 0 0 0 3px var(--label), 0 0 0 5px #0d2c3a; }
 .pt.found { opacity: .55; font-size: 16px; }
 .pt.found.sel { opacity: 1; }
 
@@ -182,3 +186,23 @@ button:focus-visible, #q:focus-visible, input:focus-visible { outline: 2px solid
   #credit { font-size: 10px; max-width: 38ch; }
   #top { width: 100%; }
 }
+
+/* Fork: side-quest panel */
+#quests { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; width: min(320px, calc(100vw - 32px)); box-sizing: border-box; }
+#quests h3 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 17px; letter-spacing: .06em; text-transform: uppercase; }
+#quests h4 { margin: 6px 0 0; font-family: var(--font-display); font-weight: 600; font-size: 14px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+#quests p { margin: 0; }
+#quests .bar { height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+#quests .bar i { display: block; height: 100%; background: var(--ok); transition: width .3s; }
+#quests .status { font-weight: 600; font-size: 13px; }
+#quests .status.ok { color: var(--ok); }
+#quests .note { color: var(--muted); font-size: 12px; margin-top: 4px; }
+#quests ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+#quests li { display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 8px; padding: 4px 0; }
+#quests li input { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--ok); }
+#quests li .go { all: unset; cursor: pointer; display: flex; flex-direction: column; font-weight: 500; line-height: 1.25; }
+#quests li .go:hover, #quests li .go:focus-visible { color: var(--accent); }
+#quests li .sub { color: var(--muted); font-size: 12px; font-weight: 400; }
+#quests li.done .go { text-decoration: line-through; color: var(--muted); }
+#credit a { color: inherit; }
+.badge.todo { color: var(--accent); }

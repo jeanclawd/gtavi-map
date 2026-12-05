@@ -1,3 +1,13 @@
+# Leonida Side Quests (fork of LiveBlip)
+
+This repo is **jeanclawd/gtavi-map**, a fork of eeebuilds/gtavimap. It is published by **GitHub Pages from `main`**
+(https://jeanclawd.github.io/gtavi-map/), not by Vercel. Report to the owner in English. The fork's own work is the
+side-quest layer: `data/quests.json` (same schema as points + `done`), the `#quests` panel and `quest_*` CATS in
+`js/app.js`. To log progress, set `"done": true` in `data/quests.json` and update the quest-log table in `README.md`.
+The upstream notes below describe LiveBlip; the Vercel, liveblip.com and Swedish-reporting parts don't apply here.
+
+---
+
 # LiveBlip
 
 Unofficial interactive map of Leonida (GTA VI) at https://liveblip.com. A static site: no build step, no server.

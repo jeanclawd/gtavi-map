@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Check data/points.json against the rules in README.md. Exits non-zero on any violation.
+"""Check data/points.json and data/quests.json against the rules in README.md. Exits non-zero on any violation.
 
 Usage: python3 scripts/check_points.py
 """
 import json, sys
 
 CATS = {"mission", "money", "easter_egg", "trivia", "collectible", "shop", "other",
-        "gun_shop", "pay_n_spray", "mod_shop", "garage", "clothing", "tattoo", "hair"}
+        "gun_shop", "pay_n_spray", "mod_shop", "garage", "clothing", "tattoo", "hair",
+        "quest_gun", "quest_ride"}
 W, H = 5378, 7502
 
 places = {p["name"].lower() for p in json.load(open("data/places.json", encoding="utf-8"))}
-points = json.load(open("data/points.json", encoding="utf-8"))
+points = json.load(open("data/points.json", encoding="utf-8")) + json.load(open("data/quests.json", encoding="utf-8"))
 errors, ids = [], set()
 for i, p in enumerate(points):
     tag = f"#{i} {p.get('id', '?')}"

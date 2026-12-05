@@ -1,0 +1,113 @@
+[
+  {
+    "id": "q-black-eagle-sniper",
+    "title": "Legendary suppressed sniper (Black Eagle Impo…)",
+    "category": "quest_gun",
+    "text": "Go into the Black Eagle building, take out the employees in your way, steal the forklift and use it to move the crates. The suppressed sniper sits in a case behind them.",
+    "x": 3066, "y": 3528, "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "Go to this location on the map and head inside the building that says Black Eagle, then take out any of the employees in your way and steal this forklift. Use it to move these crates because behind them is a legendary suppressed sniper",
+      "note": "Position read from the video's in-game map frame (00:09), matched to the official map. Weapon name cut off on screen."
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "q-watson-bay-gold-ar",
+    "title": "Suppressed AR with a gold wrap (La Polilla Negra VF-…)",
+    "category": "quest_gun",
+    "text": "Hideout in Watson Bay (a 'Robbery opportunity': an isolated, guarded house). Go round the back, climb the stairs and take out the guards inside. A safe in the same house holds $20,000.",
+    "place": "Watson Bay",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "The next location is this hideout in Watson Bay so head to the back of the building. Climb up these stairs and take out the guards inside. You'll see a suppressed AR with a gold wrap but also a safe with $20,000",
+      "note": "Automatic transcript heard 'golden rat'; the clip shows a gold-wrapped rifle. Map frame did not match the official map, so the marker shows the area."
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "q-watson-bay-army-truck",
+    "title": "Army truck you can register",
+    "category": "quest_ride",
+    "text": "Parked at the same Watson Bay hideout as the gold suppressed AR. Steal it and register it as yours.",
+    "place": "Watson Bay",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "a safe with $20,000 and an army truck you can register as your[s]"
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "q-la-perle-chrome-smg",
+    "title": "Chrome suppressed SMG (Chromium W-10 SMG)",
+    "category": "quest_gun",
+    "text": "Small house in La Perle: climb round the back and take out the gang inside. The chrome suppressed SMG is in a case on the bed.",
+    "x": 3751, "y": 3410, "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "this small house in La Perle because if you climb around back and take out the gang inside you'll see a chrome suppressed SMG",
+      "note": "Position read from the video's in-game map frame (00:35), matched to the official map."
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "q-la-perle-gold-urus",
+    "title": "Gold Lamborghini Urus, no tracker",
+    "category": "quest_ride",
+    "text": "Parked outside the La Perle gang house (same spot as the chrome SMG). No tracker on it, and it takes a lot of customization.",
+    "x": 3781, "y": 3410, "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "but also a gold Lamborghini Urus you can steal with no tracker on it at all",
+      "note": "Same house as the chrome SMG; marker nudged 30 px east so the two don't overlap."
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "q-ocean-beach-little-friend",
+    "title": "Legendary suppressed SMG \"Little Friend\" (W-10)",
+    "category": "quest_gun",
+    "text": "Hotel in Ocean Beach. Go up the stairs and into the hotel room. Bonus: be there between 12 and 1 pm to see the Scarface easter egg car drive by.",
+    "x": 4757, "y": 3893, "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "If you go to this hotel between 12 and 1pm you'll see a car drive by which is an easter egg from the movie Scarface but if you head up these stairs and into this hotel room you'll see a legendary suppressed SMG called the Little Friend",
+      "note": "Position read from the video's in-game map frame (00:49), matched to the official map."
+    },
+    "added": "2026-12-05"
+  },
+  {
+    "id": "q-iron-oak-camo-smg",
+    "title": "Suppressed SMG with a camo wrap",
+    "category": "quest_gun",
+    "text": "Iron & Oak, the Ammu-Nation store in Stockyard. Head to the back of the store.",
+    "x": 3945, "y": 3350, "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "luko on TikTok",
+      "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
+      "quote": "if you go to this ammunition store and head to the back you'll see another suppressed SMG with the camo wrap",
+      "note": "The video's map frame (01:03) shows the store selected as 'Iron & Oak'; it matches gun store ammu-nation-06 within 10 px."
+    },
+    "added": "2026-12-05"
+  }
+]
