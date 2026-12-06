@@ -17,8 +17,9 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 - **Installable app (PWA)**: `manifest.webmanifest` + `sw.js`, with the GTA VI logo as the app icon (`icons/`, rendered
   from Wikimedia Commons' public-domain SVG; the logo is a Rockstar Games trademark). The app shell, the quest data and
   the zoomed-out tiles are cached on install, so the map opens offline. Tiles you zoom into get cached as you browse
-  (up to 700). Quest data is fetched network-first, so pushed progress shows up straight away. Bump `VERSION` in `sw.js`
-  whenever a precached file changes. To install: Chrome/Android use the *Install app* button in the quests panel;
+  (up to 700). Quest data is fetched network-first, so pushed progress shows up straight away. The deploy workflow
+  (`.github/workflows/pages.yml`) stamps `VERSION` in `sw.js` with the commit ID, so every push is a new app version
+  and installed copies reload themselves. To install: Chrome/Android use the *Install app* button in the quests panel;
   iPhone uses Share → Add to Home Screen.
 
 ### Quest log

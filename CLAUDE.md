@@ -1,6 +1,6 @@
 # Leonida Side Quests (fork of LiveBlip)
 
-This repo is **jeanclawd/gtavi-map**, a fork of eeebuilds/gtavimap. It is published by **GitHub Pages from `main`**
+This repo is **jeanclawd/gtavi-map**, a fork of eeebuilds/gtavimap. It is published by **GitHub Pages via `.github/workflows/pages.yml`** on every push to `main` (the workflow stamps `sw.js` VERSION with the commit ID)
 (https://jeanclawd.github.io/gtavi-map/), not by Vercel. Report to the owner in English. The fork's own work is the
 side-quest layer: `data/quests.json` (same schema as points + `done`), the `#quests` panel and `quest_*` CATS in
 `js/app.js`. To log progress, set `"done": true` in `data/quests.json` and update the quest-log table in `README.md`.
