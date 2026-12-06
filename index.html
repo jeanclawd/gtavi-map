@@ -67,6 +67,17 @@
 <!-- app:end -->
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="js/app.js"></script>
-<script>if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });</script>
+<script>
+if ('serviceWorker' in navigator) {
+  // When a new version of the app takes over (sw.js VERSION bumped), reload once so the page runs the new code.
+  var hadController = !!navigator.serviceWorker.controller, reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function () { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (r) {
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') r.update(); });
+    }).catch(function () {});
+  });
+}
+</script>
 </body>
 </html>

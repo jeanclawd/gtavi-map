@@ -569,7 +569,7 @@
       startLink('guest', q); togglePanel('link');
     } else if (stored && validCode(stored.code) && (stored.role === 'host' || stored.role === 'guest')) startLink(stored.role, stored.code);
   })();
-  function getJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }); }
+  function getJSON(url) { return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }); }
   getJSON('data/places.json').then(function (d) { places = d; }).catch(function () { places = []; })
     .then(function () { return Promise.all([getJSON('data/quests.json').catch(function () { return []; }), getJSON('data/points.json')]); })
     .then(function (d) { addPoints(d[0].concat(d[1])); }).catch(function () {});
