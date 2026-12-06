@@ -3,7 +3,7 @@
 // - data/*.json: network first, so logged quest progress shows up as soon as it is pushed; cache when offline.
 // - Other tiles and fonts: cache first, filled as you browse; the tile cache is capped at TILE_MAX entries.
 // Bump VERSION whenever a precached file changes.
-var VERSION = 'v1';
+var VERSION = 'v2';
 var SHELL = 'shell-' + VERSION, TILES = 'tiles-v1', FONTS = 'fonts-v1', TILE_MAX = 700;
 var PRECACHE = ["./", "index.html", "css/app.css", "js/app.js", "vendor/leaflet/leaflet.js", "manifest.webmanifest", "data/places.json", "data/points.json", "data/quests.json", "icons/icon-192.png", "icons/icon-512.png", "icons/favicon-32.png", "icons/apple-touch-icon.png"];
 var TILE_PRECACHE = ["tiles/0/0_0.jpg", "tiles/1/0_0.jpg", "tiles/1/0_1.jpg", "tiles/1/1_0.jpg", "tiles/1/1_1.jpg", "tiles/2/0_0.jpg", "tiles/2/0_1.jpg", "tiles/2/0_2.jpg", "tiles/2/0_3.jpg", "tiles/2/1_0.jpg", "tiles/2/1_1.jpg", "tiles/2/1_2.jpg", "tiles/2/1_3.jpg", "tiles/2/2_0.jpg", "tiles/2/2_1.jpg", "tiles/2/2_2.jpg", "tiles/2/2_3.jpg", "tiles/surround/bottom.png", "tiles/surround/left.png", "tiles/surround/right.png", "tiles/surround/top.png"];

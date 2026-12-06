@@ -32,11 +32,17 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Gold Lamborghini Urus, no tracker | Same house, La Perle | vehicle | ☐ |
 | Legendary suppressed SMG "Little Friend" (Scarface car drives by 12–1 pm) | Hotel, Ocean Beach | gun | ☐ |
 | Suppressed SMG with a camo wrap | Iron & Oak Ammu-Nation, Stockyard | gun | ☐ |
+| Legendary suppressed pistol (Assassin Nipper .38) | Abandoned boat on an island by Key Lento | gun | ☐ |
+| Legendary suppressed SMG (Scrapper VF5C), safe code 6969 | Compound, west side of Port Gellhorn | gun | ☐ |
+| Legendary suppressed AR (Cockroach Xtreme 556) + GL40 launcher | Garage, Tequesta | gun | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
 approach as `scripts/mapshots.py`. The Iron & Oak pin lands within 10 px of LiveBlip's own Ammu-Nation marker. The
 Watson Bay frame didn't match, so those two quests sit at the area label.
+
+Second batch: [schlayerr on TikTok, "3 legendary suppressed weapons right away"](https://www.tiktok.com/@schlayerr/video/7713700003042135326)
+(2026-11-29). Key Lento and Tequesta were pinned from the map frames; the Port Gellhorn frame is in night colours, so that one shows the area.
 
 ---
 

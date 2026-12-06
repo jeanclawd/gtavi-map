@@ -4,7 +4,9 @@
     "title": "Legendary suppressed sniper (Black Eagle Impo…)",
     "category": "quest_gun",
     "text": "Go into the Black Eagle building, take out the employees in your way, steal the forklift and use it to move the crates. The suppressed sniper sits in a case behind them.",
-    "x": 3066, "y": 3528, "precision": "map",
+    "x": 3066,
+    "y": 3528,
+    "precision": "map",
     "done": false,
     "status": "unconfirmed",
     "source": {
@@ -51,7 +53,9 @@
     "title": "Chrome suppressed SMG (Chromium W-10 SMG)",
     "category": "quest_gun",
     "text": "Small house in La Perle: climb round the back and take out the gang inside. The chrome suppressed SMG is in a case on the bed.",
-    "x": 3751, "y": 3410, "precision": "map",
+    "x": 3751,
+    "y": 3410,
+    "precision": "map",
     "done": false,
     "status": "unconfirmed",
     "source": {
@@ -67,7 +71,9 @@
     "title": "Gold Lamborghini Urus, no tracker",
     "category": "quest_ride",
     "text": "Parked outside the La Perle gang house (same spot as the chrome SMG). No tracker on it, and it takes a lot of customization.",
-    "x": 3781, "y": 3410, "precision": "map",
+    "x": 3781,
+    "y": 3410,
+    "precision": "map",
     "done": false,
     "status": "unconfirmed",
     "source": {
@@ -83,7 +89,9 @@
     "title": "Legendary suppressed SMG \"Little Friend\" (W-10)",
     "category": "quest_gun",
     "text": "Hotel in Ocean Beach. Go up the stairs and into the hotel room. Bonus: be there between 12 and 1 pm to see the Scarface easter egg car drive by.",
-    "x": 4757, "y": 3893, "precision": "map",
+    "x": 4757,
+    "y": 3893,
+    "precision": "map",
     "done": false,
     "status": "unconfirmed",
     "source": {
@@ -99,7 +107,9 @@
     "title": "Suppressed SMG with a camo wrap",
     "category": "quest_gun",
     "text": "Iron & Oak, the Ammu-Nation store in Stockyard. Head to the back of the store.",
-    "x": 3945, "y": 3350, "precision": "map",
+    "x": 3945,
+    "y": 3350,
+    "precision": "map",
     "done": false,
     "status": "unconfirmed",
     "source": {
@@ -109,5 +119,57 @@
       "note": "The video's map frame (01:03) shows the store selected as 'Iron & Oak'; it matches gun store ammu-nation-06 within 10 px."
     },
     "added": "2026-12-05"
+  },
+  {
+    "id": "q-key-lento-assassin-nipper",
+    "title": "Legendary suppressed pistol (Assassin Nipper .38)",
+    "category": "quest_gun",
+    "text": "Take a boat out to the small island by Key Lento (Permit Keys, east of Southwind). Jump inside the abandoned boat and open one of the floorboards. Available right from the start of the game.",
+    "x": 1954,
+    "y": 6566,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7713700003042135326",
+      "quote": "This first location will be here on this island by Key Lentos. Just take a boat out to this island and you'll find this abandoned boat [...] Then you can open up one of the floorboards which is hiding one of the legendary assassin nipper 38 pistols that is suppressed.",
+      "note": "Position read from the video's in-game map frame (00:12), matched to the official map. Name as shown on screen: 'Assassin Nipper .38 Pistol'."
+    },
+    "added": "2026-12-06"
+  },
+  {
+    "id": "q-port-gellhorn-scrapper-smg",
+    "title": "Legendary suppressed SMG (Scrapper VF5C)",
+    "category": "quest_gun",
+    "text": "Long compound on the left (west) side of Port Gellhorn, full of enemies. Take the stairs on the far left of the building, go past the gate door to the top, stay crouched and take the guards out silently. Safe code 6969, plus lots of product. Clear both enemies in the last room; the SMG is in the weapon case at the back.",
+    "place": "Port Gellhorn",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7713700003042135326",
+      "quote": "The second location will be on the left side of Port Gellhorn. You're at this long compound with a ton of enemies. [...] You'll then find this safe in this room which opens up with the code 6969. [...] inside of this weapon case you will find that legendary scrapper VF5C SMG that is suppressed.",
+      "note": "The video's map frame is in night colours and did not match the official map, so the marker shows the area."
+    },
+    "added": "2026-12-06"
+  },
+  {
+    "id": "q-tequesta-cockroach-ar",
+    "title": "Legendary suppressed AR (Cockroach Xtreme 556)",
+    "category": "quest_gun",
+    "text": "Tequesta, bottom side of Vice City. From the parking lot, find the garage door on a building corner that can be broken into. Go through the toilet-paper fort inside. Also there: a GL40 launcher, frag grenades and protein bars.",
+    "x": 3685,
+    "y": 4393,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7713700003042135326",
+      "quote": "The third location will be towards the bottom side of Vice City and to Kesta right here on the map. [...] you'll find this garage door that can be broken into. Inside is a toilet paper fort which when you go through it you'll find that legendary cockroach extreme 556 AR",
+      "note": "Position read from the video's in-game map frame (01:02), matched to the official map. Transcript 'to Kesta' = Tequesta; on-screen name 'Cockroach Xtreme 556 Assault Rifle'."
+    },
+    "added": "2026-12-06"
   }
 ]
