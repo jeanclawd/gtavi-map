@@ -14,6 +14,12 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
   - `"done": true` is logged progress. Everyone who opens the page sees it as done.
   - A tick added in the page stays in that browser only, like LiveBlip's found-tracking.
 - `scripts/check_points.py` checks both files.
+- **Installable app (PWA)**: `manifest.webmanifest` + `sw.js`, with the GTA VI logo as the app icon (`icons/`, rendered
+  from Wikimedia Commons' public-domain SVG; the logo is a Rockstar Games trademark). The app shell, the quest data and
+  the zoomed-out tiles are cached on install, so the map opens offline. Tiles you zoom into get cached as you browse
+  (up to 700). Quest data is fetched network-first, so pushed progress shows up straight away. Bump `VERSION` in `sw.js`
+  whenever a precached file changes. To install: Chrome/Android use the *Install app* button in the quests panel;
+  iPhone uses Share → Add to Home Screen.
 
 ### Quest log
 

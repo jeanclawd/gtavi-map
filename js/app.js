@@ -365,7 +365,16 @@
       box.appendChild(ul);
     });
     box.appendChild(el('p', 'Ticks you add here stay in this browser. Logged progress lives in data/quests.json.', 'note'));
+    if (installPrompt) {
+      var ib = el('button', 'Install app', 'btn primary install'); ib.type = 'button';
+      ib.onclick = function () { var p = installPrompt; installPrompt = null; p.prompt(); p.userChoice.then(renderQuests, renderQuests); };
+      box.appendChild(ib);
+    }
   }
+  // PWA: Chrome/Edge/Android offer installation through this event; Safari uses Share > Add to Home Screen.
+  var installPrompt = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); installPrompt = e; renderQuests(); });
+  window.addEventListener('appinstalled', function () { installPrompt = null; renderQuests(); });
   function placeNear(p) {
     var best = null, bd = 1e9;
     places.forEach(function (q) { if (q.type !== 'area' && q.type !== 'town' && q.type !== 'place') return; var d = Math.hypot(q.x - p.x, q.y - p.y); if (d < bd) { bd = d; best = q; } });
