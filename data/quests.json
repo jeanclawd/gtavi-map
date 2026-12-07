@@ -207,5 +207,40 @@
       "note": "Placed next to the skyscraper pin; the video does not show its exact parking spot on the map."
     },
     "added": "2026-12-07"
+  },
+  {
+    "id": "q-draper-bay-container-vault",
+    "title": "Weapon vault in a yellow container (Duke 556 AR and more)",
+    "category": "quest_gun",
+    "text": "Small island in Draper Bay, west of Port Gellhorn (\"to the left of Kelly County\"). Find the yellow SCOOP shipping container by the water on the east side and open it: inside is a vault wall of weapons you can keep, including a Duke 556 Assault Rifle.",
+    "x": 1072,
+    "y": 2478,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "noviful on TikTok",
+      "url": "https://www.tiktok.com/@noviful/video/7715480550923930902",
+      "quote": "if you go to this location, to this island, to the left of Kelly County, there will be this yellow container, and when you open it, inside will be this crazy vault with weapons what you can keep forever",
+      "note": "Placed by hand: the zoomed map frame (00:05) shows the destination pin in the island's south-east loop, near the east dock. Automatic matching failed on the light day-time map palette. Weapon name as shown on screen: 'Duke 556 Assault Rifle'."
+    },
+    "added": "2026-12-07"
+  },
+  {
+    "id": "q-ambrosia-motel-stoner-pistol",
+    "title": "Full-auto pistol (Stoner K17 MCD) + safe, code 4242",
+    "category": "quest_gun",
+    "text": "Motel in Ambrosia, room 115. Grab the product (weed) and open the safe with code 4242. On the table next to the bed is a Glock-style pistol with a switch that fires insanely fast.",
+    "x": 2990,
+    "y": 2350,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "noviful on TikTok",
+      "url": "https://www.tiktok.com/@noviful/video/7715480550923930902",
+      "quote": "if you also go to this location in Ambrosia and enter the room 115, you can grab this product and then open up the safe with this code. And on the table next to the bed is a Glock with a switch that shoots insanely [rapid]",
+      "note": "Position read from the video's in-game map frames (00:14), matched to the official map; three frames agree within 5 px. Code shown on screen: 4242. Name as shown on screen: 'Stoner K17 MCD Pistol'."
+    },
+    "added": "2026-12-07"
   }
 ]

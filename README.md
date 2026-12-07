@@ -38,6 +38,8 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Legendary suppressed AR (Cockroach Xtreme 556) + GL40 launcher | Garage, Tequesta | gun | ☐ |
 | Legendary sniper, fully kitted and suppressed (UFO easter egg at midnight) | Skyscraper roof, Washington Island | gun | ☐ |
 | Free gold Lamborghini | Outside the same skyscraper | vehicle | ☐ |
+| Weapon vault in a yellow container (Duke 556 AR and more) | Island in Draper Bay, west of Port Gellhorn | gun | ☐ |
+| Full-auto pistol (Stoner K17 MCD), safe code 4242 | Motel room 115, Ambrosia | gun | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -49,6 +51,9 @@ Second batch: [schlayerr on TikTok, "3 legendary suppressed weapons right away"]
 
 Third batch: [noviful on TikTok, "FREE Legendary Sniper in GTA 6"](https://www.tiktok.com/@noviful/video/7715901565697150230)
 (2026-12-05). The skyscraper was pinned from the map frames showing its destination pin; the Lambo sits next to it.
+
+Fourth batch: [noviful on TikTok, "Legendary Weapons Locations"](https://www.tiktok.com/@noviful/video/7715480550923930902)
+(2026-12-04). Ambrosia was pinned from the map frames; the island frame uses the day-time palette and did not match, so that pin was placed by hand from the island's shape.
 
 ---
 
