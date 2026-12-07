@@ -171,5 +171,41 @@
       "note": "Position read from the video's in-game map frame (01:02), matched to the official map. Transcript 'to Kesta' = Tequesta; on-screen name 'Cockroach Xtreme 556 Assault Rifle'."
     },
     "added": "2026-12-06"
+  },
+  {
+    "id": "q-washington-skyscraper-sniper",
+    "title": "Legendary sniper, fully kitted and suppressed",
+    "category": "quest_gun",
+    "text": "Skyscraper on Washington Island (the tall tower with the red light strip). Take the elevator to the roof; on the front side there is a chalk outline and a phone showing someone abducted by aliens, and the sniper on the ground. Setup from the same clip: at midnight, go to the top of the nearby parking garage, watch a man in his car get sniped, then look up at the skyscraper to see a UFO vanish.",
+    "x": 4654,
+    "y": 3121,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "noviful on TikTok",
+      "url": "https://www.tiktok.com/@noviful/video/7715901565697150230",
+      "quote": "if you head over to the skyscraper, which is this one on the map. Take the elevator to the roof and on the front side you will see this chalk line and a phone that shows this person that was abducted by aliens. And on the ground will be the best legendary sniper in the game, which is fully kitted and suppressed",
+      "note": "Position read from the video's in-game map frames (00:14-00:16, destination pin), matched to the official map; two frames agree within 11 px. The parking garage from the UFO setup is about 90 px west (frames 00:03-00:04)."
+    },
+    "added": "2026-12-07"
+  },
+  {
+    "id": "q-washington-skyscraper-gold-lambo",
+    "title": "Free gold Lamborghini",
+    "category": "quest_ride",
+    "text": "Parked outside the same Washington Island skyscraper as the legendary sniper.",
+    "x": 4684,
+    "y": 3121,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "noviful on TikTok",
+      "url": "https://www.tiktok.com/@noviful/video/7715901565697150230",
+      "quote": "Oh, and there is also this free golden Lambo outside the skyscraper",
+      "note": "Placed next to the skyscraper pin; the video does not show its exact parking spot on the map."
+    },
+    "added": "2026-12-07"
   }
 ]
