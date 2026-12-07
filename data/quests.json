@@ -242,5 +242,23 @@
       "note": "Position read from the video's in-game map frames (00:14), matched to the official map; three frames agree within 5 px. Code shown on screen: 4242. Name as shown on screen: 'Stoner K17 MCD Pistol'."
     },
     "added": "2026-12-07"
+  },
+  {
+    "id": "q-ambrosia-bulletproof-hellcat",
+    "title": "Bulletproof Hellcat (Bravado Gauntlet Hellfire)",
+    "category": "quest_ride",
+    "text": "Gang house in the middle of Ambrosia, right next to the Pay 'n' Spray. Suppressed gun and mask on: shoot the guy out back, break open the back door, clear the guards inside. The car is parked inside; also loot a short-barrel shotgun (Final Chapter Shortstraw), cash and a safe. Drive it to the Pay 'n' Spray next door and register it for $8,500 (comes with nitrous), then max it out at Capri Classic. A bulletproof car like GTA V's armored Karuma.",
+    "x": 2998,
+    "y": 2525,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "8eetris on TikTok",
+      "url": "https://www.tiktok.com/@8eetris/video/7716392596880362765",
+      "quote": "Go to the middle of the map at Ambrosia and mark this little house right here next to the pay n spray. [...] Once you take out the last guard, the car will be sitting right here. [...] When you get there, it will cost $8,500 to register. It comes automatically with Nitrous. After that, mark the Capri Classic on your map, where you can build up the car exactly how you like",
+      "note": "Position read from the video's flat overview map frames (00:08-00:09), matched to the official map; three matches agree within 3 px and the pin sits 35 px from this site's Ambrosia Pay 'n' Spray. Name as shown on screen: 'Bravado Jason's Gauntlet Hellfire'. Transcript 'pain spray' = Pay 'n' Spray."
+    },
+    "added": "2026-12-07"
   }
 ]
