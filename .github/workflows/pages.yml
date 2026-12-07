@@ -14,11 +14,10 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
+  # Upload and deploy run as two jobs (GitHub's template layout): deploying in the same job as the upload
+  # often failed with "No artifacts named github-pages were found", as the artifact wasn't visible yet.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Stamp the app version
@@ -30,5 +29,12 @@ jobs:
           mkdir _site
           cp -r index.html manifest.webmanifest sw.js .nojekyll css js data icons tiles vendor _site/
       - uses: actions/upload-pages-artifact@v3
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
