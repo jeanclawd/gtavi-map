@@ -15,6 +15,7 @@
   /* Marker colours per layer; the same in both themes because they sit on the map image, not on the chrome. */
   --c-quest_gun: #1b1b1f;
   --c-quest_ride: #3b3f9e;
+  --c-quest_loot: #a3306b;
   --c-mission: #6d3fd6;
   --c-money: #b97f00;
   --c-easter_egg: #d9542b;

@@ -257,8 +257,111 @@
       "name": "8eetris on TikTok",
       "url": "https://www.tiktok.com/@8eetris/video/7716392596880362765",
       "quote": "Go to the middle of the map at Ambrosia and mark this little house right here next to the pay n spray. [...] Once you take out the last guard, the car will be sitting right here. [...] When you get there, it will cost $8,500 to register. It comes automatically with Nitrous. After that, mark the Capri Classic on your map, where you can build up the car exactly how you like",
-      "note": "Position read from the video's flat overview map frames (00:08-00:09), matched to the official map; three matches agree within 3 px and the pin sits 35 px from this site's Ambrosia Pay 'n' Spray. Name as shown on screen: 'Bravado Jason's Gauntlet Hellfire'. Transcript 'pain spray' = Pay 'n' Spray."
+      "note": "Position read from the video's flat overview map frames (00:08-00:09), matched to the official map; three matches agree within 3 px and the pin sits 35 px from this site's Ambrosia Pay 'n' Spray. Name as shown on screen: 'Bravado Jason's Gauntlet Hellfire'. Transcript 'pain spray' = Pay 'n' Spray. Same car in gta6blackout's video (https://www.tiktok.com/@gta6blackout/video/7716611216772304159): 'Bravado Devil's Rope Gauntlet' in a biker warehouse near the Ambrosia Pay 'n' Spray, register for $8,500."
     },
     "added": "2026-12-07"
+  },
+  {
+    "id": "q-capri-mansion-bng-watch",
+    "title": "BNG Ark Royal watch (emerald dial) + gold baseball card",
+    "category": "quest_loot",
+    "text": "Mansion on Capri's western peninsula. Go in, up the stairs, into the bedroom: jewelry on the dresser and the BNG Ark Royal watch (emerald green dial) on the night table. Down the hallway, a gold Franklin Turner baseball card on a table.",
+    "x": 1300,
+    "y": 3930,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "nahvwz on TikTok",
+      "url": "https://www.tiktok.com/@nahvwz/video/7715675911202311454",
+      "quote": "You're gonna start out by going to Capri at this location on the map. [...] walk in the door, go up the stairs, go into this bedroom, and on the dresser, there's gonna be jewelry. But then when you come over to the night table, you're gonna find the B&G Ark Royal Assure. This one's got a beautiful emerald green dial. But then if you walk down this hallway, on this table, you're gonna find a baseball card, and this one's a gold card",
+      "note": "Placed by hand: the map frame (00:09) is in the night palette, which does not auto-match; the destination pin sits on the south side of the peninsula, near where it joins the town. Watch name is the transcript's 'B&G Ark Royal Assure', unverified."
+    },
+    "added": "2026-12-11"
+  },
+  {
+    "id": "q-capri-poodle-porsche",
+    "title": "Pet poodle, Batman-style card + champagne gold Porsche",
+    "category": "quest_loot",
+    "text": "A couple of houses down the same street (near the cul-de-sac). Go to the back of the house and pet the pink poodle: it follows you everywhere. A $10,000 'Ratface' collectible card is on top of the doghouse. Behind the garage at the front, push the cart away from the door and use the snap gun to get in: a champagne gold Porsche is inside.",
+    "x": 1255,
+    "y": 3905,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "nahvwz on TikTok",
+      "url": "https://www.tiktok.com/@nahvwz/video/7715675911202311454",
+      "quote": "You're gonna head a couple houses down the street, to this location, and you pull up, you're gonna go straight to the back of the house. Where you'll find this poodle, and if you go up to it, pet it, it will now follow you around everywhere. [...] if you go on top of the doghouse, you're gonna find another collectible card [...] behind the garage, there's gonna be a cart blocking the door, move the cart out of the way. You can now use your snap gun to get in the door, and inside, you're gonna find this Champagne Gold Porsche",
+      "note": "Placed by hand from the zoomed map frame (00:31): the pin is by the cul-de-sac at the west end of the peninsula road. The card reads 'The Legends of Ratface' on screen."
+    },
+    "added": "2026-12-11"
+  },
+  {
+    "id": "q-bobcat-bight-shipwreck-rolex",
+    "title": "$400K gold Rolex in a shipwreck safe",
+    "category": "quest_loot",
+    "text": "Take the boat behind the poodle house to the island off Bobcat Bight, south of Capri, and go into the abandoned shipwreck. A code is on the wall behind a painting (the video's was 731-997; read your own), then open the safe for the gold Rolex. Flamingos around the wreck with a white beak have product inside.",
+    "x": 1420,
+    "y": 4370,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "nahvwz on TikTok",
+      "url": "https://www.tiktok.com/@nahvwz/video/7715675911202311454",
+      "quote": "We're gonna hop on the boat in the back of this house, and drive yourself over to this island, and right here on the map, you're gonna find an abandoned shipwreck. Go into that shipwreck, and behind this painting, there's gonna be a code on the wall. My code was 731-997, so you can then go up to this safe, and enter whatever code's behind the painting, and inside, you're gonna find the Gold Rolex.",
+      "note": "Placed by hand, rough: the map frame (01:02) is a tilted day-palette view; the island shape (bay on its north-west end, Bobcat Bight's roads to the south-east) points to the long island south of Capri. Treat the pin as the area."
+    },
+    "added": "2026-12-11"
+  },
+  {
+    "id": "q-ambrosia-west-stallion",
+    "title": "Bulletproof 1968 Stallion, garage code 120113",
+    "category": "quest_ride",
+    "text": "A lone house just west of Ambrosia, on the dirt track off the fields. Type 120113 on the garage keypad. Bulletproof, and the engine can't be killed.",
+    "x": 2709,
+    "y": 2542,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "swervykillz2 on TikTok",
+      "url": "https://www.tiktok.com/@swervykillz2/video/7718093048118398221",
+      "quote": "Not only is this car bulletproof, it also has an unkillable engine [...] Go here, just west of Ambrosia, and you'll see a random house. Walk up to the garage's keypad and type the code 120113.",
+      "note": "Placed by hand from the map frame (00:14), lined up on Ambrosia's west edge and the pond south-west of town (two independent estimates within 10 px). The garage scenes in the clip show an 'MC Ambrosia' biker shop sign."
+    },
+    "added": "2026-12-11"
+  },
+  {
+    "id": "q-stockyard-bulletproof-windsor",
+    "title": "Bulletproof gold Windsor convertible",
+    "category": "quest_ride",
+    "text": "Warehouse in Stockyard, right next to Electric Fang Tattoo. Go in by the door at the back, then the door straight ahead: the Windsor is on the right. No tracker, no key cloner needed. Register it at a Pay 'n' Spray for $9,500. Bulletproof (tyres and windows) only with the roof up.",
+    "x": 3890,
+    "y": 3336,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "gta6blackout on TikTok",
+      "url": "https://www.tiktok.com/@gta6blackout/video/7716611216772304159",
+      "quote": "So the first car is the Bourbon Windsor. You can find this car located north of Vice City, right next to Electric Fang Tattoo, located here on the map. Once you get here, the easiest way in is to go to the back of the warehouse where you'll find the door. [...] You can steal this early on as it doesn't have a tracker nor do you need a key cloner. [...] register it for nine and a half thousand. You want to make sure that the roof is up on this car as it is a convertible.",
+      "note": "Position read from the map frame at 00:09 (destination pin), matched to the official map; the Ammu-Nation icon in the same frame lands within 3 px of this site's Iron & Oak marker. Make heard as 'Bourbon'; 'pain spray' = Pay 'n' Spray."
+    },
+    "added": "2026-12-11"
+  },
+  {
+    "id": "q-peacock-estates-supercar",
+    "title": "Supercar with bulletproof wheels + Candy Suxxx bat",
+    "category": "quest_ride",
+    "text": "House near the tip of Peacock Estates, the one with two garages visible from the front gate. Jump the gate and unlock the LEFT garage. Needs a key cloner (Randy's missions) and the ability to register advanced-tracker vehicles. Grab the unique Candy Suxxx bat behind the car. Register for $87,400. Only the wheels are bulletproof, but it drives over spike strips.",
+    "x": 3647,
+    "y": 5077,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "gta6blackout on TikTok",
+      "url": "https://www.tiktok.com/@gta6blackout/video/7716611216772304159",
+      "quote": "you want to head to Peacock Estates to this house located on the map. You'll notice the correct house because when you get here, you'll be able to see the two garages from the front gate. Simply jump the gate and you want to unlock the left garage. To steal this car, you'll have to progress Randy's missions enough as you'll need a key cloner [...] don't forget to pick up the unique baseball bat behind the car. [...] register the vehicle for a whopping eighty seven thousand and four hundred dollars. The only thing bulletproof about this car is the wheels.",
+      "note": "Placed by hand: the map frame (01:15) is in the night palette; the player arrow sits on the eastern Peacock Estates finger, just west of its loop road. Bat name as shown on screen."
+    },
+    "added": "2026-12-11"
   }
 ]

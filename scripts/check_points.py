@@ -7,7 +7,7 @@ import json, sys
 
 CATS = {"mission", "money", "easter_egg", "trivia", "collectible", "shop", "other",
         "gun_shop", "pay_n_spray", "mod_shop", "garage", "clothing", "tattoo", "hair",
-        "quest_gun", "quest_ride"}
+        "quest_gun", "quest_ride", "quest_loot"}
 W, H = 5378, 7502
 
 places = {p["name"].lower() for p in json.load(open("data/places.json", encoding="utf-8"))}

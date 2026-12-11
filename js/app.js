@@ -11,6 +11,7 @@
     // Fork: my own side-quest to-do list (data/quests.json). `done` there is the public progress log.
     quest_gun: { label: 'Quests: guns', quest: true, icon: '<path d="M2 7h18v4h-6.5c-.6 0-1 .4-1.2 1l-.6 2H8.5L7 19H3l1.5-8H2z"/>' },
     quest_ride: { label: 'Quests: vehicles', quest: true, icon: '<path d="M5 11l1.6-4.2A2 2 0 018.5 5.5h7a2 2 0 011.9 1.3L19 11h1a1 1 0 011 1v5h-2v2h-3v-2H8v2H5v-2H3v-5a1 1 0 011-1zm2.200 0h9.600l-1.100-3.300a.5.5 0 00-.5-.3H8.800a.5.5 0 00-.5.300zM6.500 13a1.300 1.300 0 100 2.600 1.300 1.300 0 000-2.600zm11 0a1.300 1.300 0 100 2.600 1.300 1.300 0 000-2.600z"/>' },
+    quest_loot: { label: 'Quests: loot', quest: true, icon: '<path d="M6 3h12l4 6-10 12L2 9zm1.100 2L4.600 8.500h4.200L10.400 5zm5.500 0l1.600 3.500h4.200L16.900 5zM5 10.500l5.400 6.500-2.100-6.500zm5.400 0L12 16l1.600-5.500zm5.300 0l-2.100 6.500 5.400-6.500z"/>' },
     mission: { label: 'Hidden missions', glyph: '!' },
     money: { label: 'Money', glyph: '$' },
     easter_egg: { label: 'Easter eggs', glyph: '*' },

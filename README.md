@@ -41,6 +41,12 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Weapon vault in a yellow container (Duke 556 AR and more) | Island in Draper Bay, west of Port Gellhorn | gun | ☐ |
 | Full-auto pistol (Stoner K17 MCD), safe code 4242 | Motel room 115, Ambrosia | gun | ☐ |
 | Bulletproof Hellcat (Gauntlet Hellfire), register $8,500 at the Pay 'n' Spray next door | Gang house, middle of Ambrosia | vehicle | ☐ |
+| BNG Ark Royal watch (emerald dial) + gold baseball card | Mansion, west peninsula of Capri | loot | ☐ |
+| Pet poodle + 'Ratface' card + champagne gold Porsche (snap gun) | A few houses down, same street, Capri | loot | ☐ |
+| $400K gold Rolex, safe code behind a painting | Shipwreck on the island off Bobcat Bight | loot | ☐ |
+| Bulletproof 1968 Stallion, garage keypad 120113 | Lone house just west of Ambrosia | vehicle | ☐ |
+| Bulletproof gold Windsor convertible (roof up), register $9,500 | Warehouse next to Electric Fang Tattoo, Stockyard | vehicle | ☐ |
+| Supercar with bulletproof wheels + Candy Suxxx bat (key cloner), register $87,400 | Left garage, Peacock Estates | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -58,6 +64,15 @@ Fourth batch: [noviful on TikTok, "Legendary Weapons Locations"](https://www.tik
 
 Fifth batch: [8eetris on TikTok, "How to Get the BULLET PROOF HELLCAT in GTA 6"](https://www.tiktok.com/@8eetris/video/7716392596880362765)
 (2026-12-07). Pinned from the flat overview map frames; it lands next to the Ambrosia Pay 'n' Spray, as the video says.
+
+Sixth batch: [nahvwz on TikTok, "best secret loot spots in GTA 6"](https://www.tiktok.com/@nahvwz/video/7715675911202311454)
+(2026-12-05). Adds the "Quests: loot" layer. All three map frames are in the night or tilted day palettes, so the pins were
+placed by hand from the shapes of the Capri peninsula and the island off Bobcat Bight; the shipwreck pin is rough.
+
+Seventh batch: [swervykillz2 on TikTok, "best free bulletproof car"](https://www.tiktok.com/@swervykillz2/video/7718093048118398221)
+(2026-12-11) and [gta6blackout on TikTok, "3 secret bulletproof cars"](https://www.tiktok.com/@gta6blackout/video/7716611216772304159)
+(2026-12-07). The Stockyard Windsor was matched automatically; the Stallion and Peacock Estates pins were placed by hand.
+gta6blackout's second car is the Ambrosia Hellcat already on the map.
 
 ---
 
