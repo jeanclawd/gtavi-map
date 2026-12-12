@@ -47,6 +47,13 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Bulletproof 1968 Stallion, garage keypad 120113 | Lone house just west of Ambrosia | vehicle | ☐ |
 | Bulletproof gold Windsor convertible (roof up), register $9,500 | Warehouse next to Electric Fang Tattoo, Stockyard | vehicle | ☐ |
 | Supercar with bulletproof wheels + Candy Suxxx bat (key cloner), register $87,400 | Left garage, Peacock Estates | vehicle | ☐ |
+| Jason's 1970 Ganado (garage unlocks too) | Garage, south Hamlet | vehicle | ☐ |
+| Brian's 1922 Pistol | Back of the same garage, Hamlet | gun | ☐ |
+| Arthur Morgan's hat (RDR2) | Garage sale couch, blue house, south Port Gellhorn | loot | ☐ |
+| Dirty Drifter Shotgun | Trunk of a buried blue car, hillside at Bonanza | gun | ☐ |
+| Legendary shotgun (SAN4SAN Gorse 425) | Room 102 kitchen, western Vice City | gun | ☐ |
+| DeLorean, vending machine code 1985 | Abandoned drive-in, Port Gellhorn | vehicle | ☐ |
+| Karin Contender truck (snorkel + tow hook, key cloner) | Fenced site, Gloriana Key | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -73,6 +80,11 @@ Seventh batch: [swervykillz2 on TikTok, "best free bulletproof car"](https://www
 (2026-12-11) and [gta6blackout on TikTok, "3 secret bulletproof cars"](https://www.tiktok.com/@gta6blackout/video/7716611216772304159)
 (2026-12-07). The Stockyard Windsor was matched automatically; the Stallion and Peacock Estates pins were placed by hand.
 gta6blackout's second car is the Ambrosia Hellcat already on the map.
+
+Eighth batch: [jaywayygaming on TikTok, "6 secret legendary item locations"](https://www.tiktok.com/@jaywayygaming/video/7715128724139658527)
+(2026-12-03), [uncovergta on TikTok, "secret DeLorean"](https://www.tiktok.com/@uncovergta/video/7717434675882396942) (2026-12-09)
+and [gta6_fever1 on TikTok, Karin Contender](https://www.tiktok.com/@gta6_fever1/video/7714890977936297246) (2026-12-03).
+All pinned from the map frames. jaywayygaming's Little Friend spot lands within 20 px of the existing Ocean Beach pin.
 
 ---
 

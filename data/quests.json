@@ -98,7 +98,7 @@
       "name": "luko on TikTok",
       "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
       "quote": "If you go to this hotel between 12 and 1pm you'll see a car drive by which is an easter egg from the movie Scarface but if you head up these stairs and into this hotel room you'll see a legendary suppressed SMG called the Little Friend",
-      "note": "Position read from the video's in-game map frame (00:49), matched to the official map."
+      "note": "Position read from the video's in-game map frame (00:49), matched to the official map. Also in jaywayygaming's video (https://www.tiktok.com/@jaywayygaming/video/7715128724139658527), whose map frames match to within 20 px of this pin: go between noon and 4 pm, take the stairs left of Bobby Hurricane's, trigger the Scarface cutscene, then the hotel room opens."
     },
     "added": "2026-12-05"
   },
@@ -363,5 +363,131 @@
       "note": "Placed by hand: the map frame (01:15) is in the night palette; the player arrow sits on the eastern Peacock Estates finger, just west of its loop road. Bat name as shown on screen."
     },
     "added": "2026-12-11"
+  },
+  {
+    "id": "q-hamlet-jason-ganado",
+    "title": "Jason's 1970 Ganado (from the intro)",
+    "category": "quest_ride",
+    "text": "Garage in south Hamlet: open the garage door. The 1970 Ganado is added to your vehicles automatically and the garage it's in is unlocked for you.",
+    "x": 3156,
+    "y": 5340,
+    "precision": "map",
+    "source": {
+      "name": "jaywayygaming on TikTok",
+      "url": "https://www.tiktok.com/@jaywayygaming/video/7715128724139658527",
+      "quote": "Next, go to this location on the map, in the South Hamlet area, and you can open this garage door where you'll find Jason's 1970 guanado from the beginning of the game. It'll automatically be added to your own vehicles, and you'll also unlock the garage that it's in.",
+      "note": "Position read from the map frame at 00:31, matched to the official map (one frame; the zoomed ones did not match). 'guanado' = Ganado."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-hamlet-brians-1922-pistol",
+    "title": "Brian's 1922 Pistol",
+    "category": "quest_gun",
+    "text": "In the back of the same Hamlet garage as Jason's Ganado.",
+    "x": 3186,
+    "y": 5340,
+    "precision": "map",
+    "source": {
+      "name": "jaywayygaming on TikTok",
+      "url": "https://www.tiktok.com/@jaywayygaming/video/7715128724139658527",
+      "quote": "And in the back you'll find Brian's 1922 pistol.",
+      "note": "Same garage as the Ganado; the pin sits next to it. Name as shown on screen."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-port-gellhorn-arthur-morgan-hat",
+    "title": "Arthur Morgan's hat (Red Dead Redemption 2)",
+    "category": "quest_loot",
+    "text": "South Port Gellhorn (Southport): a blue house having a garage sale. The hat is on the couch at the very back.",
+    "x": 1592,
+    "y": 2943,
+    "precision": "map",
+    "source": {
+      "name": "jaywayygaming on TikTok",
+      "url": "https://www.tiktok.com/@jaywayygaming/video/7715128724139658527",
+      "quote": "Next go to this location on the map, in the South Port Gellhorn area, and you'll see a blue house that's having a garage sale. If you go to the couch all the way in the back, you'll find Arthur Morgan's hat from Red Dead Redemption 2.",
+      "note": "Position read from the video's in-game map frames, matched to the official map; three zoom levels agree within a few px."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-bonanza-dirty-drifter-shotgun",
+    "title": "Dirty Drifter Shotgun",
+    "category": "quest_gun",
+    "text": "Far north, at Bonanza in Lummox County: climb up the side of the hill and open the trunk of the half-buried blue car.",
+    "x": 2576,
+    "y": 902,
+    "precision": "map",
+    "source": {
+      "name": "jaywayygaming on TikTok",
+      "url": "https://www.tiktok.com/@jaywayygaming/video/7715128724139658527",
+      "quote": "Next go to this location on the map, on the far north side, climb up the side of the hill, and in the trunk of this blue car you'll find the dirty drifter shotgun.",
+      "note": "Position read from the video's in-game map frames, matched to the official map; three zoom levels agree within a few px."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-vice-city-room-102-shotgun",
+    "title": "Legendary shotgun (SAN4SAN Gorse 425), room 102",
+    "category": "quest_gun",
+    "text": "Western Vice City, near Rockridge: go into the garage, then left down the hallway into room 102 (armed guys inside). The shotgun is in a case in the kitchen.",
+    "x": 3540,
+    "y": 3795,
+    "precision": "map",
+    "source": {
+      "name": "jaywayygaming on TikTok",
+      "url": "https://www.tiktok.com/@jaywayygaming/video/7715128724139658527",
+      "quote": "Next go to this location on the map, in Western Vice City, go into this garage, and then go left down the hallway into Room 102, and in the kitchen you'll find this legendary shotgun.",
+      "note": "Position read from two map frames (01:02-01:03) that agree within 1 px. Weapon name read from the on-screen prompt, partly cut off."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-port-gellhorn-delorean",
+    "title": "Hidden DeLorean (Back to the Future), vending code 1985",
+    "category": "quest_ride",
+    "text": "Abandoned drive-in in Port Gellhorn. Type 1985 on the keypad of the snack vending machine; a nearby blue container unlocks with the DeLorean inside.",
+    "x": 1595,
+    "y": 2454,
+    "precision": "map",
+    "source": {
+      "name": "uncovergta on TikTok",
+      "url": "https://www.tiktok.com/@uncovergta/video/7717434675882396942",
+      "quote": "If you go to this abandoned drive in Port Gellhorn, look for a vending machine selling snacks. Type in the code 1985. Go nearby to a bloke container that will now be unlocked. There's a DeLorean.",
+      "note": "Position read from two map frames (00:04) that agree within 2 px. 'bloke container' = blue container, as the on-screen caption says."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-gloriana-key-contender",
+    "title": "Karin Contender off-road truck (snorkel + tow hook)",
+    "category": "quest_ride",
+    "text": "Restricted, fenced-off site on the west side of Gloriana Key's treatment-plant island. Knock out the workers so they don't call the cops; the truck is in the garage. Key cloner needed. Comes with a snorkel (drives underwater) and a tow hook (rob ATMs). Register at the nearest Pay 'n' Spray, then tune it at Wasteland Off-Road in Port Gellhorn: engine 4, turbo, transmission 3, nitrous, all-terrain lift kit (skip the pre-made elite package).",
+    "x": 4197,
+    "y": 4568,
+    "precision": "map",
+    "source": {
+      "name": "gta6_fever1 on TikTok",
+      "url": "https://www.tiktok.com/@gta6_fever1/video/7714890977936297246",
+      "quote": "This car is called the Karen Contender, which is a stupid name, but you can grab it for yourself here on this island at Glorioniki to the right of Vice City. This location is fenced off and it will be in a restricted area [...] Then inside of this garage is going to be your truck. [...] Now use your clone key to get into the truck and head to the nearest paint spray",
+      "note": "Position read from the zoomed map frames (00:23-00:25), matched to the official map; two frames agree within 2 px. Name as heard ('Karen' = Karin)."
+    },
+    "done": false,
+    "status": "unconfirmed",
+    "added": "2026-12-12"
   }
 ]
