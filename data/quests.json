@@ -506,5 +506,58 @@
       "note": "Placed by hand from the night-palette map frames (00:13-00:15): the destination marker sits just above the park's north edge, west of centre. Rough, within ~30 px."
     },
     "added": "2026-12-12"
+  },
+  {
+    "id": "q-wild-hog-point-dually-truck",
+    "title": "Lifted dually truck (snorkel, drives underwater)",
+    "category": "quest_ride",
+    "text": "Behind a house at the north tip of Wild Hog Point, where the beach meets the Port Gellhorn houses. Jump the fence by the boat on its trailer; the truck is parked under the stilt house. People are around, so sneak. Key cloner needed, standard tracker: register it at any Pay 'n' Spray. Comes fully kitted with a snorkel (drives underwater to lose the cops). At Wasteland Off-Road nearby, add the winch ($1,995, rips out ATMs), the reinforced front bumper and nitrous.",
+    "x": 1415,
+    "y": 2636,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "1deflay on TikTok",
+      "url": "https://www.tiktok.com/@1deflay/video/7715027962223004942",
+      "quote": "you wanna go ahead and make your way to port Gellhorn to this exact location. Once you arrive you will see this house, make your way to this boat and jump over the fence and you will see this lifted dually truck. [...] It does need a key cloner and has a standard tracker, so you just need to bring it to any pain spring and register it [...] make sure to add a winch so you can pull ATMs out of the wall",
+      "note": "Placed by hand from the map frames (00:16-00:19): the SIFT match was unstable, so the pin was positioned against the Wild Hog Airfield runway and the bay island east of it. Rough, within ~30 px. 'pain spring' = Pay 'n' Spray."
+    },
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-grassrivers-m1-garand",
+    "title": "Legendary M1 Garand (behind the grey crate)",
+    "category": "quest_gun",
+    "text": "\"For sale\" warehouse east of Grassrivers, in the river wedge just west of Bluegrass. A grey crate blocks the door: get in the front loader parked nearby, back up to the crate and push it out of the way, then go through the door. The M1 Garand is on the table. The secret weapon room is in the next warehouse to the west.",
+    "x": 2905,
+    "y": 4808,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "oll_ms on TikTok",
+      "url": "https://www.tiktok.com/@oll_ms/video/7718161228970888470",
+      "quote": "Firstly you want to head over to this specific warehouse just to the right of Grass Rivers. When you arrive you'll see this great crate which you need to move out of the way. So you want to jump in this front loader back up to it and move it out of the way. Burst through the door and you'll see this legendary M1 Grand just on the table.",
+      "note": "Position from the map frames (00:24-00:25, 00:38), matched to the official map; two frames agree within 4 px on the selected warehouse. This pin is nudged 30 px east because the video says the locked warehouse is 'just to the left of it'. 'great crate' = grey crate, 'M1 Grand' = M1 Garand."
+    },
+    "added": "2026-12-12"
+  },
+  {
+    "id": "q-grassrivers-unopenable-door-armory",
+    "title": "Secret room behind the \"un-openable\" door (legendary weapons, adrenaline, armor, quad)",
+    "category": "quest_gun",
+    "text": "Warehouse with big blue double doors next to the M1 Garand warehouse, east of Grassrivers. The doors (and a small back door) stay locked. Run up to the doors as Jason, switch straight to Lucia, run her to the door, then run away: the door opens. Inside: scoped MP5, scoped M4A1, one-shot Desert Eagle, rare adrenaline (instant boost to all stats), body armor and the fastest quad bike.",
+    "x": 2875,
+    "y": 4817,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "oll_ms on TikTok",
+      "url": "https://www.tiktok.com/@oll_ms/video/7718161228970888470",
+      "quote": "Then you want to head to the unopenable warehouse just to the left of it. And you'll see these two big blue double doors which you just cannot open. [...] You have to run up to it like this and then you have to switch straight to Lucia. Then run directly to the door with her, then run away and the door will now open.",
+      "note": "Position from the map frames (00:24-00:25, 00:38), matched to the official map; two frames agree within 4 px. Contents as listed in the video's intro."
+    },
+    "added": "2026-12-12"
   }
 ]
