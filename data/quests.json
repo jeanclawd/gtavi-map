@@ -489,5 +489,22 @@
     "done": false,
     "status": "unconfirmed",
     "added": "2026-12-12"
+  },
+  {
+    "id": "q-vice-beach-chameleon-skyline",
+    "title": "Chameleon Nissan Skyline (purple underglow)",
+    "category": "quest_ride",
+    "text": "Parking lot on the north edge of the big park in Vice Beach. Spawns only between midnight and 2 am: sleep at Jason's house until midnight, then take a cab there. No alarm, no key cloner needed, just get in. Colour-shifting paint, purple underglow and (per the video) unlimited nitrous. To keep it, get it repaired at any Pay 'n' Spray, then park it at your safehouse.",
+    "x": 4607,
+    "y": 3618,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "thiz_ohyja on TikTok",
+      "url": "https://www.tiktok.com/@thiz_ohyja/video/7715040456320568607",
+      "quote": "First, you need to come to this location in Vice Beach, exactly at this point I'm showing here on the map [...] This Chameleon Nissan Skyline only spawns at a specific time, between midnight and 2am. [...] Just get straight into the car and no alarm will go off. [...] To keep this Skyline permanently, take it to any paint shop, and get the car repaired.",
+      "note": "Placed by hand from the night-palette map frames (00:13-00:15): the destination marker sits just above the park's north edge, west of centre. Rough, within ~30 px."
+    },
+    "added": "2026-12-12"
   }
 ]

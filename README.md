@@ -54,6 +54,7 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Legendary shotgun (SAN4SAN Gorse 425) | Room 102 kitchen, western Vice City | gun | ☐ |
 | DeLorean, vending machine code 1985 | Abandoned drive-in, Port Gellhorn | vehicle | ☐ |
 | Karin Contender truck (snorkel + tow hook, key cloner) | Fenced site, Gloriana Key | vehicle | ☐ |
+| Chameleon Nissan Skyline (midnight-2 am, no alarm) | Park parking lot, Vice Beach | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -85,6 +86,9 @@ Eighth batch: [jaywayygaming on TikTok, "6 secret legendary item locations"](htt
 (2026-12-03), [uncovergta on TikTok, "secret DeLorean"](https://www.tiktok.com/@uncovergta/video/7717434675882396942) (2026-12-09)
 and [gta6_fever1 on TikTok, Karin Contender](https://www.tiktok.com/@gta6_fever1/video/7714890977936297246) (2026-12-03).
 All pinned from the map frames. jaywayygaming's Little Friend spot lands within 20 px of the existing Ocean Beach pin.
+
+Ninth batch: [thiz_ohyja on TikTok, Chameleon Nissan Skyline](https://www.tiktok.com/@thiz_ohyja/video/7715040456320568607)
+(2026-12-03). Night-palette map, pinned by hand.
 
 ---
 
