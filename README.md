@@ -59,6 +59,7 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Legendary M1 Garand (move the grey crate) | Warehouse east of Grassrivers | gun | ☐ |
 | Secret armory behind the "un-openable" door (Lucia switch) | Warehouse east of Grassrivers | gun | ☐ |
 | Carter Mining Boathouse compound ($250k with Lucia bag trick) | Jetty north of Bonanza, Lummox County | loot | ☐ |
+| Free orange 4x4 pickup (Caracara, winch + snorkel) | Waterfront site by the drive-in, north Port Gellhorn | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -98,6 +99,9 @@ and [oll_ms on TikTok, "un-openable door" secret room](https://www.tiktok.com/@o
 
 Tenth batch: [oll_ms on TikTok, "secret criminal compound hiding $250,000"](https://www.tiktok.com/@oll_ms/video/7718540540341439766)
 (2026-12-12). Placed by hand on the Bonanza jetty from the pause-map frames.
+
+Eleventh batch: [1deflay on TikTok, "fastest truck in GTA 6"](https://www.tiktok.com/@1deflay/video/7716375735325297933)
+(2026-12-07), matched automatically (offset ~23 px so it does not sit on the DeLorean pin).
 
 ---
 

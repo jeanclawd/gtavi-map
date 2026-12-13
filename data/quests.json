@@ -576,5 +576,23 @@
       "note": "'alumics county' = Lummox County, 'Yashmani' = Yasmani. The map label reads 'Carter Mining Boathouse: A group of criminals are smuggling cocaine out of the abandoned Carter Mining boathouse in Bonanza.' Placed by hand on the jetty building north of Bonanza on the poster map (map frames at 0:18-0:21; automatic matching disagreed between zooms), rough, within ~30 px. The duplication glitch is the creator's claim only."
     },
     "added": "2026-12-13"
+  },
+  {
+    "id": "q-port-gellhorn-orange-4x4-pickup",
+    "title": "Free orange 4x4 pickup (Vapid Caracara)",
+    "category": "quest_ride",
+    "text": "North Port Gellhorn, at the waterfront site by the abandoned drive-in. Jump the fence on the side, go straight until a fence with a hole, crawl through: the orange 4x4 pickup is parked in the distance with people around it. Run for it: it's unlocked, no hotwiring, no tracker. Register it at the Pay 'n' Spray in Port Gellhorn, then take it to Wasteland Off-Road for its special parts: a winch (rip ATMs out of walls by reversing into them) and a snorkel (drives through water). Six stash-bag slots.",
+    "x": 1600,
+    "y": 2418,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "1deflay on TikTok",
+      "url": "https://www.tiktok.com/@1deflay/video/7716375735325297933",
+      "quote": "So to find this truck you want to head to Port Gellhorn to this exact location. Once you arrive jump over this fence on the side then go straight until you see this fence with a hole.",
+      "note": "Waypoint matched to the official map at (1586, 2436) from two zoom levels (0:29 and 0:30, 47 and 72 inliers, within 1 px). That is 20 px from the DeLorean pin, so this pin is offset ~23 px north-east (onto land) to keep both clickable. 'pain sprain' = Pay 'n' Spray; 'Lock through' = look through. The video shows the menu name Vapid Caracara at the Pay 'n' Spray."
+    },
+    "added": "2026-12-13"
   }
 ]
