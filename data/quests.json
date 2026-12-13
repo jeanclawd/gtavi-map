@@ -559,5 +559,22 @@
       "note": "Position from the map frames (00:24-00:25, 00:38), matched to the official map; two frames agree within 4 px. Contents as listed in the video's intro."
     },
     "added": "2026-12-12"
+  },
+  {
+    "id": "q-bonanza-carter-mining-boathouse",
+    "title": "Carter Mining Boathouse cocaine compound",
+    "category": "quest_loot",
+    "text": "Far north, on the Bonanza shore in Lummox County: the abandoned Carter Mining boathouse on the jetty (a pause-map compound, 'a group of criminals are smuggling cocaine'). Up to seven guards; take them out quietly with a silenced weapon, then sweep the compound for loot and open the safe with the code shown on screen. With Lucia along, the creator claims a stash-bag duplication trick (hand over the bag, crouch at once, hand it over again) brings the haul to about $250,000. Sell the loot to the fence Yasmani in Little Cuba for instant cash.",
+    "x": 2582,
+    "y": 826,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "oll_ms on TikTok",
+      "url": "https://www.tiktok.com/@oll_ms/video/7718540540341439766",
+      "quote": "Firstly you want to head all the way up to the top of the map, the alumics county, where literally no one's ever been, and head to this specific building here.",
+      "note": "'alumics county' = Lummox County, 'Yashmani' = Yasmani. The map label reads 'Carter Mining Boathouse: A group of criminals are smuggling cocaine out of the abandoned Carter Mining boathouse in Bonanza.' Placed by hand on the jetty building north of Bonanza on the poster map (map frames at 0:18-0:21; automatic matching disagreed between zooms), rough, within ~30 px. The duplication glitch is the creator's claim only."
+    },
+    "added": "2026-12-13"
   }
 ]
