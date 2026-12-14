@@ -62,7 +62,7 @@
       "name": "luko on TikTok",
       "url": "https://www.tiktok.com/@lukogta/video/7714441696712330510",
       "quote": "this small house in La Perle because if you climb around back and take out the gang inside you'll see a chrome suppressed SMG",
-      "note": "Position read from the video's in-game map frame (00:35), matched to the official map."
+      "note": "Position read from the video's in-game map frame (00:35), matched to the official map. Second source: hazardoushdtv on TikTok (https://www.tiktok.com/@hazardoushdtv/video/7718106480557215006), \"visit the Leperle Trap House illegal operation in Ganghide out right here in Leperle in Vice City. Take out all the street trash with your weapon of choice and then collect your free gun from this weapon case\"; same house and case, weapon named Chromium W-10 SMG on screen."
     },
     "added": "2026-12-05"
   },
@@ -174,7 +174,7 @@
   },
   {
     "id": "q-washington-skyscraper-sniper",
-    "title": "Legendary sniper, fully kitted and suppressed",
+    "title": "Legendary sniper (Internal Affairs FF-SR), fully kitted and suppressed",
     "category": "quest_gun",
     "text": "Skyscraper on Washington Island (the tall tower with the red light strip). Take the elevator to the roof; on the front side there is a chalk outline and a phone showing someone abducted by aliens, and the sniper on the ground. Setup from the same clip: at midnight, go to the top of the nearby parking garage, watch a man in his car get sniped, then look up at the skyscraper to see a UFO vanish.",
     "x": 4654,
@@ -186,7 +186,7 @@
       "name": "noviful on TikTok",
       "url": "https://www.tiktok.com/@noviful/video/7715901565697150230",
       "quote": "if you head over to the skyscraper, which is this one on the map. Take the elevator to the roof and on the front side you will see this chalk line and a phone that shows this person that was abducted by aliens. And on the ground will be the best legendary sniper in the game, which is fully kitted and suppressed",
-      "note": "Position read from the video's in-game map frames (00:14-00:16, destination pin), matched to the official map; two frames agree within 11 px. The parking garage from the UFO setup is about 90 px west (frames 00:03-00:04)."
+      "note": "Position read from the video's in-game map frames (00:14-00:16, destination pin), matched to the official map; two frames agree within 11 px. The parking garage from the UFO setup is about 90 px west (frames 00:03-00:04). Second source: hazardoushdtv on TikTok (https://www.tiktok.com/@hazardoushdtv/video/7718106480557215006), \"visit the roof of this parkade in the night and you'll get a secret encounter with a paranoid man [...] Steal the drugs from his vehicle's trunk and then go to the Crystal Palms condo, take the elevator to the roof and next to this dead body you'll find your legendary internal affairs FFSR silent sniper rifle\"; same parking garage and tower (red light strip), names the building Crystal Palms and the gun Internal Affairs FF-SR."
     },
     "added": "2026-12-07"
   },
@@ -626,6 +626,24 @@
       "url": "https://www.tiktok.com/@wclipzpbx1/video/7714382821871127828",
       "quote": "if you go to this location in between Kelly County and Port Gellhorn, and go to the garage exactly at 3AM, there'll be people in here that you can walk up to.",
       "note": "Placed by hand from the waypoint in the pause-map frames (0:00-0:03), measured between the drive-in compound and the highway; one frame matched automatically 17 px away, others disagreed. Rough, within ~30 px. Reward names read from the on-screen prompts ('Circles of Hell Top', 'Max health increased', 'Hellspawn')."
+    },
+    "added": "2026-12-14"
+  },
+  {
+    "id": "q-balsero-kalinga-50-pistol",
+    "title": "Legendary Kalinga .50 pistol (Black Eagle safe, code 031462)",
+    "category": "quest_gun",
+    "text": "Black Eagle Ammu-Nation distributor just north of Balsero (South Leonard County), the same compound as the forklift sniper. 1) In the office, read the clipboard on the table: a target drawing with one area circled. 2) In the store, find the human target next to the deer: the circled numbers read 789987. 3) Enter 789987 on the locked door of the building next door. 4) Log in to the computer inside: the owner's mom's birthday is 03/14/62. 5) Open the safe with 031462. Inside: the Black Eagle Import Kalinga .50, a semi-auto .50 cal pistol with a red dot on the slide, plus cash.",
+    "x": 3096,
+    "y": 3514,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "hazardoushdtv on TikTok",
+      "url": "https://www.tiktok.com/@hazardoushdtv/video/7718106480557215006",
+      "quote": "That's your actual safe code, so enter 031462 and you'll find the legendary black eagle import Kalinga 50 cal, which is the hardest hitting handgun in the game",
+      "note": "Position read from the video's in-game map frames (0:09-0:11, Black Eagle selected), matched to the official map; three frames agree within 20 px. Shifted ~30 px east so it doesn't sit on the Black Eagle sniper pin. 'Balcero' in the transcript = Balsero. Codes read from the screen."
     },
     "added": "2026-12-14"
   }
