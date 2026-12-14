@@ -210,9 +210,9 @@
   },
   {
     "id": "q-draper-bay-container-vault",
-    "title": "Weapon vault in a yellow container (Duke 556 AR and more)",
+    "title": "Weapon vault in a yellow container (Duke 556 AR, Gorse 425 shotgun, Boomer Launcher)",
     "category": "quest_gun",
-    "text": "Small island in Draper Bay, west of Port Gellhorn (\"to the left of Kelly County\"). Find the yellow SCOOP shipping container by the water on the east side and open it: inside is a vault wall of weapons you can keep, including a Duke 556 Assault Rifle.",
+    "text": "Small island in Draper Bay, west of Port Gellhorn (\"to the left of Kelly County\"). Find the yellow SCOOP shipping container by the water on the east side and open it: inside is a vault wall of weapons you can keep, including a Duke 556 Assault Rifle. Second video: use the telehandler truck parked there to move the container, then open it; the stash also holds the Gorse 425 shotgun and a Boomer Launcher. You can fly in from the Port Gellhorn airfield.",
     "x": 1072,
     "y": 2478,
     "done": false,
@@ -221,7 +221,7 @@
       "name": "noviful on TikTok",
       "url": "https://www.tiktok.com/@noviful/video/7715480550923930902",
       "quote": "if you go to this location, to this island, to the left of Kelly County, there will be this yellow container, and when you open it, inside will be this crazy vault with weapons what you can keep forever",
-      "note": "Placed by hand: the zoomed map frame (00:05) shows the destination pin in the island's south-east loop, near the east dock. Automatic matching failed on the light day-time map palette. Weapon name as shown on screen: 'Duke 556 Assault Rifle'."
+      "note": "Placed by hand: the zoomed map frame (00:05) shows the destination pin in the island's south-east loop, near the east dock. Automatic matching failed on the light day-time map palette. Weapon name as shown on screen: 'Duke 556 Assault Rifle'. Second source: jjfocusgta on TikTok (https://www.tiktok.com/@jjfocusgta/video/7718391676816919810), \"Jump into this truck, move this container, open it up and inside you'll find John Wick's weapon stash and this boomer launcher which does a lot of damage.\" Its close-up map frame matched automatically 26 px from this pin; Gorse 425 shotgun and Boomer Launcher names read from the on-screen prompts."
     },
     "added": "2026-12-07"
   },
@@ -333,7 +333,7 @@
     "id": "q-stockyard-bulletproof-windsor",
     "title": "Bulletproof gold Windsor convertible",
     "category": "quest_ride",
-    "text": "Warehouse in Stockyard, right next to Electric Fang Tattoo. Go in by the door at the back, then the door straight ahead: the Windsor is on the right. No tracker, no key cloner needed. Register it at a Pay 'n' Spray for $9,500. Bulletproof (tyres and windows) only with the roof up.",
+    "text": "Warehouse in Stockyard, right next to Electric Fang Tattoo. Go in by the door at the back, then the door straight ahead: the Windsor is on the right. No tracker, no key cloner needed. Register it at a Pay 'n' Spray for $9,500. Bulletproof (tyres and windows) only with the roof up. A second video adds: you go in through the gate and take out a few guards; the car sells for around $20,000; a legendary SAN4SAN K17 pistol is in a case in the back.",
     "x": 3890,
     "y": 3336,
     "precision": "map",
@@ -343,7 +343,7 @@
       "name": "gta6blackout on TikTok",
       "url": "https://www.tiktok.com/@gta6blackout/video/7716611216772304159",
       "quote": "So the first car is the Bourbon Windsor. You can find this car located north of Vice City, right next to Electric Fang Tattoo, located here on the map. Once you get here, the easiest way in is to go to the back of the warehouse where you'll find the door. [...] You can steal this early on as it doesn't have a tracker nor do you need a key cloner. [...] register it for nine and a half thousand. You want to make sure that the roof is up on this car as it is a convertible.",
-      "note": "Position read from the map frame at 00:09 (destination pin), matched to the official map; the Ammu-Nation icon in the same frame lands within 3 px of this site's Iron & Oak marker. Make heard as 'Bourbon'; 'pain spray' = Pay 'n' Spray."
+      "note": "Position read from the map frame at 00:09 (destination pin), matched to the official map; the Ammu-Nation icon in the same frame lands within 3 px of this site's Iron & Oak marker. Make heard as 'Bourbon'; 'pain spray' = Pay 'n' Spray. Second source: jjfocusgta on TikTok (https://www.tiktok.com/@jjfocusgta/video/7718391676816919810), \"go through this gate, take a few people out and you'll see this golden Rolls Royce which is actually bulletproof and it has no trackers all along. You can keep the car or sell it for around $20,000 and there's also a legendary Sam for Sam pistol in the back over here you can keep.\" Its map frames matched within 10 px of this pin. 'Sam for Sam' = SAN4SAN (on-screen prompt: SAN4SAN K17 Pistol)."
     },
     "added": "2026-12-11"
   },
@@ -644,6 +644,58 @@
       "url": "https://www.tiktok.com/@hazardoushdtv/video/7718106480557215006",
       "quote": "That's your actual safe code, so enter 031462 and you'll find the legendary black eagle import Kalinga 50 cal, which is the hardest hitting handgun in the game",
       "note": "Position read from the video's in-game map frames (0:09-0:11, Black Eagle selected), matched to the official map; three frames agree within 20 px. Shifted ~30 px east so it doesn't sit on the Black Eagle sniper pin. 'Balcero' in the transcript = Balsero. Codes read from the screen."
+    },
+    "added": "2026-12-14"
+  },
+  {
+    "id": "q-gellhorn-dragway-drift-elegy",
+    "title": "Drift Elegy with built-in nitrous (yellow garage)",
+    "category": "quest_ride",
+    "text": "Gellhorn Dragway, Port Gellhorn: find the yellow roll-up garage door among the workshops and open it. Inside is a fully customised Elegy (black, Terada Tires livery, big wing) with built-in nitrous. Made for drifting, and it has no tracker.",
+    "x": 1512,
+    "y": 3100,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "jjfocusgta on TikTok",
+      "url": "https://www.tiktok.com/@jjfocusgta/video/7718391676816919810",
+      "quote": "if you go to this location in Port Gellhorn, head over to this yellow garage, open it up and inside you'll find a fully customised allergy with built-in nitrous that you can drift and it has no trackers all along.",
+      "note": "Position read from the video's in-game map frames (0:02-0:03), matched to the official map; two frames agree within 6 px. 'allergy' = Elegy (the car's name isn't shown on screen; it's the Elegy-style coupe). 'Gellhorn Dragway' is on the billboard at 0:16."
+    },
+    "added": "2026-12-14"
+  },
+  {
+    "id": "q-hamlet-wrestler-trailer",
+    "title": "Wrestling champion's trailer: ring fight",
+    "category": "quest_loot",
+    "text": "Trailer park in Hamlet, just east of Boone Speedway. Knock on the green door of the trailer: the wrestling champion gets angry. Smash 3 bottles on his door and he comes out and challenges you to a wrestling match in the ring. No reward shown in the clip.",
+    "x": 2988,
+    "y": 5300,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "jjfocusgta on TikTok",
+      "url": "https://www.tiktok.com/@jjfocusgta/video/7718391676816919810",
+      "quote": "So you want to smash 3 bottles on his door and he'll now come out and challenge you to a wrestling match in the ring.",
+      "note": "Placed by hand: the zoomed-out map frame (0:16) matched automatically (47 inliers) and the close-up (0:18) puts the cursor just south-west of a road junction, east of the speedway oval, which fits; only one frame matched, so rough, within ~30 px."
+    },
+    "added": "2026-12-14"
+  },
+  {
+    "id": "q-vespucci-island-penumbra-ff",
+    "title": "Paul Walker's Penumbra FF (Fast & Furious)",
+    "category": "quest_ride",
+    "text": "House on Vespucci Island (the oval island in the middle of the Rialto Islands chain), in the central block just north of the bridge road. Open the garage door: inside is the green Penumbra FF with the Fast & Furious livery.",
+    "x": 4244,
+    "y": 3562,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "jjfocusgta on TikTok",
+      "url": "https://www.tiktok.com/@jjfocusgta/video/7718391676816919810",
+      "quote": "If you go to this house on the map located on Vespucci Island, open this garage door and inside you'll find the Penumbra FF which is Paul Walker's car from the Fast",
+      "note": "Placed by hand from the close-up map frame (1:08): the cursor sits on the building between the island's two north-south roads, just above the bridge road; one wider frame matched automatically 15 px away, another disagreed. Rough, within ~30 px."
     },
     "added": "2026-12-14"
   }

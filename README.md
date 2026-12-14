@@ -38,14 +38,14 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Legendary suppressed AR (Cockroach Xtreme 556) + GL40 launcher | Garage, Tequesta | gun | ☐ |
 | Legendary sniper (Internal Affairs FF-SR), fully kitted and suppressed (UFO easter egg at midnight) | Crystal Palms skyscraper roof, Washington Island | gun | ☐ |
 | Free gold Lamborghini | Outside the same skyscraper | vehicle | ☐ |
-| Weapon vault in a yellow container (Duke 556 AR and more) | Island in Draper Bay, west of Port Gellhorn | gun | ☐ |
+| Weapon vault in a yellow container (Duke 556 AR, Gorse 425 shotgun, Boomer Launcher) | Island in Draper Bay, west of Port Gellhorn | gun | ☐ |
 | Full-auto pistol (Stoner K17 MCD), safe code 4242 | Motel room 115, Ambrosia | gun | ☐ |
 | Bulletproof Hellcat (Gauntlet Hellfire), register $8,500 at the Pay 'n' Spray next door | Gang house, middle of Ambrosia | vehicle | ☐ |
 | BNG Ark Royal watch (emerald dial) + gold baseball card | Mansion, west peninsula of Capri | loot | ☐ |
 | Pet poodle + 'Ratface' card + champagne gold Porsche (snap gun) | A few houses down, same street, Capri | loot | ☐ |
 | $400K gold Rolex, safe code behind a painting | Shipwreck on the island off Bobcat Bight | loot | ☐ |
 | Bulletproof 1968 Stallion, garage keypad 120113 | Lone house just west of Ambrosia | vehicle | ☐ |
-| Bulletproof gold Windsor convertible (roof up), register $9,500 | Warehouse next to Electric Fang Tattoo, Stockyard | vehicle | ☐ |
+| Bulletproof gold Windsor convertible (roof up), register $9,500; SAN4SAN K17 pistol in the back | Warehouse next to Electric Fang Tattoo, Stockyard | vehicle | ☐ |
 | Supercar with bulletproof wheels + Candy Suxxx bat (key cloner), register $87,400 | Left garage, Peacock Estates | vehicle | ☐ |
 | Jason's 1970 Ganado (garage unlocks too) | Garage, south Hamlet | vehicle | ☐ |
 | Brian's 1922 Pistol | Back of the same garage, Hamlet | gun | ☐ |
@@ -63,6 +63,9 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Radar base: experimental drug (permanent max health), $20k safe, Super 400 shotgun, Boomer Launcher | Junction north of the Watson Bay bridge, below Grassrivers | loot | ☐ |
 | Hellspawn legendary shotgun (3 AM satanist garage, hell boss Easter egg) | East Port Gellhorn, towards Kelly County | gun | ☐ |
 | Legendary Kalinga .50 pistol (clipboard → target 789987 → computer → safe 031462) | Black Eagle distributor, north of Balsero | gun | ☐ |
+| Drift Elegy with built-in nitrous, no tracker | Yellow garage, Gellhorn Dragway, Port Gellhorn | vehicle | ☐ |
+| Wrestling champion's trailer (smash 3 bottles, ring fight) | Trailer park east of Boone Speedway, Hamlet | loot | ☐ |
+| Paul Walker's Penumbra FF (Fast & Furious) | House garage, Vespucci Island | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -111,6 +114,9 @@ Twelfth batch: [gta6clipping2 on TikTok, "permanent max health + $20,000 in one 
 
 Thirteenth batch: [hazardoushdtv on TikTok, "3 of the Best Hidden Weapons in GTA 6"](https://www.tiktok.com/@hazardoushdtv/video/7718106480557215006)
 (2026-12-11): the Kalinga pistol matched from the map frames; its SMG (La Perle) and sniper (Crystal Palms roof) were already pinned and got it as a second source.
+
+Fourteenth batch: [jjfocusgta on TikTok, "5 SECRET Legendary Item Locations in GTA 6"](https://www.tiktok.com/@jjfocusgta/video/7718391676816919810)
+(2026-12-12): the dragway Elegy matched from the map frames, the Hamlet trailer and the Vespucci garage placed by hand; its Draper Island container and Stockyard gold Windsor were already pinned and got it as a second source.
 
 ---
 
