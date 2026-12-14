@@ -594,5 +594,39 @@
       "note": "Waypoint matched to the official map at (1586, 2436) from two zoom levels (0:29 and 0:30, 47 and 72 inliers, within 1 px). That is 20 px from the DeLorean pin, so this pin is offset ~23 px north-east (onto land) to keep both clickable. 'pain sprain' = Pay 'n' Spray; 'Lock through' = look through. The video shows the menu name Vapid Caracara at the Pay 'n' Spray."
     },
     "added": "2026-12-13"
+  },
+  {
+    "id": "q-grassrivers-radar-base",
+    "title": "Radar base: permanent max health + $20k safe",
+    "category": "quest_loot",
+    "text": "North of Watson Bay, past the bridge where the road reaches the junction below Grassrivers: a guarded radar base. Walk along the fence and crawl through the hole, take out the guard behind the container quietly. The shed has two dirt bikes and cash on the table. Climb the stairs in the next building, shoot open the vent ($1,000); the Boomer Launcher is on the table. Go out the door and drop into the hatch: inside, the Super 400 heavy shotgun is on a rack, the next room's safe holds $20,000, and the experimental drug on a tray in the lab's back room permanently raises your max health. Doable from the start of the game. Ride out on a dirt bike.",
+    "x": 2214,
+    "y": 4970,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "gta6clipping2 on TikTok",
+      "url": "https://www.tiktok.com/@gta6clipping2/video/7717816924524055821",
+      "quote": "Take the experimental drug on this tray, and your max health goes up.",
+      "note": "Placed by hand at the junction the red arrow points to in the tilted close-up map (0:14), with the cursor and roads matched on the 0:15 overview (40 inliers); rough, within ~30 px. The video's caption calls the gun a 'legendary sniper shotgun'; the voice-over and the pickup prompt say Super 400 heavy shotgun."
+    },
+    "added": "2026-12-14"
+  },
+  {
+    "id": "q-port-gellhorn-hellspawn-shotgun",
+    "title": "Hellspawn legendary shotgun (3 AM satanist garage)",
+    "category": "quest_gun",
+    "text": "East side of Port Gellhorn, towards Kelly County: a garage with red lights. Be there at exactly 3:00 AM and talk to the satanists inside ('Hail Satan, grab a beer'). Follow them to their van and get in the back; they drive you to a fire. Look into the fire (L2) to start the 'hell' Easter egg: you get a shotgun with infinite ammo. Run at the henchmen, ignore the goats (they can't hurt you), and only shoot the boss while his health bar is red. Beating him sends you back with permanently increased max health, the Circles of Hell top and the Hellspawn legendary shotgun.",
+    "x": 1658,
+    "y": 2412,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "wclipzpbx1 on TikTok",
+      "url": "https://www.tiktok.com/@wclipzpbx1/video/7714382821871127828",
+      "quote": "if you go to this location in between Kelly County and Port Gellhorn, and go to the garage exactly at 3AM, there'll be people in here that you can walk up to.",
+      "note": "Placed by hand from the waypoint in the pause-map frames (0:00-0:03), measured between the drive-in compound and the highway; one frame matched automatically 17 px away, others disagreed. Rough, within ~30 px. Reward names read from the on-screen prompts ('Circles of Hell Top', 'Max health increased', 'Hellspawn')."
+    },
+    "added": "2026-12-14"
   }
 ]

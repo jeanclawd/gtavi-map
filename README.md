@@ -60,6 +60,8 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Secret armory behind the "un-openable" door (Lucia switch) | Warehouse east of Grassrivers | gun | ☐ |
 | Carter Mining Boathouse compound ($250k with Lucia bag trick) | Jetty north of Bonanza, Lummox County | loot | ☐ |
 | Free orange 4x4 pickup (Caracara, winch + snorkel) | Waterfront site by the drive-in, north Port Gellhorn | vehicle | ☐ |
+| Radar base: experimental drug (permanent max health), $20k safe, Super 400 shotgun, Boomer Launcher | Junction north of the Watson Bay bridge, below Grassrivers | loot | ☐ |
+| Hellspawn legendary shotgun (3 AM satanist garage, hell boss Easter egg) | East Port Gellhorn, towards Kelly County | gun | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -102,6 +104,9 @@ Tenth batch: [oll_ms on TikTok, "secret criminal compound hiding $250,000"](http
 
 Eleventh batch: [1deflay on TikTok, "fastest truck in GTA 6"](https://www.tiktok.com/@1deflay/video/7716375735325297933)
 (2026-12-07), matched automatically (offset ~23 px so it does not sit on the DeLorean pin).
+
+Twelfth batch: [gta6clipping2 on TikTok, "permanent max health + $20,000 in one spot"](https://www.tiktok.com/@gta6clipping2/video/7717816924524055821)
+(2026-12-10) and [wclipzpbx1 on TikTok, "legendary shotgun locked in hell"](https://www.tiktok.com/@wclipzpbx1/video/7714382821871127828) (2026-12-01), both pinned by hand.
 
 ---
 
