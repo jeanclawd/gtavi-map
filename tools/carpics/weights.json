@@ -1,0 +1,9 @@
+{
+  "version": "v0-hand",
+  "note": "Hand-set starting weights; replaced by train.py from bench labels. score = sigmoid(bias + sum w_k * (f_k - mean_k) / std_k).",
+  "bias": -2.0,
+  "w": {"area": 6.0, "conf": 2.0, "sharp": 2.0, "sharp_rel": 0.5, "center": -1.5, "cut": -1.5, "aspect": -0.8,
+        "bright": 1.0, "contrast": 1.0, "colorful": 0.5, "yellow": -6.0, "flat": -4.0, "others": -0.3},
+  "mean": {},
+  "std": {}
+}

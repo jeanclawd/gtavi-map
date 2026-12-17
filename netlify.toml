@@ -1,0 +1,4 @@
+# Netlify config for the car picture test bench (issue #2) only; the map itself is on GitHub Pages.
+[build]
+  publish = "bench"
+  command = ""

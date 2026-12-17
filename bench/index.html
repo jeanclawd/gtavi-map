@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car picture bench · Leonida Side Quests</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Car picture bench</h1>
+  <p class="sub">Each vehicle pin's video: the top candidate frames picked by the detector + ranker. Thumbs up the shots
+  you'd put in the popup, thumbs down the bad ones, then export the labels to train the ranker.</p>
+  <div class="bar">
+    <label>Show <select id="topn"><option>5</option><option selected>10</option></select></label>
+    <span id="weightsver"></span>
+    <button id="toggleW">Weights</button>
+    <button id="export">Export labels (<span id="nlab">0</span>)</button>
+    <label class="file">Import<input type="file" id="import" accept="application/json"></label>
+  </div>
+</header>
+<main>
+  <nav id="list"></nav>
+  <section id="view">
+    <div id="weights" hidden></div>
+    <div id="head"></div>
+    <div id="grid"></div>
+  </section>
+</main>
+<footer>Unofficial fan project, not affiliated with Rockstar Games or Take-Two. Frames are stills from the credited TikTok creators' videos, shown for review only.</footer>
+<script src="app.js"></script>
+</body>
+</html>

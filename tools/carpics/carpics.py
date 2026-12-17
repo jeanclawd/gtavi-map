@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""carpics.py: pick the best vehicle picture for each vehicle pin from its source video.
+
+usage: carpics.py [--all | QUEST_ID ...] [--out bench/data] [--top 10]
+
+For every quest_ride pin:
+  1. find the time window: the pin's verbatim source.quote located in the whisper
+     subtitles (VTT) of its video; the window runs from a little before the quote to
+     the next pin from the same video (or +30 s);
+  2. sample the window at 2 fps;
+  3. detect vehicles with YOLOX-Nano (Apache-2.0, COCO, 3.5 MB ONNX) through cv2.dnn;
+  4. compute cheap features for the best vehicle box of each frame;
+  5. score with a logistic model (weights.json; same formula in bench/app.js);
+  6. de-duplicate (perceptual hash + 1.5 s gap) and save the top N crops (4:3) and
+     manifest.json (features, scores, window) for the test bench.
+
+Needs: opencv (with dnn), numpy, yt-dlp on PATH for videos not already in work/.
+"""
+import sys, os, re, json, glob, math, subprocess, argparse
+import numpy as np
+import cv2
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
+MODEL = os.path.join(HERE, "models", "yolox_nano.onnx")
+MODEL_URL = "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_nano.onnx"
+TRANSCRIPTS = os.environ.get("CARPICS_TRANSCRIPTS", "/root/Projects/transcript-lab/transcripts")
+VIDEO_DIRS = os.environ.get("CARPICS_VIDEOS", "/root/Projects/gtavi-map/work").split(":")
+CACHE = os.path.join(VIDEO_DIRS[0], "carpics")
+
+VEHICLE = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck", 8: "boat"}
+FEATURES = ["area", "conf", "sharp", "sharp_rel", "center", "cut", "aspect",
+            "bright", "contrast", "colorful", "yellow", "flat", "others"]
+INP = 416
+
+
+# ---------- detector ----------
+_net = None
+def net():
+    global _net
+    if _net is None:
+        if not os.path.exists(MODEL):
+            os.makedirs(os.path.dirname(MODEL), exist_ok=True)
+            subprocess.run(["curl", "-sSL", "-o", MODEL, MODEL_URL], check=True)
+        _net = cv2.dnn.readNetFromONNX(MODEL)
+    return _net
+
+_grid = None
+def grids():
+    global _grid
+    if _grid is None:
+        g, s = [], []
+        for stride in (8, 16, 32):
+            n = INP // stride
+            yy, xx = np.meshgrid(np.arange(n), np.arange(n), indexing="ij")
+            g.append(np.stack([xx, yy], -1).reshape(-1, 2)); s.append(np.full((n * n, 1), stride))
+        _grid = (np.concatenate(g), np.concatenate(s))
+    return _grid
+
+def detect(img, thr=0.25):
+    """YOLOX-Nano. Returns [(x0,y0,x1,y1,conf,cls)] for vehicle classes, image coords."""
+    h, w = img.shape[:2]
+    r = min(INP / h, INP / w)
+    pad = np.full((INP, INP, 3), 114, np.uint8)
+    pad[: int(h * r), : int(w * r)] = cv2.resize(img, (int(w * r), int(h * r)))
+    blob = cv2.dnn.blobFromImage(pad)            # BGR, 0-255, no mean/std (YOLOX >= 0.1.1)
+    n = net(); n.setInput(blob); o = n.forward()[0]
+    g, s = grids()
+    xy = (o[:, :2] + g) * s; wh = np.exp(o[:, 2:4]) * s
+    cls = o[:, 5:].argmax(1); conf = o[:, 4] * o[np.arange(len(o)), 5 + cls]
+    keep = (conf > thr) & np.isin(cls, list(VEHICLE))
+    if not keep.any():
+        return []
+    xy, wh, conf, cls = xy[keep] / r, wh[keep] / r, conf[keep], cls[keep]
+    boxes = [[float(x - bw / 2), float(y - bh / 2), float(bw), float(bh)] for (x, y), (bw, bh) in zip(xy, wh)]
+    idx = cv2.dnn.NMSBoxes(boxes, conf.tolist(), thr, 0.5)
+    out = []
+    for i in np.array(idx).reshape(-1):
+        x, y, bw, bh = boxes[i]
+        out.append((max(0, x), max(0, y), min(w, x + bw), min(h, y + bh), float(conf[i]), int(cls[i])))
+    return out
+
+
+# ---------- features ----------
+def lapvar(g):
+    return float(cv2.Laplacian(g, cv2.CV_64F).var()) if g.size else 0.0
+
+def flatness(gray):
+    """Share of pixels with almost no gradient: high on pause maps, menus, black frames."""
+    gx = np.abs(np.diff(gray.astype(np.int16), axis=1))[:-1]
+    gy = np.abs(np.diff(gray.astype(np.int16), axis=0))[:, :-1]
+    return float(((gx < 3) & (gy < 3)).mean())
+
+def features(img, box, nveh, frame_flat, frame_lap):
+    h, w = img.shape[:2]
+    x0, y0, x1, y1, conf, _ = box
+    bw, bh = x1 - x0, y1 - y0
+    crop = img[int(y0):int(y1), int(x0):int(x1)]
+    g = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
+    hsv = cv2.cvtColor(crop, cv2.COLOR_BGR2HSV)
+    b, gch, rch = [crop[..., i].astype(float) for i in range(3)]
+    rg, yb = rch - gch, 0.5 * (rch + gch) - b
+    colorful = math.sqrt(rg.std() ** 2 + yb.std() ** 2) + 0.3 * math.sqrt(rg.mean() ** 2 + yb.mean() ** 2)
+    yellow = ((hsv[..., 0] >= 20) & (hsv[..., 0] <= 35) & (hsv[..., 1] > 150) & (hsv[..., 2] > 200)).mean()
+    white = ((hsv[..., 1] < 25) & (hsv[..., 2] > 240)).mean()     # white subtitle text
+    edge = 3
+    cut = sum([x0 <= edge, y0 <= edge, x1 >= w - edge, y1 >= h - edge]) / 4
+    cx, cy = (x0 + x1) / 2 / w - 0.5, (y0 + y1) / 2 / h - 0.5
+    sharp = lapvar(g)
+    return {
+        "area": bw * bh / (w * h),
+        "conf": conf,
+        "sharp": math.log1p(sharp) / 10,
+        "sharp_rel": min(3.0, sharp / (frame_lap + 1e-6)),
+        "center": math.hypot(cx, cy) / 0.7071,
+        "cut": cut,
+        "aspect": abs(math.log((bw / max(bh, 1)) / 1.6)),
+        "bright": float(hsv[..., 2].mean() / 255),
+        "contrast": float(g.std() / 128),
+        "colorful": colorful / 100,
+        "yellow": float(yellow + white),
+        "flat": frame_flat,
+        "others": min(nveh - 1, 5) / 5,
+    }
+
+def score(f, W):
+    z = W["bias"] + sum(W["w"][k] * (f[k] - W["mean"].get(k, 0)) / W["std"].get(k, 1) for k in FEATURES)
+    return 1 / (1 + math.exp(-z))
+
+
+# ---------- windows from subtitles ----------
+def norm(s):
+    return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("\n", " ")).split()
+
+def vtt_cues(path):
+    cues, t = [], None
+    for line in open(path, encoding="utf-8"):
+        m = re.match(r"(\d+):(\d+):([\d.]+) --> (\d+):(\d+):([\d.]+)", line)
+        if m:
+            a = [float(x) for x in m.groups()]
+            t = (a[0] * 3600 + a[1] * 60 + a[2], a[3] * 3600 + a[4] * 60 + a[5]); cues.append([t[0], t[1], ""])
+        elif line.strip() and cues and not line.startswith("WEBVTT"):
+            cues[-1][2] += " " + line.strip()
+    return cues
+
+def find_quote(quote):
+    """Return (vtt_path, t_start, t_end) of the first transcript whose words contain the quote's opening."""
+    q = norm(quote.split("[...]")[0])[:8]
+    if len(q) < 4:
+        return None
+    for vtt in glob.glob(os.path.join(TRANSCRIPTS, "*", "*.vtt")):
+        cues = vtt_cues(vtt)
+        words = []  # (word, cue start, cue end)
+        for s, e, txt in cues:
+            for wd in norm(txt):
+                words.append((wd, s, e))
+        ws = [w for w, _, _ in words]
+        for i in range(len(ws) - len(q) + 1):
+            if ws[i:i + len(q)] == q:
+                # quote end: where its last 4 words occur after i
+                qe = norm(quote.split("[...]")[-1])[-4:]
+                end = words[min(i + len(norm(quote)), len(words) - 1)][2]
+                for j in range(i, len(ws) - len(qe) + 1):
+                    if ws[j:j + len(qe)] == qe:
+                        end = words[j + len(qe) - 1][2]; break
+                return vtt, words[i][1], end
+    return None
+
+
+# ---------- videos ----------
+def video_id(url):
+    m = re.search(r"/video/(\d+)", url)
+    return m.group(1) if m else None
+
+def find_video(url):
+    vid = video_id(url)
+    for d in VIDEO_DIRS:
+        for info in glob.glob(os.path.join(d, "*", "v.info.json")):
+            try:
+                if json.load(open(info)).get("id") == vid and os.path.exists(info.replace("v.info.json", "v.mp4")):
+                    return info.replace("v.info.json", "v.mp4")
+            except Exception:
+                pass
+    p = os.path.join(CACHE, f"{vid}.mp4")
+    if not os.path.exists(p):
+        os.makedirs(CACHE, exist_ok=True)
+        subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "mp4", "-o", p, url.split("?")[0]], check=False)
+    return p if os.path.exists(p) else None
+
+def frames(path, t0, t1, fps=2.0):
+    """Decode the window once with ffmpeg (fast) and yield (t, BGR frame) at `fps`."""
+    cap = cv2.VideoCapture(path)
+    w, h = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT)); cap.release()
+    cmd = ["ffmpeg", "-loglevel", "error", "-ss", f"{t0:.2f}", "-i", path, "-t", f"{t1 - t0:.2f}",
+           "-vf", f"fps={fps}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"]
+    pr = subprocess.Popen(cmd, stdout=subprocess.PIPE)
+    n = 0
+    while True:
+        buf = pr.stdout.read(w * h * 3)
+        if len(buf) < w * h * 3:
+            break
+        yield t0 + n / fps, np.frombuffer(buf, np.uint8).reshape(h, w, 3).copy()
+        n += 1
+    pr.wait()
+
+
+def phash(img):
+    g = cv2.resize(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), (32, 32)).astype(np.float32)
+    d = cv2.dct(g)[:8, :8]
+    return (d > np.median(d)).flatten()
+
+def crop43(img, box, pad=0.18, out_w=640):
+    h, w = img.shape[:2]
+    x0, y0, x1, y1 = box[:4]
+    bw, bh = (x1 - x0) * (1 + 2 * pad), (y1 - y0) * (1 + 2 * pad)
+    cw = max(bw, bh * 4 / 3); ch = cw * 3 / 4
+    if ch > h: ch = h; cw = ch * 4 / 3
+    if cw > w: cw = w; ch = cw * 3 / 4
+    cx = min(max((x0 + x1) / 2, cw / 2), w - cw / 2); cy = min(max((y0 + y1) / 2, ch / 2), h - ch / 2)
+    c = img[int(cy - ch / 2):int(cy + ch / 2), int(cx - cw / 2):int(cx + cw / 2)]
+    return cv2.resize(c, (out_w, int(out_w * 3 / 4)), interpolation=cv2.INTER_AREA)
+
+
+# ---------- main ----------
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("ids", nargs="*"); ap.add_argument("--all", action="store_true")
+    ap.add_argument("--out", default=os.path.join(REPO, "bench", "data"))
+    ap.add_argument("--top", type=int, default=10)
+    ap.add_argument("--quests", default=os.path.join(REPO, "data", "quests.json"))
+    a = ap.parse_args()
+    W = json.load(open(os.path.join(HERE, "weights.json")))
+    qs = [q for q in json.load(open(a.quests)) if q["category"] == "quest_ride"]
+    if not a.all:
+        qs = [q for q in qs if q["id"] in a.ids]
+
+    # windows: quote position, then cap at the next pin from the same video
+    starts = {}  # every pin (any category) can end the previous pin's window
+    for q in json.load(open(a.quests)):
+        f = find_quote(q["source"]["quote"])
+        if f:
+            starts[q["id"]] = f
+    os.makedirs(a.out, exist_ok=True)
+    mpath = os.path.join(a.out, "manifest.json")
+    manifest = json.load(open(mpath)) if os.path.exists(mpath) else {"items": {}}
+    for q in qs:
+        qid, url = q["id"], q["source"]["url"]
+        print(f"== {qid}", flush=True)
+        f = starts.get(qid)
+        override = manifest["items"].get(qid, {}).get("window_override")
+        vpath = find_video(url)
+        if not vpath:
+            print("   no video"); continue
+        dur = cv2.VideoCapture(vpath).get(cv2.CAP_PROP_FRAME_COUNT) / (cv2.VideoCapture(vpath).get(cv2.CAP_PROP_FPS) or 30)
+        if override:
+            t0, t1, how = override[0], override[1], "manual"
+        elif f:
+            vtt, qs0, qe = f
+            nxt = [v[1] for k, v in starts.items() if v[0] == vtt and v[1] > qs0 + 1]
+            t0 = max(0.0, qs0 - 3)
+            t1 = min([qs0 + 35] + [n - 1 for n in nxt] + [dur])
+            t1 = max(t1, qe + 3)
+            how = f"quote at {qs0:.1f}s in {os.path.basename(os.path.dirname(vtt))}"
+        else:
+            t0, t1, how = 0.0, dur, "whole video (quote not found in a transcript)"
+        print(f"   window {t0:.1f}-{t1:.1f}s ({how})", flush=True)
+        cands = []
+        for t, img in frames(vpath, t0, t1):
+            gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+            small = cv2.resize(gray, (270, 480)) if img.shape[0] > img.shape[1] else cv2.resize(gray, (480, 270))
+            fl, flap = flatness(small), lapvar(gray)
+            dets = detect(img)
+            if not dets:
+                continue
+            for d in sorted(dets, key=lambda d: -(d[2] - d[0]) * (d[3] - d[1]) * d[4])[:2]:
+                ft = features(img, d, len(dets), fl, flap)
+                cands.append({"t": round(t, 2), "box": [round(v) for v in d[:4]], "cls": VEHICLE[d[5]],
+                              "f": {k: round(v, 4) for k, v in ft.items()}, "score": score(ft, W), "_img": img})
+        cands.sort(key=lambda c: -c["score"])
+        kept = []
+        for c in cands:
+            h = phash(crop43(c["_img"], c["box"], out_w=160))
+            if any(abs(c["t"] - k["t"]) < 1.5 or (h != k["_h"]).sum() <= 8 for k in kept):
+                continue
+            c["_h"] = h; kept.append(c)
+            if len(kept) >= a.top:
+                break
+        d = os.path.join(a.out, qid); os.makedirs(d, exist_ok=True)
+        for old in glob.glob(os.path.join(d, "*.jpg")):
+            os.remove(old)
+        items = []
+        for i, c in enumerate(kept, 1):
+            fn = f"{i:02d}_{int(c['t'] * 10):05d}.jpg"
+            cv2.imwrite(os.path.join(d, fn), crop43(c["_img"], c["box"]), [cv2.IMWRITE_JPEG_QUALITY, 80])
+            items.append({"file": f"{qid}/{fn}", "t": c["t"], "box": c["box"], "cls": c["cls"], "f": c["f"]})
+        manifest["items"][qid] = {
+            "title": q["title"], "url": url, "source": q["source"]["name"],
+            "window": [round(t0, 1), round(t1, 1)], "window_how": how,
+            "candidates_scored": len(cands), "frames": items,
+            **({"window_override": override} if override else {}),
+        }
+        print(f"   {len(cands)} vehicle boxes, kept {len(items)}", flush=True)
+        manifest["weights"] = W
+        manifest["features"] = FEATURES
+        json.dump(manifest, open(mpath, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    main()
