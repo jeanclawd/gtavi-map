@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""train.py LABELS.json [...]  - fit the car-picture ranker from bench labels.
+"""train.py LABELS.json [...] [--C=0.1] [--dry]  - fit the car-picture ranker from bench labels.
 
 LABELS.json is the bench's "Export labels" file. Fits a scikit-learn LogisticRegression
 (standardised features, class-balanced) and reports, with GroupKFold by video (quest):
@@ -8,7 +8,8 @@ LABELS.json is the bench's "Export labels" file. Fits a scikit-learn LogisticReg
 Then refits on everything and writes tools/carpics/weights.json in the format that
 carpics.py and bench/app.js read (bias, w, mean, std). --dry prints without writing.
 """
-import sys, json, os, datetime
+import sys, json, os, datetime, warnings
+warnings.filterwarnings("ignore", category=FutureWarning)
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GroupKFold
@@ -28,7 +29,7 @@ if len(set(y)) < 2:
 
 mu, sd = X.mean(0), X.std(0) + 1e-9
 Z = (X - mu) / sd
-C = 1.0
+C = float(next((a.split("=",1)[1] for a in sys.argv if a.startswith("--C=")), "0.1"))  # 0.1 won leave-one-video-out on the first 204 labels
 k = min(5, len(set(g)))
 if k >= 2:
     probs = np.zeros(len(y)); hits = []

@@ -1,0 +1,53 @@
+{
+ "version": "lr-2026-12-17",
+ "note": "LogisticRegression(C=0.1, balanced) on 204 bench labels from 31 videos. score = sigmoid(bias + sum w_k * (f_k - mean_k) / std_k).",
+ "bias": -0.0598,
+ "w": {
+  "area": 0.0298,
+  "conf": 0.5307,
+  "sharp": 0.0794,
+  "sharp_rel": 0.1276,
+  "center": -0.2735,
+  "cut": -0.4581,
+  "aspect": -0.2961,
+  "bright": -0.1429,
+  "contrast": -0.1179,
+  "colorful": 0.4018,
+  "yellow": -0.208,
+  "flat": -0.357,
+  "others": 0.0152,
+  "person": -0.6489
+ },
+ "mean": {
+  "area": 0.19791,
+  "conf": 0.64733,
+  "sharp": 0.58698,
+  "sharp_rel": 1.84126,
+  "center": 0.25834,
+  "cut": 0.07353,
+  "aspect": 0.3027,
+  "bright": 0.33923,
+  "contrast": 0.35305,
+  "colorful": 0.28327,
+  "yellow": 0.00377,
+  "flat": 0.42606,
+  "others": 0.10392,
+  "person": 0.07339
+ },
+ "std": {
+  "area": 0.16109,
+  "conf": 0.1975,
+  "sharp": 0.10874,
+  "sharp_rel": 0.96302,
+  "center": 0.11716,
+  "cut": 0.13821,
+  "aspect": 0.25712,
+  "bright": 0.13605,
+  "contrast": 0.10699,
+  "colorful": 0.12189,
+  "yellow": 0.01185,
+  "flat": 0.13854,
+  "others": 0.17873,
+  "person": 0.15324
+ }
+}
