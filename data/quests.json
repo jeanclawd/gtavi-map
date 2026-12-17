@@ -698,5 +698,303 @@
       "note": "Placed by hand from the close-up map frame (1:08): the cursor sits on the building between the island's two north-south roads, just above the bridge road; one wider frame matched automatically 15 px away, another disagreed. Rough, within ~30 px."
     },
     "added": "2026-12-14"
+  },
+  {
+    "id": "q-capri-scoop-anis-pixel-lg",
+    "title": "Scoop container: Anis Pixel LG",
+    "category": "quest_ride",
+    "text": "Construction zone at the bottom of Capri, by the north end of the beach. Jump the fence; the yellow Scoop container is blocked by porta-potties and concrete: use one of the bulldozers there to push them away, then open it. Anis Pixel LG, no tracker; sells for $11,000, registers for $4,250.",
+    "x": 1431,
+    "y": 4094,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "And now that it's clear, we can just open this up and then inside will be this car right here. This is going to be called the Anus Pixel LG. It has no tracker on it.",
+      "note": "Matched automatically on one pause-map frame (0:14, 28 inliers) and checked by hand against the beach and pier in the 0:15 close-up; within ~15 px. 'Anus Pixel' in the transcript = Anis Pixel (the video's caption)."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-grassrivers-scoop-declasse-picador",
+    "title": "Scoop container: Declasse Picador (nitrous)",
+    "category": "quest_ride",
+    "text": "Small building on the corner above Grassrivers, south of the Sahara Network Data Center roads. Containers are stacked in front of the Scoop container: move them with the bulldozer. Declasse Picador with a big engine through the hood and nitrous, no tracker; sells for $7,520, registers for $2,950.",
+    "x": 2573,
+    "y": 4826,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "You'll just have to use this bulldozer to move those containers out of the way. And then inside is going to be this car right here. This one is going to be called the Declassee Picador. It has no tracker on it.",
+      "note": "Matched automatically on the 0:46 close-up map frame (27 inliers); 0:45 and 0:47 matched weakly within 13 px. Second container is right next to this one (see the Royal Sanchez pin, offset ~30 px). 'Declassi' in the caption."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-grassrivers-scoop-royal-sanchez",
+    "title": "Scoop container: classic Royal Sanchez dirt bike",
+    "category": "quest_ride",
+    "text": "Right next to the Picador's container on the corner above Grassrivers: the newer Scoop container opens on the right side. Classic Royal Sanchez dirt bike, no tracker; sells for $1,155, registers for $4,000.",
+    "x": 2603,
+    "y": 4826,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "Right here is the new Scoop Container right here. We can just open up on the right side. And then inside of this container is going to be this beautiful dirt bike. This is going to be the classic Royal Sanchez that has no tracker on it.",
+      "note": "Same spot as the Declasse Picador container (the video shows both together); offset ~30 px east so the pins don't overlap."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-port-vice-city-scoop-emerus",
+    "title": "Scoop container: Progen Black Widow Emerus",
+    "category": "quest_ride",
+    "text": "Port Vice City, top right side of the port island, next to a police car. Easiest by boat: climb the ladder and stay sneaky (restricted area). Progen Black Widow Emerus, one of the fastest cars in the game, no tracker; sells for $33,000, registers for $29,900.",
+    "x": 4495,
+    "y": 4198,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "You can just open it up and inside is going to be one of the fastest cars in the entire game. This one is going to be called the Progen Black Widow Emerus. It's going to have no tracker on it.",
+      "note": "Matched automatically on one zoomed-out pause-map frame (1:35, 23 inliers); the close-ups are a tilted 3D view and didn't match. Within ~30 px."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-draper-island-scoop-obsidian-sovereign",
+    "title": "Scoop container: Western Obsidian Sovereign (motorcycle)",
+    "category": "quest_ride",
+    "text": "Draper Island, top right of the island (the refinery by the highway). The container sits up high; the video shows a climbing route (sped up). Western Obsidian Sovereign motorcycle, no tracker; sells for $1,815, registers for $6,115.",
+    "x": 1305,
+    "y": 2115,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "Now that you made it, you can open up the Scoop Container and inside of the container is going to be another motorcycle. This one's called the Western Obsidian Sovereign.",
+      "note": "Placed by hand from the pause-map frames (2:08-2:13): place labels in the zoomed-out frame and the refinery/highway in the close-up; one weak automatic match agreed (2:08). Rough, within ~40 px."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-draper-island-scoop-albany-hermes",
+    "title": "Scoop container: Albany Hermes",
+    "category": "quest_ride",
+    "text": "Left side of Draper Island, on the quay by a docked ship. The Scoop container is hidden behind another one: get into the vehicle there, back up and ram the front container out of the way. Albany (Cuban) Hermes, standard tracker; sells for $6,435, registers for $21,650.",
+    "x": 1095,
+    "y": 2296,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "Just open it up and inside is going to be this beautiful car. This one's called the Albany Cuban Hermes. It does have a standard tracker on it",
+      "note": "Two pause-map frames (2:46, 2:47) matched automatically but 37 px apart; placed between them on the quay above the docked ship seen in the close-up. Within ~25 px. Name as heard ('Cuban Hermes')."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-hamlet-junkyard-scoop-bandito",
+    "title": "Scoop container: Muckspreader Bandito",
+    "category": "quest_ride",
+    "text": "Junkyard at the bottom of Hamlet, south of Boone Speedway. Open the yellow Scoop container. Muckspreader Bandito off-roader with giant rear wheels, no tracker; sells for $715, registers for $4,750.",
+    "x": 2951,
+    "y": 5381,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "You'll see this yellow Scoop Container. You can just open it right up and inside of here is going to be this Muck Spreader Bandito.",
+      "note": "Two pause-map frames (3:21, 3:22) agree within 3 px. 'Muckspreader' in the caption."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-breakwater-quarry-scoop-cliffhanger",
+    "title": "Scoop container: Western Sandblasted Cliffhanger (motorcycle)",
+    "category": "quest_ride",
+    "text": "Breakwater Quarry, North Mariana County, by the small lake: the Scoop container is on top of a stack of containers. Climb from one to the next, then sprint and jump across. Western Sandblasted Cliffhanger motorcycle, no tracker; sells for $2,805, registers for $9,400.",
+    "x": 2523,
+    "y": 4577,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "On top of all these containers, you'll see that Scoop Container on the very top. All we have to do is just jump and climb each one of these until we get to the top.",
+      "note": "Two pause-map frames (3:42, 3:43) agree within 2 px; 'Breakwater Quarry' is labelled in the close-up."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-port-gellhorn-scoop-monster-futo",
+    "title": "Scoop container: Karin Monster Futo",
+    "category": "quest_ride",
+    "text": "Bottom side of Port Gellhorn, just above the criminal compound (by the motorsport workshop). Open the yellow Scoop container. Monster-truck Futo (caption: 'Cairn Monster Futo'), no tracker; sells for $330, registers for $4,750.",
+    "x": 1645,
+    "y": 2833,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "You'll actually find this yellow Scoop Container. You can open it up. This one's called the Karen Monster Food Show.",
+      "note": "Two pause-map frames (4:11, 4:12) agree within 7 px. 'Karen Monster Food Show' = the caption's 'Cairn Monster Futo' (Karin brand)."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-port-gellhorn-scoop-smokescreen-rs",
+    "title": "Scoop container: Nagasaki Smokescreen Carbon RS (motorcycle)",
+    "category": "quest_ride",
+    "text": "Port Gellhorn, just up the road from the Futo container, on the road east of the interstate. The container is blocked by concrete: use the nearby bulldozer. Nagasaki Smokescreen Carbon RS motorcycle, no tracker; sells for $6,765, registers for $2,600.",
+    "x": 1730,
+    "y": 2564,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "All you have to do is get inside of the nearby bulldozer and we can move this up out of the way.",
+      "note": "Two pause-map frames (4:27, 4:28) agree within 2 px."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-port-gellhorn-scoop-chrome-blazer",
+    "title": "Scoop container: Nagasaki Chrome Street Blazer (quad)",
+    "category": "quest_ride",
+    "text": "Port Gellhorn, up the road to the right from the Smokescreen container, across from the garage (Mitchel Auto Center). Break into the container. Nagasaki Chrome Street Blazer four-wheeler, no tracker; sells for $1,430, registers for $4,650.",
+    "x": 1999,
+    "y": 2654,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "You'll see this Scoop Container right here and once we break into it, you'll find this four-wheeler. This one's called the Nagasaki Chrome Street Blazer.",
+      "note": "Two pause-map frames (4:54, 4:55) agree within 1 px; ~45 px from this site's Mitchel Auto Center marker, matching 'across from this garage'."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-port-gellhorn-scoop-cypher",
+    "title": "Scoop container: 'Bernie' Cypher (BMW M2 style)",
+    "category": "quest_ride",
+    "text": "Very bottom of Port Gellhorn: homeless people are fighting nearby. Climb through the fence; the Scoop container is right there. The BMW M2-style Cypher (caption: 'Bernie Cypher'), standard tracker; sells for $3,245, registers for $23,000.",
+    "x": 1644,
+    "y": 2937,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "You can climb through the fence and right here is going to be the Scoop Container and inside is going to be this beautiful car. This is going to be that BMW M2 quality burning cipher.",
+      "note": "Two pause-map frames (5:14, 5:15) agree within 1 px. 'quality burning cipher' = the caption's 'called the Bernie Cypher'."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-vice-city-scoop-coquette",
+    "title": "Scoop container: Invetero Coquette (restoration car)",
+    "category": "quest_ride",
+    "text": "Top of Vice City, just left of Tyrone's, behind a building. Open the Scoop container. Invertro Oblite Coquette (per the caption), a restoration car, standard tracker; sells for $11,925, registers for $29,000.",
+    "x": 3675,
+    "y": 3557,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "Inside this Scoop Container is going to be one of the best restoration cars in the game. This one's called the Inverture Oblite Coquettes.",
+      "note": "Three pause-map frames (5:34-5:36) agree within 2 px. Caption spells it 'Invertro Oblite Coquettes'."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-millport-scoop-bullion-gauntlet",
+    "title": "Scoop container: Bravado Bullion Gauntlet",
+    "category": "quest_ride",
+    "text": "Millport, by the shipyard (top right of the map). The container is blocked by pallets: use one of the vehicles there (forklift) to move them. Bravado Bullion Gauntlet muscle car, standard tracker; sells for $18,000, registers for $7,100.",
+    "x": 3722,
+    "y": 1391,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "Now we can open up the Scoop Container and inside is going to be this beautiful muscle car. This car is called the Rivado Bullion Gauntlet.",
+      "note": "Matched automatically on one pause-map frame (6:00, 18 inliers); the close-up didn't match. Within ~30 px. 'Rivado' = Bravado (caption)."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-lumix-county-scoop-flipside-enduro",
+    "title": "Scoop container: Dinka Flipside Enduro",
+    "category": "quest_ride",
+    "text": "South-west Lummox County, on a winding road east of the highway. Open the Scoop container. Dinka Flipside Enduro dirt bike, no tracker; sells for $715, registers for $2,400.",
+    "x": 2290,
+    "y": 1540,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "The next location is going to be on the southwest side of Lumix County right here on this windy road. You'll see this Scoop Container that you can open up.",
+      "note": "Placed by hand from the place labels in the zoomed-out pause-map frame (6:24: South West Lummox County, San Malo Bay, North Kelly County, Okchiloha Bay) and the winding road in the close-up (6:28); automatic matching failed. Rough, within ~60 px. 'Lumix' = Lummox County; 'Dink of' = Dinka (caption)."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-vice-beach-scoop-amg",
+    "title": "Scoop container: AMG-style sedan",
+    "category": "quest_ride",
+    "text": "Baseball field in Vice Beach's big park. Open the yellow Scoop container: an AMG-style sedan (not named in the video), standard tracker; sells for $3,630, registers for $12,000.",
+    "x": 4622,
+    "y": 3644,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "The next location is going to be in Vice Beach right here at this baseball field. You'll see this yellow Scoop Container when you open it up. Inside is going to be this beautiful AMG.",
+      "note": "Two pause-map frames (6:38, 6:41) agree within 14 px. Car not named; the voice-over calls it an AMG. Close to the Chameleon Skyline pin (different car, parking lot on the park's north edge)."
+    },
+    "added": "2026-12-17"
+  },
+  {
+    "id": "q-vice-city-junkyard-scoop-quad",
+    "title": "Scoop container: four-wheeler (west Vice City junkyard)",
+    "category": "quest_ride",
+    "text": "Junkyard on the west side of Vice City, across the river from the compound. Open the Scoop container: a four-wheeler (not named), no tracker; sells for $1,000, registers for $3,500.",
+    "x": 3487,
+    "y": 3808,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "schlayerr on TikTok",
+      "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+      "quote": "We're going to be in a junkyard and we'll see this Scoop Container right here. We can open this one up and inside is going to be this four-wheeler. It has no tracker on it.",
+      "note": "Four pause-map frames (6:52-6:56) agree within 3 px."
+    },
+    "added": "2026-12-17"
   }
 ]

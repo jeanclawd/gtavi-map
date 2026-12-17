@@ -66,6 +66,23 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Drift Elegy with built-in nitrous, no tracker | Yellow garage, Gellhorn Dragway, Port Gellhorn | vehicle | ☐ |
 | Wrestling champion's trailer (smash 3 bottles, ring fight) | Trailer park east of Boone Speedway, Hamlet | loot | ☐ |
 | Paul Walker's Penumbra FF (Fast & Furious) | House garage, Vespucci Island | vehicle | ☐ |
+| Scoop container: Anis Pixel LG | Construction zone, bottom of Capri | vehicle | ☐ |
+| Scoop container: Declasse Picador (nitrous) | Corner building above Grassrivers | vehicle | ☐ |
+| Scoop container: classic Royal Sanchez dirt bike | Corner building above Grassrivers (next container) | vehicle | ☐ |
+| Scoop container: Progen Black Widow Emerus | Port Vice City, top right | vehicle | ☐ |
+| Scoop container: Western Obsidian Sovereign (motorcycle) | Draper Island, top right | vehicle | ☐ |
+| Scoop container: Albany Hermes | Draper Island, left side quay | vehicle | ☐ |
+| Scoop container: Muckspreader Bandito | Junkyard, bottom of Hamlet | vehicle | ☐ |
+| Scoop container: Western Sandblasted Cliffhanger (motorcycle) | Breakwater Quarry, North Mariana County | vehicle | ☐ |
+| Scoop container: Karin Monster Futo | Bottom of Port Gellhorn, above the criminal compound | vehicle | ☐ |
+| Scoop container: Nagasaki Smokescreen Carbon RS (motorcycle) | Port Gellhorn, east of the interstate | vehicle | ☐ |
+| Scoop container: Nagasaki Chrome Street Blazer (quad) | Port Gellhorn, across from Mitchel Auto Center | vehicle | ☐ |
+| Scoop container: 'Bernie' Cypher (BMW M2 style) | Very bottom of Port Gellhorn | vehicle | ☐ |
+| Scoop container: Invetero Coquette (restoration car) | Top of Vice City, left of Tyrone's | vehicle | ☐ |
+| Scoop container: Bravado Bullion Gauntlet | Millport shipyard | vehicle | ☐ |
+| Scoop container: Dinka Flipside Enduro | South-west Lummox County, winding road | vehicle | ☐ |
+| Scoop container: AMG-style sedan | Vice Beach baseball field | vehicle | ☐ |
+| Scoop container: four-wheeler (west Vice City junkyard) | Junkyard, west Vice City | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -117,6 +134,9 @@ Thirteenth batch: [hazardoushdtv on TikTok, "3 of the Best Hidden Weapons in GTA
 
 Fourteenth batch: [jjfocusgta on TikTok, "5 SECRET Legendary Item Locations in GTA 6"](https://www.tiktok.com/@jjfocusgta/video/7718391676816919810)
 (2026-12-12): the dragway Elegy matched from the map frames, the Hamlet trailer and the Vespucci garage placed by hand; its Draper Island container and Stockyard gold Windsor were already pinned and got it as a second source.
+
+Fifteenth batch: [schlayerr on TikTok, "This is EVERY Scoop Container Car in GTA 6!"](https://www.tiktok.com/@schlayerr/video/7718402193748921631)
+(2026-12-12): 17 Scoop container vehicles. Fourteen matched automatically from the pause-map frames (with a matcher that masks the map's fog and tries several scales), nine of them on two or more agreeing frames; Draper Island top, Draper Island quay and Lummox County placed by hand.
 
 ---
 
