@@ -166,27 +166,35 @@ def vtt_cues(path):
     return cues
 
 def find_quote(quote):
-    """Return (vtt_path, t_start, t_end) of the first transcript whose words contain the quote's opening."""
-    q = norm(quote.split("[...]")[0])[:8]
-    if len(q) < 4:
+    """Return (vtt_path, t_start, t_end) where the quote sits in a whisper transcript.
+
+    Captions repeat stock phrases ("you'll see this yellow Scoop Container"), so every place
+    the quote's opening words occur is scored by how many of the quote's words then follow in
+    order, and the best-matching place wins."""
+    parts = [norm(p) for p in quote.split("[...]") if norm(p)]
+    full = parts[0]
+    if len(full) < 4:
         return None
+    q = full[:6]
+    best = None  # (matched words, vtt, start, end)
     for vtt in glob.glob(os.path.join(TRANSCRIPTS, "*", "*.vtt")):
-        cues = vtt_cues(vtt)
-        words = []  # (word, cue start, cue end)
-        for s, e, txt in cues:
-            for wd in norm(txt):
-                words.append((wd, s, e))
+        words = [(wd, s, e) for s, e, txt in vtt_cues(vtt) for wd in norm(txt)]
         ws = [w for w, _, _ in words]
         for i in range(len(ws) - len(q) + 1):
-            if ws[i:i + len(q)] == q:
-                # quote end: where its last 4 words occur after i
-                qe = norm(quote.split("[...]")[-1])[-4:]
-                end = words[min(i + len(norm(quote)), len(words) - 1)][2]
-                for j in range(i, len(ws) - len(qe) + 1):
-                    if ws[j:j + len(qe)] == qe:
-                        end = words[j + len(qe) - 1][2]; break
-                return vtt, words[i][1], end
-    return None
+            if ws[i:i + len(q)] != q:
+                continue
+            n = 0
+            while n < len(full) and i + n < len(ws) and ws[i + n] == full[n]:
+                n += 1
+            end = words[min(i + n, len(words)) - 1][2]
+            if parts[1:]:  # quotes with [...]: end of the last part, searched close after
+                last = parts[-1][-4:]
+                for j in range(i + n, min(len(ws), i + n + 200) - len(last) + 1):
+                    if ws[j:j + len(last)] == last:
+                        end = words[j + len(last) - 1][2]; break
+            if best is None or n > best[0]:
+                best = (n, vtt, words[i][1], end)
+    return best[1:] if best else None
 
 
 # ---------- videos ----------
@@ -281,7 +289,7 @@ def main():
             nxt = [v[1] for k, v in starts.items() if v[0] == vtt and v[1] > qs0 + 1]
             t0 = max(0.0, qs0 - 3)
             t1 = min([qs0 + 35] + [n - 4 for n in nxt] + [dur])
-            t1 = max(t1, qe + 3)
+            t1 = min(max(t1, qe + 3), qs0 + 45)
             how = f"quote at {qs0:.1f}s in {os.path.basename(os.path.dirname(vtt))}"
         else:
             t0, t1, how = 0.0, dur, "whole video (quote not found in a transcript)"

@@ -383,7 +383,7 @@
    "source": "luko on TikTok",
    "window": [
     23.3,
-    39.0
+    35.3
    ],
    "window_how": "quote at 26.3s in luko-suppressed-gta6",
    "candidates_scored": 4,
@@ -1931,67 +1931,13 @@
    "source": "thiz_ohyja on TikTok",
    "window": [
     7.0,
-    78.7
+    55.0
    ],
    "window_how": "quote at 10.0s in thiz-gtr",
-   "candidates_scored": 157,
+   "candidates_scored": 100,
    "frames": [
     {
-     "file": "q-vice-beach-chameleon-skyline/01_00745.jpg",
-     "t": 74.52,
-     "box": [
-      16,
-      181,
-      685,
-      756
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.6299,
-      "conf": 0.755,
-      "sharp": 0.7005,
-      "sharp_rel": 1.407,
-      "center": 0.0769,
-      "cut": 0.0,
-      "aspect": 0.3178,
-      "bright": 0.2966,
-      "contrast": 0.3034,
-      "colorful": 0.2811,
-      "yellow": 0.0,
-      "flat": 0.3418,
-      "others": 0.0,
-      "person": 0.0
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/02_00715.jpg",
-     "t": 71.52,
-     "box": [
-      68,
-      179,
-      674,
-      672
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.4896,
-      "conf": 0.8218,
-      "sharp": 0.6942,
-      "sharp_rel": 1.7374,
-      "center": 0.0218,
-      "cut": 0.0,
-      "aspect": 0.2617,
-      "bright": 0.2645,
-      "contrast": 0.2928,
-      "colorful": 0.2622,
-      "yellow": 0.0,
-      "flat": 0.3793,
-      "others": 0.2,
-      "person": 0.0
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/03_00190.jpg",
+     "file": "q-vice-beach-chameleon-skyline/01_00190.jpg",
      "t": 19.02,
      "box": [
       11,
@@ -2018,7 +1964,7 @@
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/04_00530.jpg",
+     "file": "q-vice-beach-chameleon-skyline/02_00530.jpg",
      "t": 53.02,
      "box": [
       5,
@@ -2045,61 +1991,7 @@
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/05_00655.jpg",
-     "t": 65.52,
-     "box": [
-      182,
-      427,
-      715,
-      709
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.2462,
-      "conf": 0.8766,
-      "sharp": 0.6024,
-      "sharp_rel": 1.4202,
-      "center": 0.2971,
-      "cut": 0.0,
-      "aspect": 0.1674,
-      "bright": 0.3513,
-      "contrast": 0.3283,
-      "colorful": 0.6123,
-      "yellow": 0.0,
-      "flat": 0.4433,
-      "others": 0.0,
-      "person": 0.0197
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/06_00770.jpg",
-     "t": 77.02,
-     "box": [
-      0,
-      424,
-      711,
-      757
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.3877,
-      "conf": 0.9052,
-      "sharp": 0.5891,
-      "sharp_rel": 2.1887,
-      "center": 0.2783,
-      "cut": 0.25,
-      "aspect": 0.2897,
-      "bright": 0.3543,
-      "contrast": 0.3521,
-      "colorful": 0.4514,
-      "yellow": 0.0,
-      "flat": 0.6598,
-      "others": 0.0,
-      "person": 0.0
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/07_00505.jpg",
+     "file": "q-vice-beach-chameleon-skyline/03_00505.jpg",
      "t": 50.52,
      "box": [
       4,
@@ -2126,61 +2018,7 @@
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/08_00670.jpg",
-     "t": 67.02,
-     "box": [
-      169,
-      382,
-      720,
-      839
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.4124,
-      "conf": 0.8815,
-      "sharp": 0.5626,
-      "sharp_rel": 0.9553,
-      "center": 0.3531,
-      "cut": 0.25,
-      "aspect": 0.2832,
-      "bright": 0.2654,
-      "contrast": 0.2644,
-      "colorful": 0.5709,
-      "yellow": 0.0,
-      "flat": 0.4561,
-      "others": 0.0,
-      "person": 0.0634
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/09_00640.jpg",
-     "t": 64.02,
-     "box": [
-      205,
-      415,
-      611,
-      616
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.1339,
-      "conf": 0.9152,
-      "sharp": 0.6156,
-      "sharp_rel": 2.204,
-      "center": 0.1799,
-      "cut": 0.0,
-      "aspect": 0.2296,
-      "bright": 0.3584,
-      "contrast": 0.3221,
-      "colorful": 0.6002,
-      "yellow": 0.0,
-      "flat": 0.484,
-      "others": 0.2,
-      "person": 0.0
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/10_00240.jpg",
+     "file": "q-vice-beach-chameleon-skyline/04_00240.jpg",
      "t": 24.02,
      "box": [
       154,
@@ -2203,6 +2041,168 @@
       "yellow": 0.0,
       "flat": 0.4909,
       "others": 1.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/05_00205.jpg",
+     "t": 20.52,
+     "box": [
+      85,
+      417,
+      700,
+      726
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.3111,
+      "conf": 0.8069,
+      "sharp": 0.5537,
+      "sharp_rel": 0.6704,
+      "center": 0.254,
+      "cut": 0.0,
+      "aspect": 0.2204,
+      "bright": 0.2785,
+      "contrast": 0.2974,
+      "colorful": 0.5725,
+      "yellow": 0.0,
+      "flat": 0.4867,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/06_00415.jpg",
+     "t": 41.52,
+     "box": [
+      54,
+      195,
+      710,
+      735
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.58,
+      "conf": 0.5258,
+      "sharp": 0.5103,
+      "sharp_rel": 0.8631,
+      "center": 0.0807,
+      "cut": 0.0,
+      "aspect": 0.2763,
+      "bright": 0.1804,
+      "contrast": 0.3035,
+      "colorful": 0.2504,
+      "yellow": 0.0,
+      "flat": 0.587,
+      "others": 0.2,
+      "person": 0.241
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/07_00220.jpg",
+     "t": 22.02,
+     "box": [
+      29,
+      432,
+      703,
+      740
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.3402,
+      "conf": 0.894,
+      "sharp": 0.5197,
+      "sharp_rel": 0.7677,
+      "center": 0.271,
+      "cut": 0.0,
+      "aspect": 0.3129,
+      "bright": 0.2505,
+      "contrast": 0.2559,
+      "colorful": 0.542,
+      "yellow": 0.0,
+      "flat": 0.5702,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/08_00485.jpg",
+     "t": 48.52,
+     "box": [
+      2,
+      232,
+      703,
+      701
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.5391,
+      "conf": 0.6346,
+      "sharp": 0.5239,
+      "sharp_rel": 1.097,
+      "center": 0.0724,
+      "cut": 0.25,
+      "aspect": 0.0701,
+      "bright": 0.1339,
+      "contrast": 0.2952,
+      "colorful": 0.1438,
+      "yellow": 0.0,
+      "flat": 0.5805,
+      "others": 0.4,
+      "person": 0.1827
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/09_00090.jpg",
+     "t": 9.02,
+     "box": [
+      167,
+      431,
+      498,
+      677
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1332,
+      "conf": 0.7962,
+      "sharp": 0.6157,
+      "sharp_rel": 1.8619,
+      "center": 0.2239,
+      "cut": 0.0,
+      "aspect": 0.1751,
+      "bright": 0.4652,
+      "contrast": 0.4983,
+      "colorful": 0.6845,
+      "yellow": 0.0,
+      "flat": 0.5604,
+      "others": 0.6,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/10_00545.jpg",
+     "t": 54.52,
+     "box": [
+      322,
+      422,
+      535,
+      557
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0473,
+      "conf": 0.8246,
+      "sharp": 0.68,
+      "sharp_rel": 3.0,
+      "center": 0.1734,
+      "cut": 0.0,
+      "aspect": 0.013,
+      "bright": 0.3374,
+      "contrast": 0.3814,
+      "colorful": 0.5192,
+      "yellow": 0.0,
+      "flat": 0.6494,
+      "others": 0.0,
       "person": 0.0
      }
     }
@@ -2770,6 +2770,3143 @@
       "flat": 0.5133,
       "others": 0.0,
       "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-capri-scoop-anis-pixel-lg": {
+   "title": "Scoop container: Anis Pixel LG",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    29.3,
+    51.5
+   ],
+   "window_how": "quote at 32.3s in gta-v17",
+   "candidates_scored": 22,
+   "frames": [
+    {
+     "file": "q-capri-scoop-anis-pixel-lg/01_00393.jpg",
+     "t": 39.3,
+     "box": [
+      128,
+      1146,
+      856,
+      1493
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1218,
+      "conf": 0.7159,
+      "sharp": 0.7075,
+      "sharp_rel": 3.0,
+      "center": 0.2721,
+      "cut": 0.0,
+      "aspect": 0.2698,
+      "bright": 0.4236,
+      "contrast": 0.4785,
+      "colorful": 0.2539,
+      "yellow": 0.0,
+      "flat": 0.436,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-capri-scoop-anis-pixel-lg/02_00413.jpg",
+     "t": 41.3,
+     "box": [
+      124,
+      1143,
+      862,
+      1484
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1216,
+      "conf": 0.7456,
+      "sharp": 0.7099,
+      "sharp_rel": 3.0,
+      "center": 0.2677,
+      "cut": 0.0,
+      "aspect": 0.3006,
+      "bright": 0.426,
+      "contrast": 0.4711,
+      "colorful": 0.2642,
+      "yellow": 0.0,
+      "flat": 0.4289,
+      "others": 0.4,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-capri-scoop-anis-pixel-lg/03_00428.jpg",
+     "t": 42.8,
+     "box": [
+      111,
+      1151,
+      884,
+      1482
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1235,
+      "conf": 0.7671,
+      "sharp": 0.6805,
+      "sharp_rel": 3.0,
+      "center": 0.2683,
+      "cut": 0.0,
+      "aspect": 0.3777,
+      "bright": 0.4299,
+      "contrast": 0.4568,
+      "colorful": 0.2593,
+      "yellow": 0.0,
+      "flat": 0.4295,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-capri-scoop-anis-pixel-lg/04_00353.jpg",
+     "t": 35.3,
+     "box": [
+      104,
+      1238,
+      252,
+      1417
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0127,
+      "conf": 0.3312,
+      "sharp": 0.5557,
+      "sharp_rel": 1.2148,
+      "center": 0.5457,
+      "cut": 0.0,
+      "aspect": 0.6666,
+      "bright": 0.1338,
+      "contrast": 0.2791,
+      "colorful": 0.1855,
+      "yellow": 0.0,
+      "flat": 0.5304,
+      "others": 0.0,
+      "person": 0.5579
+     }
+    }
+   ]
+  },
+  "q-grassrivers-scoop-declasse-picador": {
+   "title": "Scoop container: Declasse Picador (nitrous)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    52.5,
+    73.4
+   ],
+   "window_how": "quote at 55.5s in gta-v17",
+   "candidates_scored": 33,
+   "frames": [
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/01_00700.jpg",
+     "t": 70.0,
+     "box": [
+      0,
+      1038,
+      890,
+      1722
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2936,
+      "conf": 0.6887,
+      "sharp": 0.6285,
+      "sharp_rel": 1.7481,
+      "center": 0.3337,
+      "cut": 0.25,
+      "aspect": 0.2066,
+      "bright": 0.4654,
+      "contrast": 0.4147,
+      "colorful": 0.3354,
+      "yellow": 0.0,
+      "flat": 0.3342,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/02_00725.jpg",
+     "t": 72.5,
+     "box": [
+      366,
+      1107,
+      956,
+      1458
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1,
+      "conf": 0.6584,
+      "sharp": 0.6737,
+      "sharp_rel": 2.4808,
+      "center": 0.2857,
+      "cut": 0.0,
+      "aspect": 0.0493,
+      "bright": 0.4448,
+      "contrast": 0.3473,
+      "colorful": 0.3871,
+      "yellow": 0.0,
+      "flat": 0.2732,
+      "others": 0.2,
+      "person": 0.2268
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/03_00670.jpg",
+     "t": 67.0,
+     "box": [
+      4,
+      1043,
+      836,
+      1533
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.197,
+      "conf": 0.4753,
+      "sharp": 0.586,
+      "sharp_rel": 1.005,
+      "center": 0.2882,
+      "cut": 0.0,
+      "aspect": 0.0589,
+      "bright": 0.2656,
+      "contrast": 0.3543,
+      "colorful": 0.2787,
+      "yellow": 0.0,
+      "flat": 0.3487,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/04_00640.jpg",
+     "t": 64.0,
+     "box": [
+      2,
+      932,
+      1080,
+      1507
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2988,
+      "conf": 0.5104,
+      "sharp": 0.5941,
+      "sharp_rel": 1.0423,
+      "center": 0.1914,
+      "cut": 0.5,
+      "aspect": 0.1583,
+      "bright": 0.2906,
+      "contrast": 0.3946,
+      "colorful": 0.2846,
+      "yellow": 0.0,
+      "flat": 0.3302,
+      "others": 0.0,
+      "person": 0.122
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/05_00620.jpg",
+     "t": 62.0,
+     "box": [
+      231,
+      1252,
+      804,
+      1773
+     ],
+     "cls": "boat",
+     "f": {
+      "area": 0.1438,
+      "conf": 0.6751,
+      "sharp": 0.5438,
+      "sharp_rel": 0.8383,
+      "center": 0.4081,
+      "cut": 0.0,
+      "aspect": 0.374,
+      "bright": 0.461,
+      "contrast": 0.4465,
+      "colorful": 0.254,
+      "yellow": 0.0,
+      "flat": 0.3636,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/06_00685.jpg",
+     "t": 68.5,
+     "box": [
+      25,
+      1071,
+      733,
+      1558
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1662,
+      "conf": 0.5234,
+      "sharp": 0.5996,
+      "sharp_rel": 1.5718,
+      "center": 0.3359,
+      "cut": 0.0,
+      "aspect": 0.0962,
+      "bright": 0.3051,
+      "contrast": 0.3749,
+      "colorful": 0.2816,
+      "yellow": 0.0,
+      "flat": 0.3689,
+      "others": 0.0,
+      "person": 0.1945
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/07_00545.jpg",
+     "t": 54.5,
+     "box": [
+      110,
+      882,
+      822,
+      1423
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.1856,
+      "conf": 0.6147,
+      "sharp": 0.5824,
+      "sharp_rel": 0.9328,
+      "center": 0.1719,
+      "cut": 0.0,
+      "aspect": 0.196,
+      "bright": 0.2402,
+      "contrast": 0.3468,
+      "colorful": 0.1936,
+      "yellow": 0.0,
+      "flat": 0.3699,
+      "others": 0.0,
+      "person": 0.2351
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/08_00655.jpg",
+     "t": 65.5,
+     "box": [
+      0,
+      1030,
+      1019,
+      1467
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2151,
+      "conf": 0.8758,
+      "sharp": 0.4757,
+      "sharp_rel": 0.3847,
+      "center": 0.2163,
+      "cut": 0.25,
+      "aspect": 0.3753,
+      "bright": 0.255,
+      "contrast": 0.3447,
+      "colorful": 0.2882,
+      "yellow": 0.0,
+      "flat": 0.3551,
+      "others": 0.0,
+      "person": 0.1859
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-declasse-picador/09_00595.jpg",
+     "t": 59.5,
+     "box": [
+      60,
+      1071,
+      425,
+      1287
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0379,
+      "conf": 0.4998,
+      "sharp": 0.5023,
+      "sharp_rel": 0.5925,
+      "center": 0.422,
+      "cut": 0.0,
+      "aspect": 0.0558,
+      "bright": 0.1343,
+      "contrast": 0.1767,
+      "colorful": 0.0846,
+      "yellow": 0.0,
+      "flat": 0.4043,
+      "others": 0.0,
+      "person": 0.2676
+     }
+    }
+   ]
+  },
+  "q-grassrivers-scoop-royal-sanchez": {
+   "title": "Scoop container: classic Royal Sanchez dirt bike",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    74.4,
+    107.4
+   ],
+   "window_how": "quote at 77.4s in gta-v17",
+   "candidates_scored": 12,
+   "frames": [
+    {
+     "file": "q-grassrivers-scoop-royal-sanchez/01_00879.jpg",
+     "t": 87.9,
+     "box": [
+      345,
+      1061,
+      1038,
+      1719
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.2199,
+      "conf": 0.8532,
+      "sharp": 0.6538,
+      "sharp_rel": 2.1243,
+      "center": 0.3738,
+      "cut": 0.0,
+      "aspect": 0.4165,
+      "bright": 0.3977,
+      "contrast": 0.3615,
+      "colorful": 0.3775,
+      "yellow": 0.0,
+      "flat": 0.2019,
+      "others": 0.0,
+      "person": 0.1124
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-royal-sanchez/02_00859.jpg",
+     "t": 85.9,
+     "box": [
+      279,
+      1071,
+      815,
+      1619
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1417,
+      "conf": 0.2698,
+      "sharp": 0.6642,
+      "sharp_rel": 2.7326,
+      "center": 0.2838,
+      "cut": 0.0,
+      "aspect": 0.493,
+      "bright": 0.3397,
+      "contrast": 0.3486,
+      "colorful": 0.3471,
+      "yellow": 0.0,
+      "flat": 0.3023,
+      "others": 0.0,
+      "person": 0.0049
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-royal-sanchez/03_00894.jpg",
+     "t": 89.4,
+     "box": [
+      510,
+      939,
+      746,
+      1502
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0641,
+      "conf": 0.4436,
+      "sharp": 0.6689,
+      "sharp_rel": 2.7577,
+      "center": 0.2239,
+      "cut": 0.0,
+      "aspect": 1.3393,
+      "bright": 0.3662,
+      "contrast": 0.3316,
+      "colorful": 0.4276,
+      "yellow": 0.0,
+      "flat": 0.1988,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-royal-sanchez/04_00919.jpg",
+     "t": 91.9,
+     "box": [
+      293,
+      936,
+      898,
+      1369
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1262,
+      "conf": 0.3966,
+      "sharp": 0.6351,
+      "sharp_rel": 2.0052,
+      "center": 0.1597,
+      "cut": 0.0,
+      "aspect": 0.1355,
+      "bright": 0.3226,
+      "contrast": 0.3841,
+      "colorful": 0.2844,
+      "yellow": 0.0,
+      "flat": 0.2278,
+      "others": 0.0,
+      "person": 0.2594
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-royal-sanchez/05_00744.jpg",
+     "t": 74.4,
+     "box": [
+      3,
+      1059,
+      828,
+      1469
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.163,
+      "conf": 0.6431,
+      "sharp": 0.642,
+      "sharp_rel": 1.5107,
+      "center": 0.2768,
+      "cut": 0.0,
+      "aspect": 0.2291,
+      "bright": 0.4753,
+      "contrast": 0.3594,
+      "colorful": 0.3932,
+      "yellow": 0.0,
+      "flat": 0.2854,
+      "others": 0.2,
+      "person": 0.3868
+     }
+    },
+    {
+     "file": "q-grassrivers-scoop-royal-sanchez/06_00949.jpg",
+     "t": 94.9,
+     "box": [
+      468,
+      1010,
+      761,
+      1576
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0797,
+      "conf": 0.4696,
+      "sharp": 0.6733,
+      "sharp_rel": 3.0,
+      "center": 0.2642,
+      "cut": 0.0,
+      "aspect": 1.1301,
+      "bright": 0.2856,
+      "contrast": 0.3695,
+      "colorful": 0.2488,
+      "yellow": 0.0,
+      "flat": 0.3448,
+      "others": 0.0,
+      "person": 0.0825
+     }
+    }
+   ]
+  },
+  "q-port-vice-city-scoop-emerus": {
+   "title": "Scoop container: Progen Black Widow Emerus",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    108.4,
+    137.1
+   ],
+   "window_how": "quote at 111.4s in gta-v17",
+   "candidates_scored": 33,
+   "frames": [
+    {
+     "file": "q-port-vice-city-scoop-emerus/01_01274.jpg",
+     "t": 127.4,
+     "box": [
+      106,
+      1030,
+      993,
+      1498
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.2006,
+      "conf": 0.7808,
+      "sharp": 0.6769,
+      "sharp_rel": 2.2147,
+      "center": 0.2244,
+      "cut": 0.0,
+      "aspect": 0.1693,
+      "bright": 0.3454,
+      "contrast": 0.3276,
+      "colorful": 0.3632,
+      "yellow": 0.0,
+      "flat": 0.237,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/02_01219.jpg",
+     "t": 121.9,
+     "box": [
+      130,
+      1085,
+      941,
+      1493
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1596,
+      "conf": 0.6572,
+      "sharp": 0.7115,
+      "sharp_rel": 2.5977,
+      "center": 0.2422,
+      "cut": 0.0,
+      "aspect": 0.2173,
+      "bright": 0.3327,
+      "contrast": 0.3152,
+      "colorful": 0.3519,
+      "yellow": 0.0,
+      "flat": 0.2251,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/03_01189.jpg",
+     "t": 118.9,
+     "box": [
+      133,
+      1110,
+      885,
+      1505
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1434,
+      "conf": 0.7102,
+      "sharp": 0.6978,
+      "sharp_rel": 2.5031,
+      "center": 0.259,
+      "cut": 0.0,
+      "aspect": 0.1729,
+      "bright": 0.3147,
+      "contrast": 0.3111,
+      "colorful": 0.3139,
+      "yellow": 0.0,
+      "flat": 0.2253,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/04_01204.jpg",
+     "t": 120.4,
+     "box": [
+      128,
+      1129,
+      900,
+      1508
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1411,
+      "conf": 0.7609,
+      "sharp": 0.6869,
+      "sharp_rel": 2.4407,
+      "center": 0.2662,
+      "cut": 0.0,
+      "aspect": 0.2406,
+      "bright": 0.3132,
+      "contrast": 0.3018,
+      "colorful": 0.3012,
+      "yellow": 0.0,
+      "flat": 0.221,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/05_01259.jpg",
+     "t": 125.9,
+     "box": [
+      114,
+      1080,
+      987,
+      1492
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1733,
+      "conf": 0.6497,
+      "sharp": 0.6968,
+      "sharp_rel": 2.4249,
+      "center": 0.2404,
+      "cut": 0.0,
+      "aspect": 0.2814,
+      "bright": 0.3277,
+      "contrast": 0.3104,
+      "colorful": 0.3337,
+      "yellow": 0.0,
+      "flat": 0.2346,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/06_01239.jpg",
+     "t": 123.9,
+     "box": [
+      115,
+      1086,
+      974,
+      1494
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1692,
+      "conf": 0.6516,
+      "sharp": 0.689,
+      "sharp_rel": 2.5348,
+      "center": 0.2431,
+      "cut": 0.0,
+      "aspect": 0.2741,
+      "bright": 0.3351,
+      "contrast": 0.3036,
+      "colorful": 0.3417,
+      "yellow": 0.0,
+      "flat": 0.2409,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/07_01164.jpg",
+     "t": 116.4,
+     "box": [
+      169,
+      1096,
+      879,
+      1512
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1426,
+      "conf": 0.4482,
+      "sharp": 0.6939,
+      "sharp_rel": 2.51,
+      "center": 0.2541,
+      "cut": 0.0,
+      "aspect": 0.0636,
+      "bright": 0.3054,
+      "contrast": 0.3166,
+      "colorful": 0.2926,
+      "yellow": 0.0,
+      "flat": 0.2266,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-vice-city-scoop-emerus/08_01084.jpg",
+     "t": 108.4,
+     "box": [
+      414,
+      1078,
+      1046,
+      1365
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0876,
+      "conf": 0.6635,
+      "sharp": 0.7255,
+      "sharp_rel": 3.0,
+      "center": 0.3148,
+      "cut": 0.0,
+      "aspect": 0.3181,
+      "bright": 0.2829,
+      "contrast": 0.4481,
+      "colorful": 0.2243,
+      "yellow": 0.004,
+      "flat": 0.3891,
+      "others": 0.0,
+      "person": 0.148
+     }
+    }
+   ]
+  },
+  "q-draper-island-scoop-obsidian-sovereign": {
+   "title": "Scoop container: Western Obsidian Sovereign (motorcycle)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    138.1,
+    176.1
+   ],
+   "window_how": "quote at 141.1s in gta-v17",
+   "candidates_scored": 31,
+   "frames": [
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/01_01576.jpg",
+     "t": 157.6,
+     "box": [
+      173,
+      1155,
+      797,
+      1496
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1025,
+      "conf": 0.8346,
+      "sharp": 0.6804,
+      "sharp_rel": 3.0,
+      "center": 0.2783,
+      "cut": 0.0,
+      "aspect": 0.1342,
+      "bright": 0.3223,
+      "contrast": 0.3668,
+      "colorful": 0.2132,
+      "yellow": 0.0,
+      "flat": 0.3439,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/02_01711.jpg",
+     "t": 171.1,
+     "box": [
+      448,
+      1137,
+      636,
+      1207
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0064,
+      "conf": 0.6655,
+      "sharp": 0.7281,
+      "sharp_rel": 3.0,
+      "center": 0.1563,
+      "cut": 0.0,
+      "aspect": 0.5046,
+      "bright": 0.4103,
+      "contrast": 0.4305,
+      "colorful": 0.1452,
+      "yellow": 0.0,
+      "flat": 0.3072,
+      "others": 0.2,
+      "person": 0.0525
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/03_01596.jpg",
+     "t": 159.6,
+     "box": [
+      191,
+      1199,
+      802,
+      1500
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0887,
+      "conf": 0.4849,
+      "sharp": 0.6863,
+      "sharp_rel": 3.0,
+      "center": 0.2925,
+      "cut": 0.0,
+      "aspect": 0.2405,
+      "bright": 0.298,
+      "contrast": 0.3502,
+      "colorful": 0.2656,
+      "yellow": 0.0,
+      "flat": 0.3764,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/04_01611.jpg",
+     "t": 161.1,
+     "box": [
+      201,
+      1224,
+      793,
+      1504
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0801,
+      "conf": 0.479,
+      "sharp": 0.6758,
+      "sharp_rel": 2.9908,
+      "center": 0.3031,
+      "cut": 0.0,
+      "aspect": 0.2788,
+      "bright": 0.2736,
+      "contrast": 0.3304,
+      "colorful": 0.2016,
+      "yellow": 0.0,
+      "flat": 0.398,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/05_01636.jpg",
+     "t": 163.6,
+     "box": [
+      270,
+      1118,
+      766,
+      1506
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.093,
+      "conf": 0.4014,
+      "sharp": 0.6753,
+      "sharp_rel": 3.0,
+      "center": 0.2608,
+      "cut": 0.0,
+      "aspect": 0.2249,
+      "bright": 0.2897,
+      "contrast": 0.364,
+      "colorful": 0.1794,
+      "yellow": 0.0,
+      "flat": 0.4183,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/06_01651.jpg",
+     "t": 165.1,
+     "box": [
+      283,
+      1091,
+      731,
+      1515
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0916,
+      "conf": 0.4596,
+      "sharp": 0.68,
+      "sharp_rel": 3.0,
+      "center": 0.2561,
+      "cut": 0.0,
+      "aspect": 0.4122,
+      "bright": 0.2869,
+      "contrast": 0.3831,
+      "colorful": 0.1709,
+      "yellow": 0.0,
+      "flat": 0.4213,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/07_01546.jpg",
+     "t": 154.6,
+     "box": [
+      270,
+      1074,
+      910,
+      1899
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.255,
+      "conf": 0.7882,
+      "sharp": 0.3612,
+      "sharp_rel": 0.2009,
+      "center": 0.3935,
+      "cut": 0.0,
+      "aspect": 0.7234,
+      "bright": 0.1259,
+      "contrast": 0.2583,
+      "colorful": 0.1106,
+      "yellow": 0.0,
+      "flat": 0.6092,
+      "others": 0.0,
+      "person": 0.2752
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/08_01726.jpg",
+     "t": 172.6,
+     "box": [
+      811,
+      1005,
+      1039,
+      1086
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0089,
+      "conf": 0.2636,
+      "sharp": 0.4741,
+      "sharp_rel": 0.7413,
+      "center": 0.5083,
+      "cut": 0.0,
+      "aspect": 0.5639,
+      "bright": 0.2278,
+      "contrast": 0.2508,
+      "colorful": 0.0851,
+      "yellow": 0.0,
+      "flat": 0.3878,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/09_01456.jpg",
+     "t": 145.6,
+     "box": [
+      277,
+      453,
+      438,
+      561
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0083,
+      "conf": 0.2821,
+      "sharp": 0.5412,
+      "sharp_rel": 3.0,
+      "center": 0.4106,
+      "cut": 0.0,
+      "aspect": 0.0671,
+      "bright": 0.28,
+      "contrast": 0.3012,
+      "colorful": 0.1232,
+      "yellow": 0.0,
+      "flat": 0.4486,
+      "others": 0.0,
+      "person": 1.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-obsidian-sovereign/10_01391.jpg",
+     "t": 139.1,
+     "box": [
+      0,
+      694,
+      218,
+      1219
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0551,
+      "conf": 0.5208,
+      "sharp": 0.2827,
+      "sharp_rel": 0.0837,
+      "center": 0.5644,
+      "cut": 0.25,
+      "aspect": 1.3486,
+      "bright": 0.2058,
+      "contrast": 0.2347,
+      "colorful": 0.2056,
+      "yellow": 0.037,
+      "flat": 0.3476,
+      "others": 0.0,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-draper-island-scoop-albany-hermes": {
+   "title": "Scoop container: Albany Hermes",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    183.0,
+    201.5
+   ],
+   "window_how": "quote at 186.0s in gta-v17",
+   "candidates_scored": 48,
+   "frames": [
+    {
+     "file": "q-draper-island-scoop-albany-hermes/01_01915.jpg",
+     "t": 191.5,
+     "box": [
+      88,
+      1134,
+      920,
+      1540
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1628,
+      "conf": 0.8246,
+      "sharp": 0.6162,
+      "sharp_rel": 1.6901,
+      "center": 0.2814,
+      "cut": 0.0,
+      "aspect": 0.2476,
+      "bright": 0.347,
+      "contrast": 0.3653,
+      "colorful": 0.3634,
+      "yellow": 0.0,
+      "flat": 0.343,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-albany-hermes/02_01890.jpg",
+     "t": 189.0,
+     "box": [
+      142,
+      1138,
+      841,
+      1545
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.137,
+      "conf": 0.7705,
+      "sharp": 0.6212,
+      "sharp_rel": 2.1489,
+      "center": 0.288,
+      "cut": 0.0,
+      "aspect": 0.0713,
+      "bright": 0.3852,
+      "contrast": 0.336,
+      "colorful": 0.3937,
+      "yellow": 0.0,
+      "flat": 0.3518,
+      "others": 0.2,
+      "person": 0.1213
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-albany-hermes/03_01930.jpg",
+     "t": 193.0,
+     "box": [
+      62,
+      1126,
+      1002,
+      1533
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1844,
+      "conf": 0.8039,
+      "sharp": 0.6167,
+      "sharp_rel": 1.244,
+      "center": 0.2723,
+      "cut": 0.0,
+      "aspect": 0.3675,
+      "bright": 0.343,
+      "contrast": 0.3775,
+      "colorful": 0.3446,
+      "yellow": 0.0,
+      "flat": 0.36,
+      "others": 0.4,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-albany-hermes/04_01955.jpg",
+     "t": 195.5,
+     "box": [
+      114,
+      1142,
+      1061,
+      1494
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1607,
+      "conf": 0.8213,
+      "sharp": 0.6266,
+      "sharp_rel": 1.5363,
+      "center": 0.2706,
+      "cut": 0.0,
+      "aspect": 0.5203,
+      "bright": 0.2994,
+      "contrast": 0.3712,
+      "colorful": 0.3372,
+      "yellow": 0.0,
+      "flat": 0.3585,
+      "others": 0.2,
+      "person": 0.003
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-albany-hermes/05_01990.jpg",
+     "t": 199.0,
+     "box": [
+      49,
+      1142,
+      1080,
+      1481
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1686,
+      "conf": 0.8424,
+      "sharp": 0.6202,
+      "sharp_rel": 1.8717,
+      "center": 0.261,
+      "cut": 0.25,
+      "aspect": 0.6424,
+      "bright": 0.2524,
+      "contrast": 0.3383,
+      "colorful": 0.3044,
+      "yellow": 0.0,
+      "flat": 0.3652,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-draper-island-scoop-albany-hermes/06_01970.jpg",
+     "t": 197.0,
+     "box": [
+      79,
+      1140,
+      1080,
+      1484
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1658,
+      "conf": 0.8214,
+      "sharp": 0.6308,
+      "sharp_rel": 1.7538,
+      "center": 0.2644,
+      "cut": 0.25,
+      "aspect": 0.6004,
+      "bright": 0.2749,
+      "contrast": 0.3563,
+      "colorful": 0.3206,
+      "yellow": 0.0,
+      "flat": 0.3604,
+      "others": 0.4,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-hamlet-junkyard-scoop-bandito": {
+   "title": "Scoop container: Muckspreader Bandito",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    202.5,
+    222.0
+   ],
+   "window_how": "quote at 205.5s in gta-v17",
+   "candidates_scored": 15,
+   "frames": [
+    {
+     "file": "q-hamlet-junkyard-scoop-bandito/01_02140.jpg",
+     "t": 214.0,
+     "box": [
+      191,
+      1121,
+      856,
+      1541
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1346,
+      "conf": 0.6606,
+      "sharp": 0.6856,
+      "sharp_rel": 2.5858,
+      "center": 0.2738,
+      "cut": 0.0,
+      "aspect": 0.0107,
+      "bright": 0.4037,
+      "contrast": 0.4136,
+      "colorful": 0.2376,
+      "yellow": 0.0,
+      "flat": 0.2669,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-hamlet-junkyard-scoop-bandito/02_02110.jpg",
+     "t": 211.0,
+     "box": [
+      260,
+      1135,
+      797,
+      1531
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1025,
+      "conf": 0.6719,
+      "sharp": 0.71,
+      "sharp_rel": 2.8442,
+      "center": 0.275,
+      "cut": 0.0,
+      "aspect": 0.1638,
+      "bright": 0.432,
+      "contrast": 0.4125,
+      "colorful": 0.2592,
+      "yellow": 0.0036,
+      "flat": 0.2855,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-hamlet-junkyard-scoop-bandito/03_02125.jpg",
+     "t": 212.5,
+     "box": [
+      215,
+      1120,
+      828,
+      1528
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1207,
+      "conf": 0.5397,
+      "sharp": 0.7221,
+      "sharp_rel": 2.3775,
+      "center": 0.2693,
+      "cut": 0.0,
+      "aspect": 0.0631,
+      "bright": 0.4185,
+      "contrast": 0.4187,
+      "colorful": 0.2413,
+      "yellow": 0.0,
+      "flat": 0.2574,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-hamlet-junkyard-scoop-bandito/04_02180.jpg",
+     "t": 218.0,
+     "box": [
+      283,
+      1152,
+      795,
+      1465
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0774,
+      "conf": 0.3238,
+      "sharp": 0.7166,
+      "sharp_rel": 3.0,
+      "center": 0.2569,
+      "cut": 0.0,
+      "aspect": 0.0234,
+      "bright": 0.4679,
+      "contrast": 0.3313,
+      "colorful": 0.3361,
+      "yellow": 0.0,
+      "flat": 0.2409,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-hamlet-junkyard-scoop-bandito/05_02205.jpg",
+     "t": 220.5,
+     "box": [
+      480,
+      713,
+      640,
+      871
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.0123,
+      "conf": 0.4921,
+      "sharp": 0.7823,
+      "sharp_rel": 3.0,
+      "center": 0.1264,
+      "cut": 0.0,
+      "aspect": 0.4574,
+      "bright": 0.4695,
+      "contrast": 0.4623,
+      "colorful": 0.1351,
+      "yellow": 0.0,
+      "flat": 0.2614,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-hamlet-junkyard-scoop-bandito/06_02055.jpg",
+     "t": 205.5,
+     "box": [
+      822,
+      1189,
+      1080,
+      1362
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0215,
+      "conf": 0.7532,
+      "sharp": 0.4687,
+      "sharp_rel": 0.2066,
+      "center": 0.5861,
+      "cut": 0.25,
+      "aspect": 0.069,
+      "bright": 0.3432,
+      "contrast": 0.3009,
+      "colorful": 0.2253,
+      "yellow": 0.0,
+      "flat": 0.3156,
+      "others": 0.0,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-breakwater-quarry-scoop-cliffhanger": {
+   "title": "Scoop container: Western Sandblasted Cliffhanger (motorcycle)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    223.0,
+    252.1
+   ],
+   "window_how": "quote at 226.0s in gta-v17",
+   "candidates_scored": 18,
+   "frames": [
+    {
+     "file": "q-breakwater-quarry-scoop-cliffhanger/01_02410.jpg",
+     "t": 241.0,
+     "box": [
+      337,
+      1115,
+      763,
+      1401
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0587,
+      "conf": 0.7546,
+      "sharp": 0.6431,
+      "sharp_rel": 2.4939,
+      "center": 0.2196,
+      "cut": 0.0,
+      "aspect": 0.0731,
+      "bright": 0.19,
+      "contrast": 0.2431,
+      "colorful": 0.0824,
+      "yellow": 0.0,
+      "flat": 0.3435,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-breakwater-quarry-scoop-cliffhanger/02_02425.jpg",
+     "t": 242.5,
+     "box": [
+      329,
+      1123,
+      779,
+      1395
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0592,
+      "conf": 0.3868,
+      "sharp": 0.6491,
+      "sharp_rel": 1.6752,
+      "center": 0.2211,
+      "cut": 0.0,
+      "aspect": 0.0305,
+      "bright": 0.1843,
+      "contrast": 0.2232,
+      "colorful": 0.0868,
+      "yellow": 0.0,
+      "flat": 0.3376,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-breakwater-quarry-scoop-cliffhanger/03_02280.jpg",
+     "t": 228.0,
+     "box": [
+      436,
+      1516,
+      650,
+      1653
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0141,
+      "conf": 0.6276,
+      "sharp": 0.7174,
+      "sharp_rel": 3.0,
+      "center": 0.4599,
+      "cut": 0.0,
+      "aspect": 0.0201,
+      "bright": 0.3282,
+      "contrast": 0.3476,
+      "colorful": 0.266,
+      "yellow": 0.0,
+      "flat": 0.6342,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-breakwater-quarry-scoop-cliffhanger/04_02265.jpg",
+     "t": 226.5,
+     "box": [
+      478,
+      1468,
+      749,
+      1606
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.018,
+      "conf": 0.591,
+      "sharp": 0.7124,
+      "sharp_rel": 3.0,
+      "center": 0.436,
+      "cut": 0.0,
+      "aspect": 0.2025,
+      "bright": 0.3182,
+      "contrast": 0.3406,
+      "colorful": 0.2606,
+      "yellow": 0.0,
+      "flat": 0.639,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-breakwater-quarry-scoop-cliffhanger/05_02495.jpg",
+     "t": 249.5,
+     "box": [
+      326,
+      1121,
+      810,
+      1366
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.057,
+      "conf": 0.27,
+      "sharp": 0.6212,
+      "sharp_rel": 1.4471,
+      "center": 0.2121,
+      "cut": 0.0,
+      "aspect": 0.2119,
+      "bright": 0.1542,
+      "contrast": 0.2133,
+      "colorful": 0.0946,
+      "yellow": 0.0,
+      "flat": 0.3524,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-breakwater-quarry-scoop-cliffhanger/06_02395.jpg",
+     "t": 239.5,
+     "box": [
+      232,
+      1119,
+      1072,
+      1594
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1922,
+      "conf": 0.2506,
+      "sharp": 0.489,
+      "sharp_rel": 0.6694,
+      "center": 0.3269,
+      "cut": 0.0,
+      "aspect": 0.1005,
+      "bright": 0.1577,
+      "contrast": 0.2818,
+      "colorful": 0.1288,
+      "yellow": 0.0,
+      "flat": 0.5293,
+      "others": 0.0,
+      "person": 0.5837
+     }
+    }
+   ]
+  },
+  "q-port-gellhorn-scoop-monster-futo": {
+   "title": "Scoop container: Karin Monster Futo",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    253.1,
+    271.4
+   ],
+   "window_how": "quote at 256.1s in gta-v17",
+   "candidates_scored": 29,
+   "frames": [
+    {
+     "file": "q-port-gellhorn-scoop-monster-futo/01_02571.jpg",
+     "t": 257.1,
+     "box": [
+      128,
+      638,
+      1041,
+      1515
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3864,
+      "conf": 0.4936,
+      "sharp": 0.5136,
+      "sharp_rel": 0.9635,
+      "center": 0.1038,
+      "cut": 0.0,
+      "aspect": 0.4299,
+      "bright": 0.2538,
+      "contrast": 0.1922,
+      "colorful": 0.355,
+      "yellow": 0.0,
+      "flat": 0.4635,
+      "others": 0.0,
+      "person": 0.123
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-monster-futo/02_02626.jpg",
+     "t": 262.6,
+     "box": [
+      165,
+      1116,
+      945,
+      1478
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1363,
+      "conf": 0.8914,
+      "sharp": 0.4059,
+      "sharp_rel": 0.2766,
+      "center": 0.2487,
+      "cut": 0.0,
+      "aspect": 0.2979,
+      "bright": 0.1465,
+      "contrast": 0.1397,
+      "colorful": 0.099,
+      "yellow": 0.0,
+      "flat": 0.3969,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-monster-futo/03_02591.jpg",
+     "t": 259.1,
+     "box": [
+      270,
+      1184,
+      905,
+      1534
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1075,
+      "conf": 0.9032,
+      "sharp": 0.4285,
+      "sharp_rel": 0.3675,
+      "center": 0.3005,
+      "cut": 0.0,
+      "aspect": 0.1255,
+      "bright": 0.1433,
+      "contrast": 0.1347,
+      "colorful": 0.1,
+      "yellow": 0.0,
+      "flat": 0.4237,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-monster-futo/04_02611.jpg",
+     "t": 261.1,
+     "box": [
+      185,
+      1109,
+      921,
+      1478
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1311,
+      "conf": 0.8805,
+      "sharp": 0.4021,
+      "sharp_rel": 0.3511,
+      "center": 0.2461,
+      "cut": 0.0,
+      "aspect": 0.22,
+      "bright": 0.1428,
+      "contrast": 0.1298,
+      "colorful": 0.106,
+      "yellow": 0.0,
+      "flat": 0.4265,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-monster-futo/05_02646.jpg",
+     "t": 264.6,
+     "box": [
+      158,
+      1123,
+      1000,
+      1464
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1388,
+      "conf": 0.9007,
+      "sharp": 0.4077,
+      "sharp_rel": 0.2614,
+      "center": 0.2509,
+      "cut": 0.0,
+      "aspect": 0.433,
+      "bright": 0.1483,
+      "contrast": 0.1307,
+      "colorful": 0.0961,
+      "yellow": 0.0,
+      "flat": 0.4211,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-monster-futo/06_02661.jpg",
+     "t": 266.1,
+     "box": [
+      189,
+      1125,
+      994,
+      1458
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1295,
+      "conf": 0.884,
+      "sharp": 0.361,
+      "sharp_rel": 0.1844,
+      "center": 0.2534,
+      "cut": 0.0,
+      "aspect": 0.4119,
+      "bright": 0.1417,
+      "contrast": 0.1148,
+      "colorful": 0.0974,
+      "yellow": 0.0,
+      "flat": 0.4336,
+      "others": 0.0,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-port-gellhorn-scoop-smokescreen-rs": {
+   "title": "Scoop container: Nagasaki Smokescreen Carbon RS (motorcycle)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    272.4,
+    296.0
+   ],
+   "window_how": "quote at 275.4s in gta-v17",
+   "candidates_scored": 33,
+   "frames": [
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/01_02889.jpg",
+     "t": 288.9,
+     "box": [
+      172,
+      1025,
+      842,
+      1454
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1387,
+      "conf": 0.9017,
+      "sharp": 0.662,
+      "sharp_rel": 2.9463,
+      "center": 0.2103,
+      "cut": 0.0,
+      "aspect": 0.0254,
+      "bright": 0.5524,
+      "contrast": 0.411,
+      "colorful": 0.3433,
+      "yellow": 0.0,
+      "flat": 0.3109,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/02_02859.jpg",
+     "t": 285.9,
+     "box": [
+      184,
+      1029,
+      816,
+      1451
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1287,
+      "conf": 0.8937,
+      "sharp": 0.6654,
+      "sharp_rel": 3.0,
+      "center": 0.213,
+      "cut": 0.0,
+      "aspect": 0.0666,
+      "bright": 0.5407,
+      "contrast": 0.4194,
+      "colorful": 0.3301,
+      "yellow": 0.0,
+      "flat": 0.3228,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/03_02934.jpg",
+     "t": 293.4,
+     "box": [
+      180,
+      1026,
+      863,
+      1447
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1386,
+      "conf": 0.8977,
+      "sharp": 0.6603,
+      "sharp_rel": 2.8576,
+      "center": 0.2053,
+      "cut": 0.0,
+      "aspect": 0.0147,
+      "bright": 0.5546,
+      "contrast": 0.4052,
+      "colorful": 0.3404,
+      "yellow": 0.0,
+      "flat": 0.3419,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/04_02904.jpg",
+     "t": 290.4,
+     "box": [
+      185,
+      1031,
+      861,
+      1453
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1374,
+      "conf": 0.891,
+      "sharp": 0.6574,
+      "sharp_rel": 2.4068,
+      "center": 0.2088,
+      "cut": 0.0,
+      "aspect": 0.0001,
+      "bright": 0.5578,
+      "contrast": 0.4126,
+      "colorful": 0.3418,
+      "yellow": 0.0,
+      "flat": 0.3189,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/05_02874.jpg",
+     "t": 287.4,
+     "box": [
+      185,
+      1032,
+      830,
+      1451
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1303,
+      "conf": 0.8915,
+      "sharp": 0.6663,
+      "sharp_rel": 2.0748,
+      "center": 0.2118,
+      "cut": 0.0,
+      "aspect": 0.0386,
+      "bright": 0.5427,
+      "contrast": 0.4158,
+      "colorful": 0.339,
+      "yellow": 0.0,
+      "flat": 0.3092,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/06_02774.jpg",
+     "t": 277.4,
+     "box": [
+      282,
+      1352,
+      833,
+      1774
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.1122,
+      "conf": 0.5008,
+      "sharp": 0.689,
+      "sharp_rel": 2.6458,
+      "center": 0.4447,
+      "cut": 0.0,
+      "aspect": 0.2045,
+      "bright": 0.568,
+      "contrast": 0.4508,
+      "colorful": 0.3255,
+      "yellow": 0.0,
+      "flat": 0.3525,
+      "others": 0.4,
+      "person": 0.0211
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/07_02754.jpg",
+     "t": 275.4,
+     "box": [
+      645,
+      1156,
+      991,
+      1423
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0445,
+      "conf": 0.685,
+      "sharp": 0.6981,
+      "sharp_rel": 2.8053,
+      "center": 0.4376,
+      "cut": 0.0,
+      "aspect": 0.214,
+      "bright": 0.6209,
+      "contrast": 0.4108,
+      "colorful": 0.3397,
+      "yellow": 0.0,
+      "flat": 0.3844,
+      "others": 0.8,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-smokescreen-rs/08_02799.jpg",
+     "t": 279.9,
+     "box": [
+      348,
+      959,
+      654,
+      1693
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1079,
+      "conf": 0.3452,
+      "sharp": 0.6745,
+      "sharp_rel": 3.0,
+      "center": 0.2745,
+      "cut": 0.0,
+      "aspect": 1.3473,
+      "bright": 0.6017,
+      "contrast": 0.3662,
+      "colorful": 0.3499,
+      "yellow": 0.0,
+      "flat": 0.3167,
+      "others": 0.0,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-port-gellhorn-scoop-chrome-blazer": {
+   "title": "Scoop container: Nagasaki Chrome Street Blazer (quad)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    297.0,
+    316.0
+   ],
+   "window_how": "quote at 300.0s in gta-v17",
+   "candidates_scored": 30,
+   "frames": [
+    {
+     "file": "q-port-gellhorn-scoop-chrome-blazer/01_03110.jpg",
+     "t": 311.0,
+     "box": [
+      254,
+      1131,
+      850,
+      1488
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1026,
+      "conf": 0.8963,
+      "sharp": 0.6867,
+      "sharp_rel": 2.8323,
+      "center": 0.2582,
+      "cut": 0.0,
+      "aspect": 0.044,
+      "bright": 0.5197,
+      "contrast": 0.4413,
+      "colorful": 0.2899,
+      "yellow": 0.0,
+      "flat": 0.2582,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-chrome-blazer/02_03095.jpg",
+     "t": 309.5,
+     "box": [
+      249,
+      1137,
+      840,
+      1493
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1016,
+      "conf": 0.859,
+      "sharp": 0.6767,
+      "sharp_rel": 2.8565,
+      "center": 0.2614,
+      "cut": 0.0,
+      "aspect": 0.0381,
+      "bright": 0.5216,
+      "contrast": 0.4443,
+      "colorful": 0.2862,
+      "yellow": 0.0,
+      "flat": 0.2518,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-chrome-blazer/03_03045.jpg",
+     "t": 304.5,
+     "box": [
+      271,
+      1152,
+      800,
+      1528
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0958,
+      "conf": 0.8231,
+      "sharp": 0.6911,
+      "sharp_rel": 2.9823,
+      "center": 0.2798,
+      "cut": 0.0,
+      "aspect": 0.1264,
+      "bright": 0.5454,
+      "contrast": 0.4615,
+      "colorful": 0.2846,
+      "yellow": 0.0,
+      "flat": 0.2494,
+      "others": 0.4,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-chrome-blazer/04_03070.jpg",
+     "t": 307.0,
+     "box": [
+      249,
+      1140,
+      829,
+      1498
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1002,
+      "conf": 0.8305,
+      "sharp": 0.6938,
+      "sharp_rel": 2.623,
+      "center": 0.2645,
+      "cut": 0.0,
+      "aspect": 0.0106,
+      "bright": 0.5344,
+      "contrast": 0.4531,
+      "colorful": 0.2851,
+      "yellow": 0.0,
+      "flat": 0.2437,
+      "others": 0.4,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-chrome-blazer/05_03125.jpg",
+     "t": 312.5,
+     "box": [
+      999,
+      870,
+      1065,
+      969
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.0032,
+      "conf": 0.2633,
+      "sharp": 0.5779,
+      "sharp_rel": 1.0531,
+      "center": 0.6449,
+      "cut": 0.0,
+      "aspect": 0.8636,
+      "bright": 0.4575,
+      "contrast": 0.37,
+      "colorful": 0.2289,
+      "yellow": 0.0,
+      "flat": 0.2727,
+      "others": 0.2,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-port-gellhorn-scoop-cypher": {
+   "title": "Scoop container: 'Bernie' Cypher (BMW M2 style)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    317.0,
+    338.5
+   ],
+   "window_how": "quote at 320.0s in gta-v17",
+   "candidates_scored": 36,
+   "frames": [
+    {
+     "file": "q-port-gellhorn-scoop-cypher/01_03250.jpg",
+     "t": 325.0,
+     "box": [
+      242,
+      1133,
+      823,
+      1494
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.101,
+      "conf": 0.891,
+      "sharp": 0.6967,
+      "sharp_rel": 3.0,
+      "center": 0.2604,
+      "cut": 0.0,
+      "aspect": 0.0061,
+      "bright": 0.5272,
+      "contrast": 0.452,
+      "colorful": 0.3334,
+      "yellow": 0.0,
+      "flat": 0.2365,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-cypher/02_03275.jpg",
+     "t": 327.5,
+     "box": [
+      221,
+      1133,
+      881,
+      1478
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1099,
+      "conf": 0.8023,
+      "sharp": 0.6669,
+      "sharp_rel": 2.7027,
+      "center": 0.2551,
+      "cut": 0.0,
+      "aspect": 0.1767,
+      "bright": 0.5103,
+      "contrast": 0.4358,
+      "colorful": 0.329,
+      "yellow": 0.0,
+      "flat": 0.2458,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-cypher/03_03330.jpg",
+     "t": 333.0,
+     "box": [
+      195,
+      1132,
+      973,
+      1439
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1152,
+      "conf": 0.8697,
+      "sharp": 0.6856,
+      "sharp_rel": 2.6477,
+      "center": 0.2464,
+      "cut": 0.0,
+      "aspect": 0.4603,
+      "bright": 0.4883,
+      "contrast": 0.4412,
+      "colorful": 0.3287,
+      "yellow": 0.0,
+      "flat": 0.2401,
+      "others": 0.8,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-cypher/04_03305.jpg",
+     "t": 330.5,
+     "box": [
+      200,
+      1126,
+      937,
+      1464
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1202,
+      "conf": 0.7333,
+      "sharp": 0.6804,
+      "sharp_rel": 2.2385,
+      "center": 0.2494,
+      "cut": 0.0,
+      "aspect": 0.3097,
+      "bright": 0.4995,
+      "contrast": 0.4331,
+      "colorful": 0.3313,
+      "yellow": 0.0,
+      "flat": 0.2405,
+      "others": 0.4,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-scoop-cypher/05_03290.jpg",
+     "t": 329.0,
+     "box": [
+      661,
+      944,
+      837,
+      1014
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.006,
+      "conf": 0.5647,
+      "sharp": 0.7563,
+      "sharp_rel": 3.0,
+      "center": 0.2741,
+      "cut": 0.0,
+      "aspect": 0.4435,
+      "bright": 0.4253,
+      "contrast": 0.3844,
+      "colorful": 0.2504,
+      "yellow": 0.0,
+      "flat": 0.2459,
+      "others": 0.2,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-vice-city-scoop-coquette": {
+   "title": "Scoop container: Invetero Coquette (restoration car)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    339.5,
+    367.0
+   ],
+   "window_how": "quote at 342.5s in gta-v17",
+   "candidates_scored": 40,
+   "frames": [
+    {
+     "file": "q-vice-city-scoop-coquette/01_03535.jpg",
+     "t": 353.5,
+     "box": [
+      291,
+      1084,
+      950,
+      1408
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.103,
+      "conf": 0.867,
+      "sharp": 0.6803,
+      "sharp_rel": 2.0191,
+      "center": 0.2359,
+      "cut": 0.0,
+      "aspect": 0.2401,
+      "bright": 0.4594,
+      "contrast": 0.3472,
+      "colorful": 0.2602,
+      "yellow": 0.0,
+      "flat": 0.2815,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/02_03585.jpg",
+     "t": 358.5,
+     "box": [
+      145,
+      1070,
+      1002,
+      1391
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1328,
+      "conf": 0.8115,
+      "sharp": 0.6695,
+      "sharp_rel": 2.289,
+      "center": 0.2037,
+      "cut": 0.0,
+      "aspect": 0.5113,
+      "bright": 0.4366,
+      "contrast": 0.3764,
+      "colorful": 0.256,
+      "yellow": 0.0,
+      "flat": 0.3026,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/03_03565.jpg",
+     "t": 356.5,
+     "box": [
+      145,
+      1072,
+      980,
+      1402
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1329,
+      "conf": 0.8272,
+      "sharp": 0.6701,
+      "sharp_rel": 1.8505,
+      "center": 0.2064,
+      "cut": 0.0,
+      "aspect": 0.4594,
+      "bright": 0.4461,
+      "contrast": 0.3619,
+      "colorful": 0.2605,
+      "yellow": 0.0,
+      "flat": 0.2866,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/04_03465.jpg",
+     "t": 346.5,
+     "box": [
+      215,
+      1073,
+      835,
+      1410
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1008,
+      "conf": 0.8555,
+      "sharp": 0.6469,
+      "sharp_rel": 1.6887,
+      "center": 0.2085,
+      "cut": 0.0,
+      "aspect": 0.1386,
+      "bright": 0.4623,
+      "contrast": 0.3173,
+      "colorful": 0.2686,
+      "yellow": 0.0,
+      "flat": 0.3418,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/05_03505.jpg",
+     "t": 350.5,
+     "box": [
+      151,
+      1078,
+      926,
+      1421
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.128,
+      "conf": 0.8054,
+      "sharp": 0.647,
+      "sharp_rel": 1.8269,
+      "center": 0.2133,
+      "cut": 0.0,
+      "aspect": 0.3471,
+      "bright": 0.4533,
+      "contrast": 0.3153,
+      "colorful": 0.2539,
+      "yellow": 0.0,
+      "flat": 0.3147,
+      "others": 0.0,
+      "person": 0.0316
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/06_03485.jpg",
+     "t": 348.5,
+     "box": [
+      175,
+      1073,
+      881,
+      1410
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1147,
+      "conf": 0.8314,
+      "sharp": 0.6359,
+      "sharp_rel": 1.2921,
+      "center": 0.2078,
+      "cut": 0.0,
+      "aspect": 0.2704,
+      "bright": 0.4607,
+      "contrast": 0.3038,
+      "colorful": 0.2572,
+      "yellow": 0.0,
+      "flat": 0.3154,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/07_03520.jpg",
+     "t": 352.0,
+     "box": [
+      337,
+      1085,
+      943,
+      1409
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0946,
+      "conf": 0.8609,
+      "sharp": 0.6739,
+      "sharp_rel": 2.0754,
+      "center": 0.2487,
+      "cut": 0.0,
+      "aspect": 0.1558,
+      "bright": 0.4594,
+      "contrast": 0.3386,
+      "colorful": 0.2652,
+      "yellow": 0.0,
+      "flat": 0.2966,
+      "others": 0.0,
+      "person": 0.2407
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/08_03665.jpg",
+     "t": 366.5,
+     "box": [
+      6,
+      831,
+      1080,
+      1504
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3488,
+      "conf": 0.8749,
+      "sharp": 0.4531,
+      "sharp_rel": 0.502,
+      "center": 0.1528,
+      "cut": 0.25,
+      "aspect": 0.003,
+      "bright": 0.2524,
+      "contrast": 0.4212,
+      "colorful": 0.2092,
+      "yellow": 0.0,
+      "flat": 0.4526,
+      "others": 0.0,
+      "person": 0.1056
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/09_03550.jpg",
+     "t": 355.0,
+     "box": [
+      125,
+      1078,
+      970,
+      1408
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1345,
+      "conf": 0.85,
+      "sharp": 0.665,
+      "sharp_rel": 1.8642,
+      "center": 0.2086,
+      "cut": 0.0,
+      "aspect": 0.471,
+      "bright": 0.451,
+      "contrast": 0.349,
+      "colorful": 0.2553,
+      "yellow": 0.0,
+      "flat": 0.2813,
+      "others": 0.0,
+      "person": 0.2965
+     }
+    },
+    {
+     "file": "q-vice-city-scoop-coquette/10_03405.jpg",
+     "t": 340.5,
+     "box": [
+      0,
+      654,
+      977,
+      1378
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3411,
+      "conf": 0.2543,
+      "sharp": 0.5368,
+      "sharp_rel": 0.8516,
+      "center": 0.0792,
+      "cut": 0.25,
+      "aspect": 0.1703,
+      "bright": 0.4734,
+      "contrast": 0.5872,
+      "colorful": 0.3921,
+      "yellow": 0.027,
+      "flat": 0.6084,
+      "others": 0.0,
+      "person": 0.0571
+     }
+    }
+   ]
+  },
+  "q-millport-scoop-bullion-gauntlet": {
+   "title": "Scoop container: Bravado Bullion Gauntlet",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    368.0,
+    380.9
+   ],
+   "window_how": "quote at 371.0s in gta-v17",
+   "candidates_scored": 16,
+   "frames": [
+    {
+     "file": "q-millport-scoop-bullion-gauntlet/01_03760.jpg",
+     "t": 376.0,
+     "box": [
+      298,
+      1174,
+      789,
+      1483
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0732,
+      "conf": 0.7201,
+      "sharp": 0.6237,
+      "sharp_rel": 2.4067,
+      "center": 0.2717,
+      "cut": 0.0,
+      "aspect": 0.0048,
+      "bright": 0.1985,
+      "contrast": 0.2235,
+      "colorful": 0.2134,
+      "yellow": 0.0,
+      "flat": 0.366,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-millport-scoop-bullion-gauntlet/02_03780.jpg",
+     "t": 378.0,
+     "box": [
+      235,
+      1165,
+      851,
+      1481
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0939,
+      "conf": 0.7898,
+      "sharp": 0.6037,
+      "sharp_rel": 1.54,
+      "center": 0.2672,
+      "cut": 0.0,
+      "aspect": 0.1969,
+      "bright": 0.2183,
+      "contrast": 0.231,
+      "colorful": 0.2388,
+      "yellow": 0.0,
+      "flat": 0.328,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-millport-scoop-bullion-gauntlet/03_03680.jpg",
+     "t": 368.0,
+     "box": [
+      34,
+      1190,
+      871,
+      1672
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.1947,
+      "conf": 0.6979,
+      "sharp": 0.5011,
+      "sharp_rel": 0.5262,
+      "center": 0.3652,
+      "cut": 0.0,
+      "aspect": 0.0807,
+      "bright": 0.1814,
+      "contrast": 0.1715,
+      "colorful": 0.2171,
+      "yellow": 0.0,
+      "flat": 0.381,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-millport-scoop-bullion-gauntlet/04_03805.jpg",
+     "t": 380.5,
+     "box": [
+      188,
+      1173,
+      936,
+      1468
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1064,
+      "conf": 0.4328,
+      "sharp": 0.5999,
+      "sharp_rel": 1.9129,
+      "center": 0.2672,
+      "cut": 0.0,
+      "aspect": 0.463,
+      "bright": 0.2193,
+      "contrast": 0.2123,
+      "colorful": 0.1929,
+      "yellow": 0.0,
+      "flat": 0.348,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-millport-scoop-bullion-gauntlet/05_03735.jpg",
+     "t": 373.5,
+     "box": [
+      5,
+      923,
+      1080,
+      1667
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.3855,
+      "conf": 0.4051,
+      "sharp": 0.3401,
+      "sharp_rel": 0.2188,
+      "center": 0.2469,
+      "cut": 0.25,
+      "aspect": 0.1025,
+      "bright": 0.2536,
+      "contrast": 0.3313,
+      "colorful": 0.2354,
+      "yellow": 0.0,
+      "flat": 0.5335,
+      "others": 0.0,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-lumix-county-scoop-flipside-enduro": {
+   "title": "Scoop container: Dinka Flipside Enduro",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    381.4,
+    394.5
+   ],
+   "window_how": "quote at 384.4s in gta-v17",
+   "candidates_scored": 13,
+   "frames": [
+    {
+     "file": "q-lumix-county-scoop-flipside-enduro/01_03939.jpg",
+     "t": 393.9,
+     "box": [
+      150,
+      947,
+      949,
+      1650
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.2712,
+      "conf": 0.6766,
+      "sharp": 0.6116,
+      "sharp_rel": 1.5668,
+      "center": 0.2495,
+      "cut": 0.0,
+      "aspect": 0.3419,
+      "bright": 0.3542,
+      "contrast": 0.3408,
+      "colorful": 0.3086,
+      "yellow": 0.0,
+      "flat": 0.2359,
+      "others": 0.0,
+      "person": 0.3368
+     }
+    },
+    {
+     "file": "q-lumix-county-scoop-flipside-enduro/02_03919.jpg",
+     "t": 391.9,
+     "box": [
+      315,
+      1008,
+      985,
+      1493
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.1566,
+      "conf": 0.5879,
+      "sharp": 0.6427,
+      "sharp_rel": 2.1381,
+      "center": 0.2579,
+      "cut": 0.0,
+      "aspect": 0.1454,
+      "bright": 0.3107,
+      "contrast": 0.3325,
+      "colorful": 0.2915,
+      "yellow": 0.0,
+      "flat": 0.2438,
+      "others": 0.0,
+      "person": 0.2519
+     }
+    },
+    {
+     "file": "q-lumix-county-scoop-flipside-enduro/03_03824.jpg",
+     "t": 382.4,
+     "box": [
+      184,
+      1165,
+      997,
+      1453
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.113,
+      "conf": 0.7656,
+      "sharp": 0.6078,
+      "sharp_rel": 2.4046,
+      "center": 0.2656,
+      "cut": 0.0,
+      "aspect": 0.5661,
+      "bright": 0.2317,
+      "contrast": 0.2259,
+      "colorful": 0.2118,
+      "yellow": 0.0,
+      "flat": 0.3547,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-lumix-county-scoop-flipside-enduro/04_03839.jpg",
+     "t": 383.9,
+     "box": [
+      203,
+      1170,
+      999,
+      1431
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1002,
+      "conf": 0.816,
+      "sharp": 0.6107,
+      "sharp_rel": 1.9272,
+      "center": 0.2633,
+      "cut": 0.0,
+      "aspect": 0.6432,
+      "bright": 0.2278,
+      "contrast": 0.2197,
+      "colorful": 0.1823,
+      "yellow": 0.0,
+      "flat": 0.3565,
+      "others": 0.0,
+      "person": 0.0
+     }
+    }
+   ]
+  },
+  "q-vice-beach-scoop-amg": {
+   "title": "Scoop container: AMG-style sedan",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    395.5,
+    414.3
+   ],
+   "window_how": "quote at 398.5s in gta-v17",
+   "candidates_scored": 15,
+   "frames": [
+    {
+     "file": "q-vice-beach-scoop-amg/01_04080.jpg",
+     "t": 408.0,
+     "box": [
+      176,
+      1041,
+      941,
+      1479
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1616,
+      "conf": 0.8862,
+      "sharp": 0.6754,
+      "sharp_rel": 1.6813,
+      "center": 0.2225,
+      "cut": 0.0,
+      "aspect": 0.0894,
+      "bright": 0.4404,
+      "contrast": 0.3633,
+      "colorful": 0.3847,
+      "yellow": 0.0,
+      "flat": 0.2406,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-scoop-amg/02_04065.jpg",
+     "t": 406.5,
+     "box": [
+      181,
+      1049,
+      919,
+      1482
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1539,
+      "conf": 0.8798,
+      "sharp": 0.6649,
+      "sharp_rel": 1.4786,
+      "center": 0.2254,
+      "cut": 0.0,
+      "aspect": 0.0651,
+      "bright": 0.4361,
+      "contrast": 0.367,
+      "colorful": 0.3738,
+      "yellow": 0.0,
+      "flat": 0.2323,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-scoop-amg/03_04100.jpg",
+     "t": 410.0,
+     "box": [
+      157,
+      1050,
+      987,
+      1481
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1728,
+      "conf": 0.8832,
+      "sharp": 0.658,
+      "sharp_rel": 1.2863,
+      "center": 0.2289,
+      "cut": 0.0,
+      "aspect": 0.1841,
+      "bright": 0.4459,
+      "contrast": 0.3562,
+      "colorful": 0.385,
+      "yellow": 0.0,
+      "flat": 0.2483,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-scoop-amg/04_04120.jpg",
+     "t": 412.0,
+     "box": [
+      139,
+      1048,
+      1021,
+      1474
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1812,
+      "conf": 0.8841,
+      "sharp": 0.6482,
+      "sharp_rel": 1.1927,
+      "center": 0.2278,
+      "cut": 0.0,
+      "aspect": 0.2568,
+      "bright": 0.448,
+      "contrast": 0.3552,
+      "colorful": 0.389,
+      "yellow": 0.0,
+      "flat": 0.2651,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-scoop-amg/05_03980.jpg",
+     "t": 398.0,
+     "box": [
+      229,
+      1046,
+      1071,
+      1550
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.2048,
+      "conf": 0.5686,
+      "sharp": 0.6275,
+      "sharp_rel": 1.7139,
+      "center": 0.2876,
+      "cut": 0.0,
+      "aspect": 0.041,
+      "bright": 0.4228,
+      "contrast": 0.426,
+      "colorful": 0.3347,
+      "yellow": 0.0,
+      "flat": 0.2544,
+      "others": 0.0,
+      "person": 0.2716
+     }
+    }
+   ]
+  },
+  "q-vice-city-junkyard-scoop-quad": {
+   "title": "Scoop container: four-wheeler (west Vice City junkyard)",
+   "url": "https://www.tiktok.com/@schlayerr/video/7718402193748921631",
+   "source": "schlayerr on TikTok",
+   "window": [
+    415.3,
+    429.3
+   ],
+   "window_how": "quote at 418.3s in gta-v17",
+   "candidates_scored": 24,
+   "frames": [
+    {
+     "file": "q-vice-city-junkyard-scoop-quad/01_04273.jpg",
+     "t": 427.3,
+     "box": [
+      348,
+      1169,
+      818,
+      1464
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0669,
+      "conf": 0.6865,
+      "sharp": 0.448,
+      "sharp_rel": 0.383,
+      "center": 0.2688,
+      "cut": 0.0,
+      "aspect": 0.0039,
+      "bright": 0.1462,
+      "contrast": 0.1158,
+      "colorful": 0.251,
+      "yellow": 0.0,
+      "flat": 0.4565,
+      "others": 0.8,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-junkyard-scoop-quad/02_04253.jpg",
+     "t": 425.3,
+     "box": [
+      334,
+      1081,
+      793,
+      1458
+     ],
+     "cls": "motorcycle",
+     "f": {
+      "area": 0.0834,
+      "conf": 0.3798,
+      "sharp": 0.5006,
+      "sharp_rel": 0.6904,
+      "center": 0.2298,
+      "cut": 0.0,
+      "aspect": 0.2732,
+      "bright": 0.1536,
+      "contrast": 0.1428,
+      "colorful": 0.2472,
+      "yellow": 0.0,
+      "flat": 0.4386,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-junkyard-scoop-quad/03_04288.jpg",
+     "t": 428.8,
+     "box": [
+      356,
+      1143,
+      810,
+      1460
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0695,
+      "conf": 0.5094,
+      "sharp": 0.4722,
+      "sharp_rel": 0.6138,
+      "center": 0.2578,
+      "cut": 0.0,
+      "aspect": 0.1145,
+      "bright": 0.138,
+      "contrast": 0.1178,
+      "colorful": 0.241,
+      "yellow": 0.0,
+      "flat": 0.4789,
+      "others": 0.6,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-junkyard-scoop-quad/04_04193.jpg",
+     "t": 419.3,
+     "box": [
+      2,
+      1173,
+      140,
+      1421
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0165,
+      "conf": 0.373,
+      "sharp": 0.3713,
+      "sharp_rel": 0.08,
+      "center": 0.6626,
+      "cut": 0.25,
+      "aspect": 1.0575,
+      "bright": 0.1335,
+      "contrast": 0.1177,
+      "colorful": 0.0764,
+      "yellow": 0.0,
+      "flat": 0.5152,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-city-junkyard-scoop-quad/05_04218.jpg",
+     "t": 421.8,
+     "box": [
+      435,
+      1038,
+      825,
+      1381
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0645,
+      "conf": 0.2771,
+      "sharp": 0.3997,
+      "sharp_rel": 0.2953,
+      "center": 0.2182,
+      "cut": 0.0,
+      "aspect": 0.3444,
+      "bright": 0.065,
+      "contrast": 0.1116,
+      "colorful": 0.1387,
+      "yellow": 0.0,
+      "flat": 0.6814,
+      "others": 0.0,
+      "person": 1.0
      }
     }
    ]
