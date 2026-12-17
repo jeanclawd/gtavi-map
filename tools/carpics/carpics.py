@@ -30,7 +30,8 @@ CACHE = os.path.join(VIDEO_DIRS[0], "carpics")
 
 VEHICLE = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck", 8: "boat"}
 FEATURES = ["area", "conf", "sharp", "sharp_rel", "center", "cut", "aspect",
-            "bright", "contrast", "colorful", "yellow", "flat", "others", "person"]
+            "bright", "contrast", "colorful", "yellow", "flat", "others", "person",
+            "person_front", "inset", "solid"]
 INP = 416
 
 
@@ -109,6 +110,41 @@ def subtitle_share(c):
     return float(keep.mean())
 
 
+def inset_sides(img, box):
+    """0..1: how many sides of the vehicle box have a long straight edge just outside it, parallel
+    to it (a picture-in-picture frame such as a "From GTA 5" comparison inset)."""
+    h, w = img.shape[:2]
+    x0, y0, x1, y1 = [int(v) for v in box[:4]]
+    bw, bh = x1 - x0, y1 - y0
+    mx, my = int(0.25 * bw) + 8, int(0.25 * bh) + 8
+    X0, Y0, X1, Y1 = max(0, x0 - mx), max(0, y0 - my), min(w, x1 + mx), min(h, y1 + my)
+    e = cv2.Canny(cv2.cvtColor(img[Y0:Y1, X0:X1], cv2.COLOR_BGR2GRAY), 60, 160)
+    found = 0
+    # a side counts if, in its outer band, one row (or column) is an edge over >=70% of the box span
+    bands = [(e[: max(1, y0 - Y0 + 4), x0 - X0: x1 - X0], 1), (e[y1 - Y0 - 4:, x0 - X0: x1 - X0], 1),
+             (e[y0 - Y0: y1 - Y0, : max(1, x0 - X0 + 4)], 0), (e[y0 - Y0: y1 - Y0, x1 - X0 - 4:], 0)]
+    for band, horiz in bands:
+        if band.size == 0:
+            continue
+        b = cv2.dilate(band, np.ones((3, 3), np.uint8)) > 0
+        prof = b.mean(axis=1) if horiz else b.mean(axis=0)
+        found += prof.max() >= 0.7 if len(prof) else 0
+    return found / 4
+
+
+def solid_share(crop):
+    """Share of the box in its single dominant saturated colour: high for a shipping container
+    or a trailer side (one flat colour), lower for a car (windows, tyres, shadows, trim)."""
+    hsv = cv2.cvtColor(crop, cv2.COLOR_BGR2HSV)
+    m = (hsv[..., 1] > 70) & (hsv[..., 2] > 60)
+    if m.mean() < 0.05:
+        return 0.0
+    hist = np.bincount((hsv[..., 0][m] // 6).ravel(), minlength=31)
+    k = int(hist.argmax())
+    near = hist[max(0, k - 1): k + 2].sum()
+    return float(near / crop.shape[0] / crop.shape[1])
+
+
 def features(img, box, nveh, frame_flat, frame_lap, persons=()):
     h, w = img.shape[:2]
     x0, y0, x1, y1, conf, _ = box
@@ -124,10 +160,15 @@ def features(img, box, nveh, frame_flat, frame_lap, persons=()):
     cut = sum([x0 <= edge, y0 <= edge, x1 >= w - edge, y1 >= h - edge]) / 4
     cx, cy = (x0 + x1) / 2 / w - 0.5, (y0 + y1) / 2 / h - 0.5
     sharp = lapvar(g)
-    occl = 0.0  # share of the vehicle box covered by people (the player standing in front, gunfire)
+    occl = front = 0.0  # share of the vehicle box covered by people (the player standing in front, gunfire)
     for p in persons:
         ix = max(0, min(x1, p[2]) - max(x0, p[0])); iy = max(0, min(y1, p[3]) - max(y0, p[1]))
-        occl += ix * iy / max(bw * bh, 1)
+        share = ix * iy / max(bw * bh, 1)
+        occl += share
+        # in front = feet below the middle of the vehicle and horizontally over its body, not beside it
+        pcx = (p[0] + p[2]) / 2
+        if p[3] > (y0 + y1) / 2 and x0 + 0.15 * bw < pcx < x1 - 0.15 * bw:
+            front += share
     return {
         "area": bw * bh / (w * h),
         "conf": conf,
@@ -143,6 +184,9 @@ def features(img, box, nveh, frame_flat, frame_lap, persons=()):
         "flat": frame_flat,
         "others": min(nveh - 1, 5) / 5,
         "person": min(occl, 1.0),
+        "person_front": min(front, 1.0),
+        "inset": inset_sides(img, box),
+        "solid": solid_share(crop),
     }
 
 def score(f, W):
@@ -329,6 +373,7 @@ def main():
             "title": q["title"], "url": url, "source": q["source"]["name"],
             "window": [round(t0, 1), round(t1, 1)], "window_how": how,
             "candidates_scored": len(cands), "frames": items,
+            "candidates": [{"t": c["t"], "box": c["box"], "cls": c["cls"], "f": c["f"]} for c in cands],
             **({"window_override": override} if override else {}),
         }
         print(f"   {len(cands)} vehicle boxes, kept {len(items)}", flush=True)
@@ -337,5 +382,37 @@ def main():
         json.dump(manifest, open(mpath, "w"), indent=1)
 
 
+def iou(a, b):
+    ix = max(0, min(a[2], b[2]) - max(a[0], b[0])); iy = max(0, min(a[3], b[3]) - max(a[1], b[1]))
+    u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - ix * iy
+    return ix * iy / max(u, 1)
+
+
+def refeat(labels_path, boxes_manifest, out_path):
+    """Recompute features for an exported label file after FEATURES changed. Each row's box comes
+    from the manifest the labels were made on; the frame is decoded again at the row's t."""
+    L = json.load(open(labels_path)); M = json.load(open(boxes_manifest))["items"]
+    box_of = {f["file"]: f["box"] for it in M.values() for f in it["frames"]}
+    rows = []
+    for r in L["rows"]:
+        it = M.get(r["quest"]); box = box_of.get(r["file"])
+        vpath = it and find_video(it["url"])
+        if not (box and vpath):
+            print("skip", r["file"]); continue
+        t, img = next(frames(vpath, r["t"], r["t"] + 0.6))
+        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+        small = cv2.resize(gray, (270, 480)) if img.shape[0] > img.shape[1] else cv2.resize(gray, (480, 270))
+        alld = detect(img); persons = [d for d in alld if d[5] == 0]; dets = [d for d in alld if d[5] != 0]
+        best = max(dets, key=lambda d: iou(d, box), default=None)
+        d = best if best is not None and iou(best, box) > 0.5 else (*box, r["f"]["conf"], 2)
+        ft = features(img, d, max(len(dets), 1), flatness(small), lapvar(gray), persons)
+        rows.append({**r, "f": {k: round(v, 4) for k, v in ft.items()}})
+    json.dump({**L, "features": FEATURES, "rows": rows}, open(out_path, "w"), indent=1)
+    print(f"{len(rows)}/{len(L['rows'])} rows re-featured -> {out_path}")
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["--refeat"]:   # carpics.py --refeat LABELS.json OLD_MANIFEST.json OUT.json
+        refeat(*sys.argv[2:5])
+    else:
+        main()

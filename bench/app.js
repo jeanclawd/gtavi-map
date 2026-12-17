@@ -11,6 +11,7 @@ const HELP = {
   cut: "share of box sides cut by frame edge", aspect: "|log(aspect/1.6)|", bright: "brightness",
   contrast: "contrast", colorful: "colourfulness", yellow: "caption text in the crop (bright strokes with dark outline)",
   flat: "flat frame (pause map / menu)", others: "other vehicles in frame", person: "share of box covered by people",
+  person_front: "people covering the box while standing in front of the vehicle (feet below its middle)", inset: "straight frame edges just outside the box (picture-in-picture inset)", solid: "share of box in one flat colour (container / trailer side)",
 };
 
 function score(f) {

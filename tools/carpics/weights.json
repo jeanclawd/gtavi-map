@@ -1,6 +1,6 @@
 {
- "version": "v0-hand",
- "note": "Hand-set starting weights; replaced by train.py from bench labels. score = sigmoid(bias + sum w_k * (f_k - mean_k) / std_k).",
+ "version": "v1-hand",
+ "note": "Hand-set starting weights; replaced by train.py from bench labels. score = sigmoid(bias + sum w_k * (f_k - mean_k) / std_k). v1: + inset -8 (picture-in-picture frame). person_front and solid are measured but weighted 0: on the 247 labels they did not improve the #1 pick.",
  "bias": -2.0,
  "w": {
   "area": 6.0,
@@ -16,7 +16,10 @@
   "yellow": -40.0,
   "flat": -4.0,
   "others": -0.3,
-  "person": -3.0
+  "person": -3.0,
+  "person_front": 0.0,
+  "inset": -8.0,
+  "solid": 0.0
  },
  "mean": {},
  "std": {}
