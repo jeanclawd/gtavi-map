@@ -6,65 +6,13 @@
    "source": "jjfocusgta on TikTok",
    "window": [
     0.0,
-    22.3
+    19.3
    ],
    "window_how": "quote at 0.0s in gta-v16",
-   "candidates_scored": 31,
+   "candidates_scored": 30,
    "frames": [
     {
-     "file": "q-gellhorn-dragway-drift-elegy/01_00200.jpg",
-     "t": 20.0,
-     "box": [
-      38,
-      508,
-      1071,
-      1298
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3934,
-      "conf": 0.5234,
-      "sharp": 0.5244,
-      "sharp_rel": 2.0089,
-      "center": 0.0463,
-      "cut": 0.0,
-      "aspect": 0.2028,
-      "bright": 0.2764,
-      "contrast": 0.2948,
-      "colorful": 0.1975,
-      "yellow": 0.0161,
-      "flat": 0.3699,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-gellhorn-dragway-drift-elegy/02_00110.jpg",
-     "t": 11.0,
-     "box": [
-      186,
-      1017,
-      1080,
-      1772
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3253,
-      "conf": 0.7407,
-      "sharp": 0.5781,
-      "sharp_rel": 2.7763,
-      "center": 0.3424,
-      "cut": 0.25,
-      "aspect": 0.3012,
-      "bright": 0.3124,
-      "contrast": 0.4282,
-      "colorful": 0.1926,
-      "yellow": 0.0262,
-      "flat": 0.4238,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-gellhorn-dragway-drift-elegy/03_00125.jpg",
+     "file": "q-gellhorn-dragway-drift-elegy/01_00125.jpg",
      "t": 12.5,
      "box": [
       237,
@@ -84,91 +32,14 @@
       "bright": 0.2575,
       "contrast": 0.3933,
       "colorful": 0.1505,
-      "yellow": 0.0005,
+      "yellow": 0.0,
       "flat": 0.4386,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-gellhorn-dragway-drift-elegy/04_00000.jpg",
-     "t": 0.0,
-     "box": [
-      0,
-      1019,
-      1080,
-      1775
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.394,
-      "conf": 0.8103,
-      "sharp": 0.5375,
-      "sharp_rel": 1.3944,
-      "center": 0.3218,
-      "cut": 0.5,
-      "aspect": 0.114,
-      "bright": 0.2787,
-      "contrast": 0.3874,
-      "colorful": 0.1643,
-      "yellow": 0.0192,
-      "flat": 0.4544,
-      "others": 0.2
-     }
-    },
-    {
-     "file": "q-gellhorn-dragway-drift-elegy/05_00140.jpg",
-     "t": 14.0,
-     "box": [
-      20,
-      1007,
-      887,
-      1735
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3041,
-      "conf": 0.5748,
-      "sharp": 0.5154,
-      "sharp_rel": 2.8838,
-      "center": 0.3234,
-      "cut": 0.0,
-      "aspect": 0.2948,
-      "bright": 0.1798,
-      "contrast": 0.3154,
-      "colorful": 0.0953,
-      "yellow": 0.0171,
-      "flat": 0.5751,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-gellhorn-dragway-drift-elegy/06_00155.jpg",
-     "t": 15.5,
-     "box": [
-      19,
-      1021,
-      927,
-      1895
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3822,
-      "conf": 0.4193,
-      "sharp": 0.4974,
-      "sharp_rel": 2.2681,
-      "center": 0.3769,
-      "cut": 0.0,
-      "aspect": 0.4321,
-      "bright": 0.2724,
-      "contrast": 0.4618,
-      "colorful": 0.1438,
-      "yellow": 0.0137,
-      "flat": 0.5598,
-      "others": 0.4
-     }
-    },
-    {
-     "file": "q-gellhorn-dragway-drift-elegy/07_00095.jpg",
+     "file": "q-gellhorn-dragway-drift-elegy/02_00095.jpg",
      "t": 9.5,
      "box": [
       0,
@@ -190,7 +61,143 @@
       "colorful": 0.1336,
       "yellow": 0.0,
       "flat": 0.4402,
-      "others": 0.6
+      "others": 0.6,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-gellhorn-dragway-drift-elegy/03_00110.jpg",
+     "t": 11.0,
+     "box": [
+      186,
+      1017,
+      1080,
+      1772
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3253,
+      "conf": 0.7407,
+      "sharp": 0.5781,
+      "sharp_rel": 2.7763,
+      "center": 0.3424,
+      "cut": 0.25,
+      "aspect": 0.3012,
+      "bright": 0.3124,
+      "contrast": 0.4282,
+      "colorful": 0.1926,
+      "yellow": 0.0529,
+      "flat": 0.4238,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-gellhorn-dragway-drift-elegy/04_00140.jpg",
+     "t": 14.0,
+     "box": [
+      20,
+      1007,
+      887,
+      1735
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3041,
+      "conf": 0.5748,
+      "sharp": 0.5154,
+      "sharp_rel": 2.8838,
+      "center": 0.3234,
+      "cut": 0.0,
+      "aspect": 0.2948,
+      "bright": 0.1798,
+      "contrast": 0.3154,
+      "colorful": 0.0953,
+      "yellow": 0.0326,
+      "flat": 0.5751,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-gellhorn-dragway-drift-elegy/05_00155.jpg",
+     "t": 15.5,
+     "box": [
+      19,
+      1021,
+      927,
+      1895
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3822,
+      "conf": 0.4193,
+      "sharp": 0.4974,
+      "sharp_rel": 2.2681,
+      "center": 0.3769,
+      "cut": 0.0,
+      "aspect": 0.4321,
+      "bright": 0.2724,
+      "contrast": 0.4618,
+      "colorful": 0.1438,
+      "yellow": 0.0285,
+      "flat": 0.5598,
+      "others": 0.4,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-gellhorn-dragway-drift-elegy/06_00000.jpg",
+     "t": 0.0,
+     "box": [
+      0,
+      1019,
+      1080,
+      1775
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.394,
+      "conf": 0.8103,
+      "sharp": 0.5375,
+      "sharp_rel": 1.3944,
+      "center": 0.3218,
+      "cut": 0.5,
+      "aspect": 0.114,
+      "bright": 0.2787,
+      "contrast": 0.3874,
+      "colorful": 0.1643,
+      "yellow": 0.0465,
+      "flat": 0.4544,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-gellhorn-dragway-drift-elegy/07_00015.jpg",
+     "t": 1.5,
+     "box": [
+      0,
+      339,
+      933,
+      1040
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3157,
+      "conf": 0.6754,
+      "sharp": 0.2254,
+      "sharp_rel": 0.0853,
+      "center": 0.221,
+      "cut": 0.25,
+      "aspect": 0.184,
+      "bright": 0.2079,
+      "contrast": 0.3138,
+      "colorful": 0.1285,
+      "yellow": 0.0025,
+      "flat": 0.5938,
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
@@ -214,35 +221,10 @@
       "bright": 0.164,
       "contrast": 0.3576,
       "colorful": 0.1422,
-      "yellow": 0.0266,
+      "yellow": 0.0328,
       "flat": 0.6877,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-gellhorn-dragway-drift-elegy/09_00015.jpg",
-     "t": 1.5,
-     "box": [
-      0,
-      339,
-      933,
-      1040
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3157,
-      "conf": 0.6754,
-      "sharp": 0.2254,
-      "sharp_rel": 0.0853,
-      "center": 0.221,
-      "cut": 0.25,
-      "aspect": 0.184,
-      "bright": 0.2079,
-      "contrast": 0.3138,
-      "colorful": 0.1285,
-      "yellow": 0.0,
-      "flat": 0.5938,
-      "others": 0.2
+      "others": 0.0,
+      "person": 0.292
      }
     }
    ]
@@ -259,7 +241,34 @@
    "candidates_scored": 16,
    "frames": [
     {
-     "file": "q-vespucci-island-penumbra-ff/01_00737.jpg",
+     "file": "q-vespucci-island-penumbra-ff/01_00722.jpg",
+     "t": 72.24,
+     "box": [
+      417,
+      501,
+      1080,
+      1281
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2494,
+      "conf": 0.8439,
+      "sharp": 0.5604,
+      "sharp_rel": 3.0,
+      "center": 0.2776,
+      "cut": 0.25,
+      "aspect": 0.6321,
+      "bright": 0.5845,
+      "contrast": 0.5412,
+      "colorful": 0.4459,
+      "yellow": 0.0302,
+      "flat": 0.617,
+      "others": 0.0,
+      "person": 0.0864
+     }
+    },
+    {
+     "file": "q-vespucci-island-penumbra-ff/02_00737.jpg",
      "t": 73.74,
      "box": [
       33,
@@ -279,65 +288,14 @@
       "bright": 0.4489,
       "contrast": 0.4467,
       "colorful": 0.4963,
-      "yellow": 0.0161,
+      "yellow": 0.0418,
       "flat": 0.5837,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.3633
      }
     },
     {
-     "file": "q-vespucci-island-penumbra-ff/02_00717.jpg",
-     "t": 71.74,
-     "box": [
-      339,
-      444,
-      1080,
-      1192
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.2672,
-      "conf": 0.874,
-      "sharp": 0.5904,
-      "sharp_rel": 3.0,
-      "center": 0.2452,
-      "cut": 0.25,
-      "aspect": 0.4782,
-      "bright": 0.5519,
-      "contrast": 0.5731,
-      "colorful": 0.4187,
-      "yellow": 0.0328,
-      "flat": 0.6139,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-vespucci-island-penumbra-ff/03_00752.jpg",
-     "t": 75.24,
-     "box": [
-      2,
-      1017,
-      875,
-      1720
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.2961,
-      "conf": 0.5242,
-      "sharp": 0.566,
-      "sharp_rel": 3.0,
-      "center": 0.3287,
-      "cut": 0.25,
-      "aspect": 0.2536,
-      "bright": 0.2304,
-      "contrast": 0.3397,
-      "colorful": 0.2715,
-      "yellow": 0.0241,
-      "flat": 0.5274,
-      "others": 0.6
-     }
-    },
-    {
-     "file": "q-vespucci-island-penumbra-ff/04_00767.jpg",
+     "file": "q-vespucci-island-penumbra-ff/03_00767.jpg",
      "t": 76.74,
      "box": [
       130,
@@ -357,9 +315,37 @@
       "bright": 0.2353,
       "contrast": 0.3503,
       "colorful": 0.2772,
-      "yellow": 0.0234,
+      "yellow": 0.0401,
       "flat": 0.5477,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vespucci-island-penumbra-ff/04_00752.jpg",
+     "t": 75.24,
+     "box": [
+      2,
+      1017,
+      875,
+      1720
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2961,
+      "conf": 0.5242,
+      "sharp": 0.566,
+      "sharp_rel": 3.0,
+      "center": 0.3287,
+      "cut": 0.25,
+      "aspect": 0.2536,
+      "bright": 0.2304,
+      "contrast": 0.3397,
+      "colorful": 0.2715,
+      "yellow": 0.0481,
+      "flat": 0.5274,
+      "others": 0.6,
+      "person": 0.0
      }
     },
     {
@@ -383,9 +369,10 @@
       "bright": 0.2732,
       "contrast": 0.4344,
       "colorful": 0.4782,
-      "yellow": 0.0149,
+      "yellow": 0.0335,
       "flat": 0.5666,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0582
      }
     }
    ]
@@ -422,9 +409,10 @@
       "bright": 0.4516,
       "contrast": 0.5188,
       "colorful": 0.1906,
-      "yellow": 0.028,
+      "yellow": 0.0404,
       "flat": 0.3892,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     }
    ]
@@ -441,59 +429,34 @@
    "candidates_scored": 31,
    "frames": [
     {
-     "file": "q-la-perle-gold-urus/01_00432.jpg",
-     "t": 43.26,
+     "file": "q-la-perle-gold-urus/01_00442.jpg",
+     "t": 44.26,
      "box": [
-      1,
-      688,
-      1073,
-      1533
+      23,
+      979,
+      948,
+      1535
      ],
      "cls": "car",
      "f": {
-      "area": 0.4369,
-      "conf": 0.8662,
-      "sharp": 0.5773,
-      "sharp_rel": 1.7643,
-      "center": 0.1109,
-      "cut": 0.25,
-      "aspect": 0.2319,
-      "bright": 0.2637,
-      "contrast": 0.4169,
-      "colorful": 0.2272,
-      "yellow": 0.0201,
-      "flat": 0.3915,
-      "others": 0.2
-     }
-    },
-    {
-     "file": "q-la-perle-gold-urus/02_00447.jpg",
-     "t": 44.76,
-     "box": [
-      13,
-      980,
-      964,
-      1538
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.2563,
-      "conf": 0.822,
-      "sharp": 0.6446,
-      "sharp_rel": 1.5884,
+      "area": 0.2484,
+      "conf": 0.8409,
+      "sharp": 0.6395,
+      "sharp_rel": 2.0134,
       "center": 0.2302,
       "cut": 0.0,
-      "aspect": 0.0633,
-      "bright": 0.2635,
-      "contrast": 0.4743,
-      "colorful": 0.1276,
-      "yellow": 0.027,
-      "flat": 0.2504,
-      "others": 0.2
+      "aspect": 0.0379,
+      "bright": 0.27,
+      "contrast": 0.4828,
+      "colorful": 0.1261,
+      "yellow": 0.0338,
+      "flat": 0.2562,
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-la-perle-gold-urus/03_00462.jpg",
+     "file": "q-la-perle-gold-urus/02_00462.jpg",
      "t": 46.26,
      "box": [
       144,
@@ -513,39 +476,14 @@
       "bright": 0.2879,
       "contrast": 0.4764,
       "colorful": 0.1784,
-      "yellow": 0.0397,
+      "yellow": 0.0343,
       "flat": 0.4786,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-la-perle-gold-urus/04_00407.jpg",
-     "t": 40.76,
-     "box": [
-      476,
-      783,
-      917,
-      927
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.0307,
-      "conf": 0.7823,
-      "sharp": 0.7087,
-      "sharp_rel": 3.0,
-      "center": 0.2191,
-      "cut": 0.0,
-      "aspect": 0.6508,
-      "bright": 0.3153,
-      "contrast": 0.3045,
-      "colorful": 0.3205,
-      "yellow": 0.0021,
-      "flat": 0.3193,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-la-perle-gold-urus/05_00497.jpg",
+     "file": "q-la-perle-gold-urus/03_00497.jpg",
      "t": 49.76,
      "box": [
       343,
@@ -565,9 +503,64 @@
       "bright": 0.2701,
       "contrast": 0.4089,
       "colorful": 0.1326,
-      "yellow": 0.0053,
+      "yellow": 0.0,
       "flat": 0.4571,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-la-perle-gold-urus/04_00402.jpg",
+     "t": 40.26,
+     "box": [
+      699,
+      818,
+      780,
+      904
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0033,
+      "conf": 0.5511,
+      "sharp": 0.7506,
+      "sharp_rel": 3.0,
+      "center": 0.2714,
+      "cut": 0.0,
+      "aspect": 0.5352,
+      "bright": 0.3782,
+      "contrast": 0.3593,
+      "colorful": 0.336,
+      "yellow": 0.0,
+      "flat": 0.3993,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-la-perle-gold-urus/05_00417.jpg",
+     "t": 41.76,
+     "box": [
+      0,
+      591,
+      950,
+      1240
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2975,
+      "conf": 0.6258,
+      "sharp": 0.52,
+      "sharp_rel": 0.9521,
+      "center": 0.0912,
+      "cut": 0.25,
+      "aspect": 0.0893,
+      "bright": 0.2867,
+      "contrast": 0.3518,
+      "colorful": 0.2749,
+      "yellow": 0.0,
+      "flat": 0.3457,
+      "others": 0.2,
+      "person": 0.3261
      }
     }
    ]
@@ -584,33 +577,7 @@
    "candidates_scored": 7,
    "frames": [
     {
-     "file": "q-washington-skyscraper-gold-lambo/01_00317.jpg",
-     "t": 31.7,
-     "box": [
-      444,
-      706,
-      900,
-      988
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.0619,
-      "conf": 0.7986,
-      "sharp": 0.5231,
-      "sharp_rel": 3.0,
-      "center": 0.1916,
-      "cut": 0.0,
-      "aspect": 0.0099,
-      "bright": 0.21,
-      "contrast": 0.2341,
-      "colorful": 0.3336,
-      "yellow": 0.0029,
-      "flat": 0.7014,
-      "others": 0.4
-     }
-    },
-    {
-     "file": "q-washington-skyscraper-gold-lambo/02_00332.jpg",
+     "file": "q-washington-skyscraper-gold-lambo/01_00332.jpg",
      "t": 33.2,
      "box": [
       56,
@@ -630,9 +597,37 @@
       "bright": 0.2043,
       "contrast": 0.2344,
       "colorful": 0.3658,
-      "yellow": 0.0022,
+      "yellow": 0.0,
       "flat": 0.7009,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.2701
+     }
+    },
+    {
+     "file": "q-washington-skyscraper-gold-lambo/02_00312.jpg",
+     "t": 31.2,
+     "box": [
+      322,
+      710,
+      864,
+      981
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.0708,
+      "conf": 0.3335,
+      "sharp": 0.5215,
+      "sharp_rel": 3.0,
+      "center": 0.1091,
+      "cut": 0.0,
+      "aspect": 0.224,
+      "bright": 0.1853,
+      "contrast": 0.2014,
+      "colorful": 0.2872,
+      "yellow": 0.0,
+      "flat": 0.7215,
+      "others": 0.2,
+      "person": 0.1871
      }
     },
     {
@@ -656,9 +651,10 @@
       "bright": 0.2035,
       "contrast": 0.2235,
       "colorful": 0.0586,
-      "yellow": 0.0002,
+      "yellow": 0.0,
       "flat": 0.7776,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     }
    ]
@@ -695,39 +691,14 @@
       "bright": 0.4429,
       "contrast": 0.6313,
       "colorful": 0.262,
-      "yellow": 0.0006,
+      "yellow": 0.0039,
       "flat": 0.5088,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-ambrosia-bulletproof-hellcat/02_00150.jpg",
-     "t": 15.02,
-     "box": [
-      4,
-      1049,
-      1063,
-      1611
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.2873,
-      "conf": 0.9028,
-      "sharp": 0.4418,
-      "sharp_rel": 0.6519,
-      "center": 0.2726,
-      "cut": 0.0,
-      "aspect": 0.1628,
-      "bright": 0.5673,
-      "contrast": 0.4326,
-      "colorful": 0.4855,
-      "yellow": 0.0017,
-      "flat": 0.3147,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-ambrosia-bulletproof-hellcat/03_00475.jpg",
+     "file": "q-ambrosia-bulletproof-hellcat/02_00475.jpg",
      "t": 47.52,
      "box": [
       1,
@@ -747,9 +718,37 @@
       "bright": 0.4679,
       "contrast": 0.5058,
       "colorful": 0.7093,
-      "yellow": 0.0137,
+      "yellow": 0.0008,
       "flat": 0.5721,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-ambrosia-bulletproof-hellcat/03_00150.jpg",
+     "t": 15.02,
+     "box": [
+      4,
+      1049,
+      1063,
+      1611
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.2873,
+      "conf": 0.9028,
+      "sharp": 0.4418,
+      "sharp_rel": 0.6519,
+      "center": 0.2726,
+      "cut": 0.0,
+      "aspect": 0.1628,
+      "bright": 0.5673,
+      "contrast": 0.4326,
+      "colorful": 0.4855,
+      "yellow": 0.0,
+      "flat": 0.3147,
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -775,7 +774,8 @@
       "colorful": 0.3662,
       "yellow": 0.0,
       "flat": 0.456,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
@@ -799,35 +799,37 @@
       "bright": 0.294,
       "contrast": 0.3561,
       "colorful": 0.4564,
-      "yellow": 0.0003,
+      "yellow": 0.0,
       "flat": 0.4024,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.039
      }
     },
     {
-     "file": "q-ambrosia-bulletproof-hellcat/06_00060.jpg",
-     "t": 6.02,
+     "file": "q-ambrosia-bulletproof-hellcat/06_00055.jpg",
+     "t": 5.52,
      "box": [
-      147,
-      726,
+      307,
+      709,
       1080,
-      1859
+      1781
      ],
      "cls": "car",
      "f": {
-      "area": 0.5096,
-      "conf": 0.2765,
-      "sharp": 0.5233,
-      "sharp_rel": 1.234,
-      "center": 0.2631,
+      "area": 0.3991,
+      "conf": 0.3765,
+      "sharp": 0.5527,
+      "sharp_rel": 1.4139,
+      "center": 0.2908,
       "cut": 0.25,
-      "aspect": 0.6636,
-      "bright": 0.2571,
-      "contrast": 0.3641,
-      "colorful": 0.3481,
-      "yellow": 0.0009,
-      "flat": 0.4996,
-      "others": 0.0
+      "aspect": 0.7968,
+      "bright": 0.3364,
+      "contrast": 0.3507,
+      "colorful": 0.4943,
+      "yellow": 0.0,
+      "flat": 0.456,
+      "others": 0.0,
+      "person": 0.1377
      }
     },
     {
@@ -853,33 +855,35 @@
       "colorful": 0.2867,
       "yellow": 0.0,
       "flat": 0.4902,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
      "file": "q-ambrosia-bulletproof-hellcat/08_00380.jpg",
      "t": 38.02,
      "box": [
-      113,
-      803,
-      395,
-      918
+      182,
+      1049,
+      857,
+      1661
      ],
      "cls": "car",
      "f": {
-      "area": 0.0156,
-      "conf": 0.4141,
-      "sharp": 0.5781,
-      "sharp_rel": 2.483,
-      "center": 0.3817,
+      "area": 0.1992,
+      "conf": 0.3131,
+      "sharp": 0.4242,
+      "sharp_rel": 0.5265,
+      "center": 0.2924,
       "cut": 0.0,
-      "aspect": 0.4277,
-      "bright": 0.3952,
-      "contrast": 0.3655,
-      "colorful": 0.4396,
-      "yellow": 0.0017,
+      "aspect": 0.3738,
+      "bright": 0.225,
+      "contrast": 0.4236,
+      "colorful": 0.343,
+      "yellow": 0.0,
       "flat": 0.4869,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     }
    ]
@@ -916,39 +920,14 @@
       "bright": 0.269,
       "contrast": 0.2626,
       "colorful": 0.1902,
-      "yellow": 0.0003,
+      "yellow": 0.0,
       "flat": 0.1908,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-ambrosia-west-stallion/02_00076.jpg",
-     "t": 7.6,
-     "box": [
-      55,
-      827,
-      1023,
-      1750
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.4315,
-      "conf": 0.6757,
-      "sharp": 0.4639,
-      "sharp_rel": 0.994,
-      "center": 0.2419,
-      "cut": 0.0,
-      "aspect": 0.422,
-      "bright": 0.3021,
-      "contrast": 0.3746,
-      "colorful": 0.2919,
-      "yellow": 0.001,
-      "flat": 0.3766,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-ambrosia-west-stallion/03_00101.jpg",
+     "file": "q-ambrosia-west-stallion/02_00101.jpg",
      "t": 10.1,
      "box": [
       3,
@@ -968,35 +947,64 @@
       "bright": 0.4344,
       "contrast": 0.4114,
       "colorful": 0.2465,
-      "yellow": 0.0267,
+      "yellow": 0.0,
       "flat": 0.4587,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-ambrosia-west-stallion/04_00061.jpg",
-     "t": 6.1,
+     "file": "q-ambrosia-west-stallion/03_00086.jpg",
+     "t": 8.6,
      "box": [
-      211,
-      867,
-      1080,
-      1608
+      208,
+      1021,
+      789,
+      1480
      ],
      "cls": "car",
      "f": {
-      "area": 0.3103,
-      "conf": 0.6972,
-      "sharp": 0.5061,
-      "sharp_rel": 1.7175,
-      "center": 0.2466,
+      "area": 0.1286,
+      "conf": 0.894,
+      "sharp": 0.5752,
+      "sharp_rel": 3.0,
+      "center": 0.221,
+      "cut": 0.0,
+      "aspect": 0.2345,
+      "bright": 0.3126,
+      "contrast": 0.3185,
+      "colorful": 0.2765,
+      "yellow": 0.0,
+      "flat": 0.5195,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-ambrosia-west-stallion/04_00066.jpg",
+     "t": 6.6,
+     "box": [
+      117,
+      808,
+      1080,
+      1586
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.3611,
+      "conf": 0.779,
+      "sharp": 0.4845,
+      "sharp_rel": 1.2213,
+      "center": 0.1908,
       "cut": 0.25,
-      "aspect": 0.3104,
-      "bright": 0.3553,
-      "contrast": 0.3303,
-      "colorful": 0.3079,
-      "yellow": 0.0002,
-      "flat": 0.3658,
-      "others": 0.0
+      "aspect": 0.2563,
+      "bright": 0.346,
+      "contrast": 0.366,
+      "colorful": 0.2846,
+      "yellow": 0.0,
+      "flat": 0.3439,
+      "others": 0.0,
+      "person": 0.2711
      }
     },
     {
@@ -1020,9 +1028,10 @@
       "bright": 0.2098,
       "contrast": 0.243,
       "colorful": 0.2217,
-      "yellow": 0.0033,
+      "yellow": 0.0,
       "flat": 0.5615,
-      "others": 0.4
+      "others": 0.4,
+      "person": 0.0
      }
     }
    ]
@@ -1039,33 +1048,7 @@
    "candidates_scored": 46,
    "frames": [
     {
-     "file": "q-stockyard-bulletproof-windsor/01_00008.jpg",
-     "t": 0.84,
-     "box": [
-      0,
-      592,
-      1079,
-      1576
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.5116,
-      "conf": 0.6886,
-      "sharp": 0.5907,
-      "sharp_rel": 1.3921,
-      "center": 0.0914,
-      "cut": 0.5,
-      "aspect": 0.3776,
-      "bright": 0.4732,
-      "contrast": 0.504,
-      "colorful": 0.5153,
-      "yellow": 0.0445,
-      "flat": 0.3756,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-stockyard-bulletproof-windsor/02_00408.jpg",
+     "file": "q-stockyard-bulletproof-windsor/01_00408.jpg",
      "t": 40.84,
      "box": [
       27,
@@ -1085,13 +1068,14 @@
       "bright": 0.4406,
       "contrast": 0.3745,
       "colorful": 0.5816,
-      "yellow": 0.0001,
+      "yellow": 0.0,
       "flat": 0.3092,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-stockyard-bulletproof-windsor/03_00023.jpg",
+     "file": "q-stockyard-bulletproof-windsor/02_00023.jpg",
      "t": 2.34,
      "box": [
       164,
@@ -1111,13 +1095,14 @@
       "bright": 0.4358,
       "contrast": 0.3885,
       "colorful": 0.5099,
-      "yellow": 0.0002,
+      "yellow": 0.0,
       "flat": 0.3088,
-      "others": 0.4
+      "others": 0.4,
+      "person": 0.0
      }
     },
     {
-     "file": "q-stockyard-bulletproof-windsor/04_00373.jpg",
+     "file": "q-stockyard-bulletproof-windsor/03_00373.jpg",
      "t": 37.34,
      "box": [
       209,
@@ -1137,91 +1122,41 @@
       "bright": 0.4519,
       "contrast": 0.4344,
       "colorful": 0.5099,
-      "yellow": 0.007,
+      "yellow": 0.0,
       "flat": 0.2894,
-      "others": 0.4
+      "others": 0.4,
+      "person": 0.0
      }
     },
     {
-     "file": "q-stockyard-bulletproof-windsor/05_00248.jpg",
-     "t": 24.84,
+     "file": "q-stockyard-bulletproof-windsor/04_00288.jpg",
+     "t": 28.84,
      "box": [
-      151,
-      855,
-      1080,
-      1868
+      454,
+      869,
+      555,
+      969
      ],
      "cls": "car",
      "f": {
-      "area": 0.454,
-      "conf": 0.8428,
-      "sharp": 0.3008,
-      "sharp_rel": 0.1608,
-      "center": 0.3119,
-      "cut": 0.25,
-      "aspect": 0.5574,
-      "bright": 0.2663,
-      "contrast": 0.2619,
-      "colorful": 0.3948,
-      "yellow": 0.0001,
-      "flat": 0.5972,
-      "others": 0.0
+      "area": 0.0049,
+      "conf": 0.5957,
+      "sharp": 0.7333,
+      "sharp_rel": 3.0,
+      "center": 0.0553,
+      "cut": 0.0,
+      "aspect": 0.4526,
+      "bright": 0.8603,
+      "contrast": 0.3573,
+      "colorful": 0.0712,
+      "yellow": 0.0,
+      "flat": 0.5742,
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-stockyard-bulletproof-windsor/06_00263.jpg",
-     "t": 26.34,
-     "box": [
-      160,
-      850,
-      1080,
-      1909
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.4693,
-      "conf": 0.8821,
-      "sharp": 0.3316,
-      "sharp_rel": 0.226,
-      "center": 0.3264,
-      "cut": 0.25,
-      "aspect": 0.6104,
-      "bright": 0.1973,
-      "contrast": 0.22,
-      "colorful": 0.2966,
-      "yellow": 0.0004,
-      "flat": 0.6261,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-stockyard-bulletproof-windsor/07_00278.jpg",
-     "t": 27.84,
-     "box": [
-      124,
-      1094,
-      1080,
-      1911
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.3767,
-      "conf": 0.9081,
-      "sharp": 0.3781,
-      "sharp_rel": 0.3599,
-      "center": 0.4077,
-      "cut": 0.25,
-      "aspect": 0.3131,
-      "bright": 0.2441,
-      "contrast": 0.2323,
-      "colorful": 0.4026,
-      "yellow": 0.0026,
-      "flat": 0.6546,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-stockyard-bulletproof-windsor/08_00353.jpg",
+     "file": "q-stockyard-bulletproof-windsor/05_00353.jpg",
      "t": 35.34,
      "box": [
       208,
@@ -1241,35 +1176,118 @@
       "bright": 0.4083,
       "contrast": 0.3535,
       "colorful": 0.4884,
-      "yellow": 0.0026,
+      "yellow": 0.0,
       "flat": 0.302,
-      "others": 0.6
+      "others": 0.6,
+      "person": 0.0
      }
     },
     {
-     "file": "q-stockyard-bulletproof-windsor/09_00293.jpg",
-     "t": 29.34,
+     "file": "q-stockyard-bulletproof-windsor/06_00243.jpg",
+     "t": 24.34,
+     "box": [
+      3,
+      853,
+      1080,
+      1707
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.4431,
+      "conf": 0.5422,
+      "sharp": 0.3815,
+      "sharp_rel": 0.2698,
+      "center": 0.2357,
+      "cut": 0.25,
+      "aspect": 0.2374,
+      "bright": 0.2819,
+      "contrast": 0.2117,
+      "colorful": 0.4349,
+      "yellow": 0.0,
+      "flat": 0.6126,
+      "others": 0.0,
+      "person": 0.25
+     }
+    },
+    {
+     "file": "q-stockyard-bulletproof-windsor/07_00258.jpg",
+     "t": 25.84,
+     "box": [
+      227,
+      858,
+      1080,
+      1913
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.434,
+      "conf": 0.8707,
+      "sharp": 0.4118,
+      "sharp_rel": 0.456,
+      "center": 0.347,
+      "cut": 0.25,
+      "aspect": 0.6825,
+      "bright": 0.2216,
+      "contrast": 0.2404,
+      "colorful": 0.3411,
+      "yellow": 0.0,
+      "flat": 0.6156,
+      "others": 0.0,
+      "person": 0.3563
+     }
+    },
+    {
+     "file": "q-stockyard-bulletproof-windsor/08_00308.jpg",
+     "t": 30.84,
      "box": [
       443,
-      854,
-      551,
+      857,
+      549,
       961
      ],
      "cls": "car",
      "f": {
-      "area": 0.0055,
-      "conf": 0.6007,
-      "sharp": 0.6793,
-      "sharp_rel": 3.0,
-      "center": 0.0685,
+      "area": 0.0053,
+      "conf": 0.3549,
+      "sharp": 0.5288,
+      "sharp_rel": 1.1504,
+      "center": 0.0684,
       "cut": 0.0,
-      "aspect": 0.4529,
-      "bright": 0.8967,
-      "contrast": 0.3013,
-      "colorful": 0.07,
-      "yellow": 0.5827,
-      "flat": 0.5497,
-      "others": 0.0
+      "aspect": 0.4522,
+      "bright": 0.9369,
+      "contrast": 0.1772,
+      "colorful": 0.0519,
+      "yellow": 0.0,
+      "flat": 0.5182,
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-stockyard-bulletproof-windsor/09_00008.jpg",
+     "t": 0.84,
+     "box": [
+      0,
+      592,
+      1079,
+      1576
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.5116,
+      "conf": 0.6886,
+      "sharp": 0.5907,
+      "sharp_rel": 1.3921,
+      "center": 0.0914,
+      "cut": 0.5,
+      "aspect": 0.3776,
+      "bright": 0.4732,
+      "contrast": 0.504,
+      "colorful": 0.5153,
+      "yellow": 0.0852,
+      "flat": 0.3756,
+      "others": 0.0,
+      "person": 0.2816
      }
     }
    ]
@@ -1306,35 +1324,37 @@
       "bright": 0.4912,
       "contrast": 0.5406,
       "colorful": 0.366,
-      "yellow": 0.015,
+      "yellow": 0.0,
       "flat": 0.5298,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.4641
      }
     },
     {
-     "file": "q-peacock-estates-supercar/02_01068.jpg",
-     "t": 106.84,
+     "file": "q-peacock-estates-supercar/02_01083.jpg",
+     "t": 108.34,
      "box": [
-      1,
-      667,
-      863,
-      1363
+      2,
+      779,
+      772,
+      1426
      ],
      "cls": "car",
      "f": {
-      "area": 0.2894,
-      "conf": 0.6455,
-      "sharp": 0.6092,
-      "sharp_rel": 1.8274,
-      "center": 0.147,
+      "area": 0.2404,
+      "conf": 0.5689,
+      "sharp": 0.6426,
+      "sharp_rel": 2.2982,
+      "center": 0.2267,
       "cut": 0.25,
-      "aspect": 0.2554,
-      "bright": 0.4591,
-      "contrast": 0.568,
-      "colorful": 0.4167,
-      "yellow": 0.0373,
-      "flat": 0.5905,
-      "others": 0.0
+      "aspect": 0.2962,
+      "bright": 0.4759,
+      "contrast": 0.5744,
+      "colorful": 0.3762,
+      "yellow": 0.0,
+      "flat": 0.5704,
+      "others": 0.0,
+      "person": 0.4167
      }
     },
     {
@@ -1358,35 +1378,37 @@
       "bright": 0.3222,
       "contrast": 0.4839,
       "colorful": 0.1943,
-      "yellow": 0.0157,
+      "yellow": 0.0,
       "flat": 0.53,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.3829
      }
     },
     {
-     "file": "q-peacock-estates-supercar/04_01083.jpg",
-     "t": 108.34,
+     "file": "q-peacock-estates-supercar/04_00718.jpg",
+     "t": 71.84,
      "box": [
-      2,
-      779,
-      772,
-      1426
+      209,
+      1256,
+      1053,
+      1775
      ],
      "cls": "car",
      "f": {
-      "area": 0.2404,
-      "conf": 0.5689,
-      "sharp": 0.6426,
-      "sharp_rel": 2.2982,
-      "center": 0.2267,
-      "cut": 0.25,
-      "aspect": 0.2962,
-      "bright": 0.4759,
-      "contrast": 0.5744,
-      "colorful": 0.3762,
-      "yellow": 0.042,
-      "flat": 0.5704,
-      "others": 0.0
+      "area": 0.2112,
+      "conf": 0.7144,
+      "sharp": 0.4276,
+      "sharp_rel": 0.6074,
+      "center": 0.4261,
+      "cut": 0.0,
+      "aspect": 0.0148,
+      "bright": 0.1494,
+      "contrast": 0.2412,
+      "colorful": 0.4624,
+      "yellow": 0.0,
+      "flat": 0.5682,
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1410,61 +1432,64 @@
       "bright": 0.3109,
       "contrast": 0.473,
       "colorful": 0.1925,
-      "yellow": 0.0115,
+      "yellow": 0.0,
       "flat": 0.5717,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.3494
      }
     },
     {
-     "file": "q-peacock-estates-supercar/06_00718.jpg",
-     "t": 71.84,
+     "file": "q-peacock-estates-supercar/06_01063.jpg",
+     "t": 106.34,
      "box": [
-      209,
-      1256,
-      1053,
-      1775
+      3,
+      676,
+      912,
+      1323
      ],
      "cls": "car",
      "f": {
-      "area": 0.2112,
-      "conf": 0.7144,
-      "sharp": 0.4276,
-      "sharp_rel": 0.6074,
-      "center": 0.4261,
-      "cut": 0.0,
-      "aspect": 0.0148,
-      "bright": 0.1494,
-      "contrast": 0.2412,
-      "colorful": 0.4624,
-      "yellow": 0.0002,
-      "flat": 0.5682,
-      "others": 0.0
+      "area": 0.2841,
+      "conf": 0.8287,
+      "sharp": 0.4822,
+      "sharp_rel": 0.8209,
+      "center": 0.1119,
+      "cut": 0.25,
+      "aspect": 0.1302,
+      "bright": 0.2244,
+      "contrast": 0.2691,
+      "colorful": 0.2215,
+      "yellow": 0.0,
+      "flat": 0.5819,
+      "others": 0.0,
+      "person": 0.311
      }
     },
     {
-     "file": "q-peacock-estates-supercar/07_01053.jpg",
-     "t": 105.34,
+     "file": "q-peacock-estates-supercar/07_01048.jpg",
+     "t": 104.84,
      "box": [
-      0,
-      1005,
-      805,
+      98,
+      1072,
+      877,
       1426
      ],
      "cls": "car",
      "f": {
-      "area": 0.1631,
-      "conf": 0.6138,
-      "sharp": 0.4658,
-      "sharp_rel": 0.6429,
-      "center": 0.2605,
-      "cut": 0.25,
-      "aspect": 0.1789,
-      "bright": 0.2533,
-      "contrast": 0.257,
-      "colorful": 0.2883,
+      "area": 0.1329,
+      "conf": 0.7348,
+      "sharp": 0.2183,
+      "sharp_rel": 0.0582,
+      "center": 0.2236,
+      "cut": 0.0,
+      "aspect": 0.3202,
+      "bright": 0.2448,
+      "contrast": 0.2364,
+      "colorful": 0.2581,
       "yellow": 0.0,
-      "flat": 0.5236,
-      "others": 0.0
+      "flat": 0.5645,
+      "others": 0.2,
+      "person": 0.2923
      }
     },
     {
@@ -1490,7 +1515,8 @@
       "colorful": 0.091,
       "yellow": 0.0,
       "flat": 0.4713,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1514,9 +1540,10 @@
       "bright": 0.2045,
       "contrast": 0.2031,
       "colorful": 0.2955,
-      "yellow": 0.0012,
+      "yellow": 0.0097,
       "flat": 0.6628,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1540,9 +1567,10 @@
       "bright": 0.2059,
       "contrast": 0.203,
       "colorful": 0.2986,
-      "yellow": 0.0012,
+      "yellow": 0.0254,
       "flat": 0.6572,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     }
    ]
@@ -1579,9 +1607,10 @@
       "bright": 0.2248,
       "contrast": 0.3792,
       "colorful": 0.2864,
-      "yellow": 0.0111,
+      "yellow": 0.0,
       "flat": 0.6535,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.2068
      }
     },
     {
@@ -1605,9 +1634,10 @@
       "bright": 0.2035,
       "contrast": 0.181,
       "colorful": 0.3418,
-      "yellow": 0.0001,
+      "yellow": 0.0,
       "flat": 0.7981,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.3022
      }
     }
    ]
@@ -1624,33 +1654,7 @@
    "candidates_scored": 33,
    "frames": [
     {
-     "file": "q-gloriana-key-contender/01_00550.jpg",
-     "t": 55.06,
-     "box": [
-      2,
-      0,
-      720,
-      727
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.9762,
-      "conf": 0.5439,
-      "sharp": 0.7357,
-      "sharp_rel": 1.0238,
-      "center": 0.0148,
-      "cut": 0.75,
-      "aspect": 0.4825,
-      "bright": 0.2562,
-      "contrast": 0.4396,
-      "colorful": 0.1845,
-      "yellow": 0.0114,
-      "flat": 0.5741,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-gloriana-key-contender/02_00180.jpg",
+     "file": "q-gloriana-key-contender/01_00180.jpg",
      "t": 18.06,
      "box": [
       17,
@@ -1670,9 +1674,37 @@
       "bright": 0.4081,
       "contrast": 0.6328,
       "colorful": 0.2642,
-      "yellow": 0.0001,
+      "yellow": 0.0,
       "flat": 0.6719,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0034
+     }
+    },
+    {
+     "file": "q-gloriana-key-contender/02_00550.jpg",
+     "t": 55.06,
+     "box": [
+      2,
+      0,
+      720,
+      727
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.9762,
+      "conf": 0.5439,
+      "sharp": 0.7357,
+      "sharp_rel": 1.0238,
+      "center": 0.0148,
+      "cut": 0.75,
+      "aspect": 0.4825,
+      "bright": 0.2562,
+      "contrast": 0.4396,
+      "colorful": 0.1845,
+      "yellow": 0.0326,
+      "flat": 0.5741,
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1696,9 +1728,10 @@
       "bright": 0.2485,
       "contrast": 0.4188,
       "colorful": 0.1643,
-      "yellow": 0.001,
+      "yellow": 0.0051,
       "flat": 0.56,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1722,9 +1755,10 @@
       "bright": 0.3112,
       "contrast": 0.389,
       "colorful": 0.2501,
-      "yellow": 0.0006,
+      "yellow": 0.0,
       "flat": 0.6174,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.1964
      }
     },
     {
@@ -1748,9 +1782,10 @@
       "bright": 0.372,
       "contrast": 0.5315,
       "colorful": 0.3253,
-      "yellow": 0.0018,
+      "yellow": 0.0,
       "flat": 0.6188,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.2053
      }
     },
     {
@@ -1774,65 +1809,41 @@
       "bright": 0.5112,
       "contrast": 0.5877,
       "colorful": 0.2157,
-      "yellow": 0.0007,
+      "yellow": 0.0,
       "flat": 0.6227,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-gloriana-key-contender/07_00355.jpg",
-     "t": 35.56,
+     "file": "q-gloriana-key-contender/07_00475.jpg",
+     "t": 47.56,
      "box": [
-      1,
-      190,
-      538,
-      667
+      31,
+      479,
+      553,
+      740
      ],
      "cls": "car",
      "f": {
-      "area": 0.4787,
-      "conf": 0.4086,
-      "sharp": 0.5714,
-      "sharp_rel": 1.6562,
-      "center": 0.2085,
+      "area": 0.2545,
+      "conf": 0.6058,
+      "sharp": 0.6486,
+      "sharp_rel": 1.0627,
+      "center": 0.4734,
       "cut": 0.25,
-      "aspect": 0.3518,
-      "bright": 0.3549,
-      "contrast": 0.4656,
-      "colorful": 0.1813,
-      "yellow": 0.0011,
-      "flat": 0.6142,
-      "others": 0.0
+      "aspect": 0.2248,
+      "bright": 0.5296,
+      "contrast": 0.5808,
+      "colorful": 0.6109,
+      "yellow": 0.0,
+      "flat": 0.4057,
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-gloriana-key-contender/08_00485.jpg",
-     "t": 48.56,
-     "box": [
-      220,
-      194,
-      720,
-      522
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3064,
-      "conf": 0.6923,
-      "sharp": 0.6114,
-      "sharp_rel": 1.21,
-      "center": 0.2176,
-      "cut": 0.25,
-      "aspect": 0.0471,
-      "bright": 0.4844,
-      "contrast": 0.4712,
-      "colorful": 0.1986,
-      "yellow": 0.0002,
-      "flat": 0.5403,
-      "others": 0.4
-     }
-    },
-    {
-     "file": "q-gloriana-key-contender/09_00280.jpg",
+     "file": "q-gloriana-key-contender/08_00280.jpg",
      "t": 28.06,
      "box": [
       207,
@@ -1852,13 +1863,14 @@
       "bright": 0.4101,
       "contrast": 0.4702,
       "colorful": 0.2866,
-      "yellow": 0.0004,
+      "yellow": 0.0,
       "flat": 0.5314,
-      "others": 0.4
+      "others": 0.4,
+      "person": 0.0
      }
     },
     {
-     "file": "q-gloriana-key-contender/10_00310.jpg",
+     "file": "q-gloriana-key-contender/09_00310.jpg",
      "t": 31.06,
      "box": [
       450,
@@ -1878,9 +1890,37 @@
       "bright": 0.6321,
       "contrast": 0.5171,
       "colorful": 0.2695,
-      "yellow": 0.0128,
+      "yellow": 0.0,
       "flat": 0.4686,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-gloriana-key-contender/10_00355.jpg",
+     "t": 35.56,
+     "box": [
+      1,
+      190,
+      538,
+      667
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.4787,
+      "conf": 0.4086,
+      "sharp": 0.5714,
+      "sharp_rel": 1.6562,
+      "center": 0.2085,
+      "cut": 0.25,
+      "aspect": 0.3518,
+      "bright": 0.3549,
+      "contrast": 0.4656,
+      "colorful": 0.1813,
+      "yellow": 0.0018,
+      "flat": 0.6142,
+      "others": 0.0,
+      "person": 0.3371
      }
     }
    ]
@@ -1917,9 +1957,10 @@
       "bright": 0.2966,
       "contrast": 0.3034,
       "colorful": 0.2811,
-      "yellow": 0.003,
+      "yellow": 0.0,
       "flat": 0.3418,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1943,9 +1984,10 @@
       "bright": 0.2645,
       "contrast": 0.2928,
       "colorful": 0.2622,
-      "yellow": 0.0026,
+      "yellow": 0.0,
       "flat": 0.3793,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
@@ -1969,9 +2011,10 @@
       "bright": 0.2494,
       "contrast": 0.2649,
       "colorful": 0.5437,
-      "yellow": 0.0036,
+      "yellow": 0.0,
       "flat": 0.4184,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -1995,39 +2038,14 @@
       "bright": 0.2504,
       "contrast": 0.2615,
       "colorful": 0.5427,
-      "yellow": 0.003,
+      "yellow": 0.0,
       "flat": 0.4465,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/05_00415.jpg",
-     "t": 41.52,
-     "box": [
-      54,
-      195,
-      710,
-      735
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.58,
-      "conf": 0.5258,
-      "sharp": 0.5103,
-      "sharp_rel": 0.8631,
-      "center": 0.0807,
-      "cut": 0.0,
-      "aspect": 0.2763,
-      "bright": 0.1804,
-      "contrast": 0.3035,
-      "colorful": 0.2504,
-      "yellow": 0.0011,
-      "flat": 0.587,
-      "others": 0.2
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/06_00655.jpg",
+     "file": "q-vice-beach-chameleon-skyline/05_00655.jpg",
      "t": 65.52,
      "box": [
       182,
@@ -2047,39 +2065,14 @@
       "bright": 0.3513,
       "contrast": 0.3283,
       "colorful": 0.6123,
-      "yellow": 0.006,
+      "yellow": 0.0,
       "flat": 0.4433,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0197
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/07_00670.jpg",
-     "t": 67.02,
-     "box": [
-      169,
-      382,
-      720,
-      839
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.4124,
-      "conf": 0.8815,
-      "sharp": 0.5626,
-      "sharp_rel": 0.9553,
-      "center": 0.3531,
-      "cut": 0.25,
-      "aspect": 0.2832,
-      "bright": 0.2654,
-      "contrast": 0.2644,
-      "colorful": 0.5709,
-      "yellow": 0.0009,
-      "flat": 0.4561,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-vice-beach-chameleon-skyline/08_00770.jpg",
+     "file": "q-vice-beach-chameleon-skyline/06_00770.jpg",
      "t": 77.02,
      "box": [
       0,
@@ -2099,13 +2092,14 @@
       "bright": 0.3543,
       "contrast": 0.3521,
       "colorful": 0.4514,
-      "yellow": 0.0001,
+      "yellow": 0.0,
       "flat": 0.6598,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/09_00505.jpg",
+     "file": "q-vice-beach-chameleon-skyline/07_00505.jpg",
      "t": 50.52,
      "box": [
       4,
@@ -2125,35 +2119,91 @@
       "bright": 0.1667,
       "contrast": 0.2535,
       "colorful": 0.1982,
-      "yellow": 0.0009,
+      "yellow": 0.0,
       "flat": 0.4022,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-vice-beach-chameleon-skyline/10_00485.jpg",
-     "t": 48.52,
+     "file": "q-vice-beach-chameleon-skyline/08_00670.jpg",
+     "t": 67.02,
      "box": [
-      2,
-      232,
-      703,
-      701
+      169,
+      382,
+      720,
+      839
      ],
      "cls": "car",
      "f": {
-      "area": 0.5391,
-      "conf": 0.6346,
-      "sharp": 0.5239,
-      "sharp_rel": 1.097,
-      "center": 0.0724,
+      "area": 0.4124,
+      "conf": 0.8815,
+      "sharp": 0.5626,
+      "sharp_rel": 0.9553,
+      "center": 0.3531,
       "cut": 0.25,
-      "aspect": 0.0701,
-      "bright": 0.1339,
-      "contrast": 0.2952,
-      "colorful": 0.1438,
-      "yellow": 0.0006,
-      "flat": 0.5805,
-      "others": 0.4
+      "aspect": 0.2832,
+      "bright": 0.2654,
+      "contrast": 0.2644,
+      "colorful": 0.5709,
+      "yellow": 0.0,
+      "flat": 0.4561,
+      "others": 0.0,
+      "person": 0.0634
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/09_00640.jpg",
+     "t": 64.02,
+     "box": [
+      205,
+      415,
+      611,
+      616
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.1339,
+      "conf": 0.9152,
+      "sharp": 0.6156,
+      "sharp_rel": 2.204,
+      "center": 0.1799,
+      "cut": 0.0,
+      "aspect": 0.2296,
+      "bright": 0.3584,
+      "contrast": 0.3221,
+      "colorful": 0.6002,
+      "yellow": 0.0,
+      "flat": 0.484,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-vice-beach-chameleon-skyline/10_00240.jpg",
+     "t": 24.02,
+     "box": [
+      154,
+      398,
+      662,
+      795
+     ],
+     "cls": "car",
+     "f": {
+      "area": 0.3302,
+      "conf": 0.9326,
+      "sharp": 0.5961,
+      "sharp_rel": 1.2008,
+      "center": 0.3029,
+      "cut": 0.0,
+      "aspect": 0.2237,
+      "bright": 0.2615,
+      "contrast": 0.3199,
+      "colorful": 0.3319,
+      "yellow": 0.0,
+      "flat": 0.4909,
+      "others": 1.0,
+      "person": 0.0
      }
     }
    ]
@@ -2190,9 +2240,10 @@
       "bright": 0.4189,
       "contrast": 0.4915,
       "colorful": 0.3364,
-      "yellow": 0.0184,
+      "yellow": 0.0,
       "flat": 0.4997,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -2216,35 +2267,37 @@
       "bright": 0.447,
       "contrast": 0.4884,
       "colorful": 0.3964,
-      "yellow": 0.0015,
+      "yellow": 0.0,
       "flat": 0.4769,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-wild-hog-point-dually-truck/03_00352.jpg",
-     "t": 35.22,
+     "file": "q-wild-hog-point-dually-truck/03_00347.jpg",
+     "t": 34.72,
      "box": [
-      3,
-      384,
-      992,
-      1517
+      0,
+      467,
+      989,
+      1500
      ],
      "cls": "truck",
      "f": {
-      "area": 0.5408,
-      "conf": 0.4929,
-      "sharp": 0.5677,
-      "sharp_rel": 1.8166,
-      "center": 0.0565,
+      "area": 0.493,
+      "conf": 0.5249,
+      "sharp": 0.5779,
+      "sharp_rel": 1.9981,
+      "center": 0.0617,
       "cut": 0.25,
-      "aspect": 0.6061,
-      "bright": 0.2933,
-      "contrast": 0.3297,
-      "colorful": 0.3193,
-      "yellow": 0.0153,
-      "flat": 0.629,
-      "others": 0.0
+      "aspect": 0.5134,
+      "bright": 0.3057,
+      "contrast": 0.3535,
+      "colorful": 0.3004,
+      "yellow": 0.0037,
+      "flat": 0.6368,
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -2268,65 +2321,41 @@
       "bright": 0.3916,
       "contrast": 0.5475,
       "colorful": 0.1631,
-      "yellow": 0.0169,
+      "yellow": 0.0029,
       "flat": 0.5202,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-wild-hog-point-dually-truck/05_00367.jpg",
-     "t": 36.72,
+     "file": "q-wild-hog-point-dually-truck/05_00362.jpg",
+     "t": 36.22,
      "box": [
-      0,
-      451,
-      1011,
-      1534
+      1,
+      447,
+      1019,
+      1545
      ],
      "cls": "truck",
      "f": {
-      "area": 0.5283,
-      "conf": 0.3086,
-      "sharp": 0.6137,
-      "sharp_rel": 1.8729,
-      "center": 0.0511,
+      "area": 0.539,
+      "conf": 0.3033,
+      "sharp": 0.6368,
+      "sharp_rel": 1.8427,
+      "center": 0.0475,
       "cut": 0.25,
-      "aspect": 0.5392,
-      "bright": 0.2885,
-      "contrast": 0.3808,
-      "colorful": 0.3335,
-      "yellow": 0.0173,
-      "flat": 0.6407,
-      "others": 0.0
+      "aspect": 0.5442,
+      "bright": 0.291,
+      "contrast": 0.3882,
+      "colorful": 0.3362,
+      "yellow": 0.0,
+      "flat": 0.6381,
+      "others": 0.0,
+      "person": 0.1134
      }
     },
     {
-     "file": "q-wild-hog-point-dually-truck/06_00267.jpg",
-     "t": 26.72,
-     "box": [
-      79,
-      414,
-      1077,
-      783
-     ],
-     "cls": "bus",
-     "f": {
-      "area": 0.1774,
-      "conf": 0.468,
-      "sharp": 0.6429,
-      "sharp_rel": 3.0,
-      "center": 0.2709,
-      "cut": 0.0,
-      "aspect": 0.5259,
-      "bright": 0.3702,
-      "contrast": 0.4881,
-      "colorful": 0.1813,
-      "yellow": 0.0479,
-      "flat": 0.3863,
-      "others": 0.2
-     }
-    },
-    {
-     "file": "q-wild-hog-point-dually-truck/07_00487.jpg",
+     "file": "q-wild-hog-point-dually-truck/06_00487.jpg",
      "t": 48.72,
      "box": [
       413,
@@ -2346,13 +2375,14 @@
       "bright": 0.2592,
       "contrast": 0.437,
       "colorful": 0.2488,
-      "yellow": 0.0151,
+      "yellow": 0.0,
       "flat": 0.3868,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-wild-hog-point-dually-truck/08_00217.jpg",
+     "file": "q-wild-hog-point-dually-truck/07_00217.jpg",
      "t": 21.72,
      "box": [
       485,
@@ -2372,13 +2402,14 @@
       "bright": 0.3044,
       "contrast": 0.3555,
       "colorful": 0.17,
-      "yellow": 0.018,
+      "yellow": 0.0,
       "flat": 0.421,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-wild-hog-point-dually-truck/09_00322.jpg",
+     "file": "q-wild-hog-point-dually-truck/08_00322.jpg",
      "t": 32.22,
      "box": [
       374,
@@ -2398,35 +2429,64 @@
       "bright": 0.3039,
       "contrast": 0.427,
       "colorful": 0.1854,
-      "yellow": 0.0002,
+      "yellow": 0.0,
       "flat": 0.5841,
-      "others": 0.2
+      "others": 0.2,
+      "person": 0.0
      }
     },
     {
-     "file": "q-wild-hog-point-dually-truck/10_00287.jpg",
-     "t": 28.72,
+     "file": "q-wild-hog-point-dually-truck/09_00257.jpg",
+     "t": 25.72,
      "box": [
-      0,
-      459,
-      1063,
-      821
+      292,
+      624,
+      398,
+      708
      ],
-     "cls": "truck",
+     "cls": "car",
      "f": {
-      "area": 0.1857,
-      "conf": 0.3829,
-      "sharp": 0.6076,
+      "area": 0.0043,
+      "conf": 0.3594,
+      "sharp": 0.7353,
       "sharp_rel": 3.0,
-      "center": 0.2358,
-      "cut": 0.25,
-      "aspect": 0.607,
-      "bright": 0.2772,
-      "contrast": 0.3739,
-      "colorful": 0.2117,
-      "yellow": 0.021,
-      "flat": 0.4937,
-      "others": 0.2
+      "center": 0.3349,
+      "cut": 0.0,
+      "aspect": 0.2319,
+      "bright": 0.4376,
+      "contrast": 0.4,
+      "colorful": 0.2148,
+      "yellow": 0.0,
+      "flat": 0.4416,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-wild-hog-point-dually-truck/10_00502.jpg",
+     "t": 50.22,
+     "box": [
+      363,
+      962,
+      748,
+      1416
+     ],
+     "cls": "boat",
+     "f": {
+      "area": 0.0842,
+      "conf": 0.5536,
+      "sharp": 0.5426,
+      "sharp_rel": 2.2797,
+      "center": 0.1699,
+      "cut": 0.0,
+      "aspect": 0.6329,
+      "bright": 0.2824,
+      "contrast": 0.3588,
+      "colorful": 0.2769,
+      "yellow": 0.0,
+      "flat": 0.514,
+      "others": 0.0,
+      "person": 0.0
      }
     }
    ]
@@ -2443,85 +2503,7 @@
    "candidates_scored": 46,
    "frames": [
     {
-     "file": "q-port-gellhorn-orange-4x4-pickup/01_00415.jpg",
-     "t": 41.5,
-     "box": [
-      274,
-      714,
-      905,
-      1108
-     ],
-     "cls": "car",
-     "f": {
-      "area": 0.1201,
-      "conf": 0.6721,
-      "sharp": 0.5547,
-      "sharp_rel": 2.1427,
-      "center": 0.074,
-      "cut": 0.0,
-      "aspect": 0.0019,
-      "bright": 0.4507,
-      "contrast": 0.4616,
-      "colorful": 0.5329,
-      "yellow": 0.0001,
-      "flat": 0.4452,
-      "others": 0.2
-     }
-    },
-    {
-     "file": "q-port-gellhorn-orange-4x4-pickup/02_00555.jpg",
-     "t": 55.5,
-     "box": [
-      0,
-      313,
-      1071,
-      1445
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.5848,
-      "conf": 0.6238,
-      "sharp": 0.5127,
-      "sharp_rel": 1.6688,
-      "center": 0.0601,
-      "cut": 0.25,
-      "aspect": 0.5256,
-      "bright": 0.1963,
-      "contrast": 0.2692,
-      "colorful": 0.1417,
-      "yellow": 0.0127,
-      "flat": 0.7108,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-port-gellhorn-orange-4x4-pickup/03_00390.jpg",
-     "t": 39.0,
-     "box": [
-      186,
-      638,
-      1080,
-      1332
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.2994,
-      "conf": 0.3427,
-      "sharp": 0.5291,
-      "sharp_rel": 1.4468,
-      "center": 0.1234,
-      "cut": 0.25,
-      "aspect": 0.2182,
-      "bright": 0.5336,
-      "contrast": 0.3744,
-      "colorful": 0.3487,
-      "yellow": 0.0,
-      "flat": 0.3588,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-port-gellhorn-orange-4x4-pickup/04_00460.jpg",
+     "file": "q-port-gellhorn-orange-4x4-pickup/01_00460.jpg",
      "t": 46.0,
      "box": [
       165,
@@ -2543,63 +2525,66 @@
       "colorful": 0.341,
       "yellow": 0.0,
       "flat": 0.5925,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-port-gellhorn-orange-4x4-pickup/05_00370.jpg",
-     "t": 37.0,
+     "file": "q-port-gellhorn-orange-4x4-pickup/02_00410.jpg",
+     "t": 41.0,
      "box": [
-      118,
-      643,
-      1080,
-      1336
-     ],
-     "cls": "truck",
-     "f": {
-      "area": 0.3215,
-      "conf": 0.3788,
-      "sharp": 0.4909,
-      "sharp_rel": 0.8851,
-      "center": 0.0804,
-      "cut": 0.25,
-      "aspect": 0.1427,
-      "bright": 0.5465,
-      "contrast": 0.4085,
-      "colorful": 0.3555,
-      "yellow": 0.0002,
-      "flat": 0.3713,
-      "others": 0.0
-     }
-    },
-    {
-     "file": "q-port-gellhorn-orange-4x4-pickup/06_00430.jpg",
-     "t": 43.0,
-     "box": [
-      318,
-      961,
-      931,
-      1511
+      437,
+      741,
+      1077,
+      1064
      ],
      "cls": "car",
      "f": {
-      "area": 0.1628,
-      "conf": 0.5332,
-      "sharp": 0.5549,
-      "sharp_rel": 2.1255,
-      "center": 0.2313,
-      "cut": 0.0,
-      "aspect": 0.3597,
-      "bright": 0.4219,
-      "contrast": 0.3595,
-      "colorful": 0.421,
-      "yellow": 0.0009,
-      "flat": 0.4372,
-      "others": 0.0
+      "area": 0.0997,
+      "conf": 0.8394,
+      "sharp": 0.6076,
+      "sharp_rel": 2.8213,
+      "center": 0.2879,
+      "cut": 0.25,
+      "aspect": 0.2135,
+      "bright": 0.4256,
+      "contrast": 0.3394,
+      "colorful": 0.5576,
+      "yellow": 0.0013,
+      "flat": 0.4206,
+      "others": 0.2,
+      "person": 0.0148
      }
     },
     {
-     "file": "q-port-gellhorn-orange-4x4-pickup/07_00260.jpg",
+     "file": "q-port-gellhorn-orange-4x4-pickup/03_00425.jpg",
+     "t": 42.5,
+     "box": [
+      212,
+      1013,
+      1005,
+      1427
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.1586,
+      "conf": 0.6564,
+      "sharp": 0.5525,
+      "sharp_rel": 2.144,
+      "center": 0.2116,
+      "cut": 0.0,
+      "aspect": 0.179,
+      "bright": 0.4144,
+      "contrast": 0.326,
+      "colorful": 0.4651,
+      "yellow": 0.0,
+      "flat": 0.4534,
+      "others": 0.2,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-orange-4x4-pickup/04_00260.jpg",
      "t": 26.0,
      "box": [
       426,
@@ -2619,9 +2604,91 @@
       "bright": 0.1597,
       "contrast": 0.2937,
       "colorful": 0.2152,
-      "yellow": 0.0052,
+      "yellow": 0.0,
       "flat": 0.4365,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
+     }
+    },
+    {
+     "file": "q-port-gellhorn-orange-4x4-pickup/05_00390.jpg",
+     "t": 39.0,
+     "box": [
+      186,
+      638,
+      1080,
+      1332
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.2994,
+      "conf": 0.3427,
+      "sharp": 0.5291,
+      "sharp_rel": 1.4468,
+      "center": 0.1234,
+      "cut": 0.25,
+      "aspect": 0.2182,
+      "bright": 0.5336,
+      "contrast": 0.3744,
+      "colorful": 0.3487,
+      "yellow": 0.0,
+      "flat": 0.3588,
+      "others": 0.0,
+      "person": 0.2425
+     }
+    },
+    {
+     "file": "q-port-gellhorn-orange-4x4-pickup/06_00370.jpg",
+     "t": 37.0,
+     "box": [
+      118,
+      643,
+      1080,
+      1336
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.3215,
+      "conf": 0.3788,
+      "sharp": 0.4909,
+      "sharp_rel": 0.8851,
+      "center": 0.0804,
+      "cut": 0.25,
+      "aspect": 0.1427,
+      "bright": 0.5465,
+      "contrast": 0.4085,
+      "colorful": 0.3555,
+      "yellow": 0.0,
+      "flat": 0.3713,
+      "others": 0.0,
+      "person": 0.236
+     }
+    },
+    {
+     "file": "q-port-gellhorn-orange-4x4-pickup/07_00555.jpg",
+     "t": 55.5,
+     "box": [
+      0,
+      313,
+      1071,
+      1445
+     ],
+     "cls": "truck",
+     "f": {
+      "area": 0.5848,
+      "conf": 0.6238,
+      "sharp": 0.5127,
+      "sharp_rel": 1.6688,
+      "center": 0.0601,
+      "cut": 0.25,
+      "aspect": 0.5256,
+      "bright": 0.1963,
+      "contrast": 0.2692,
+      "colorful": 0.1417,
+      "yellow": 0.0265,
+      "flat": 0.7108,
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -2645,9 +2712,10 @@
       "bright": 0.1739,
       "contrast": 0.1915,
       "colorful": 0.1815,
-      "yellow": 0.003,
+      "yellow": 0.0,
       "flat": 0.7736,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
@@ -2673,33 +2741,35 @@
       "colorful": 0.35,
       "yellow": 0.0,
       "flat": 0.58,
-      "others": 0.0
+      "others": 0.0,
+      "person": 0.0
      }
     },
     {
-     "file": "q-port-gellhorn-orange-4x4-pickup/10_00605.jpg",
-     "t": 60.5,
+     "file": "q-port-gellhorn-orange-4x4-pickup/10_00440.jpg",
+     "t": 44.0,
      "box": [
-      66,
-      778,
-      1080,
-      1583
+      367,
+      1003,
+      706,
+      1424
      ],
-     "cls": "truck",
+     "cls": "car",
      "f": {
-      "area": 0.3939,
-      "conf": 0.2815,
-      "sharp": 0.6612,
-      "sharp_rel": 1.4457,
-      "center": 0.168,
-      "cut": 0.25,
-      "aspect": 0.2389,
-      "bright": 0.1588,
-      "contrast": 0.1973,
-      "colorful": 0.1891,
-      "yellow": 0.0089,
-      "flat": 0.8355,
-      "others": 0.6
+      "area": 0.0691,
+      "conf": 0.698,
+      "sharp": 0.5257,
+      "sharp_rel": 1.6325,
+      "center": 0.1868,
+      "cut": 0.0,
+      "aspect": 0.6872,
+      "bright": 0.2567,
+      "contrast": 0.254,
+      "colorful": 0.3676,
+      "yellow": 0.0,
+      "flat": 0.5133,
+      "others": 0.0,
+      "person": 0.0
      }
     }
    ]
@@ -2720,9 +2790,10 @@
    "bright": 1.0,
    "contrast": 1.0,
    "colorful": 0.5,
-   "yellow": -6.0,
+   "yellow": -40.0,
    "flat": -4.0,
-   "others": -0.3
+   "others": -0.3,
+   "person": -3.0
   },
   "mean": {},
   "std": {}
@@ -2740,6 +2811,7 @@
   "colorful",
   "yellow",
   "flat",
-  "others"
+  "others",
+  "person"
  ]
 }

@@ -9,8 +9,8 @@ const HELP = {
   area: "box area / frame", conf: "detector confidence", sharp: "log Laplacian variance in box",
   sharp_rel: "box sharpness / frame sharpness", center: "box centre distance from frame centre",
   cut: "share of box sides cut by frame edge", aspect: "|log(aspect/1.6)|", bright: "brightness",
-  contrast: "contrast", colorful: "colourfulness", yellow: "subtitle (yellow/white text) pixels",
-  flat: "flat frame (pause map / menu)", others: "other vehicles in frame",
+  contrast: "contrast", colorful: "colourfulness", yellow: "caption text in the crop (bright strokes with dark outline)",
+  flat: "flat frame (pause map / menu)", others: "other vehicles in frame", person: "share of box covered by people",
 };
 
 function score(f) {
@@ -57,7 +57,7 @@ function show(id) {
 }
 
 function weightsPanel() {
-  $("#weights").innerHTML = FEAT.map((k) => `<label title="${HELP[k]}">${k}<input type="range" min="-10" max="10" step="0.1" value="${W.w[k]}" data-k="${k}"><span>${W.w[k].toFixed(1)}</span></label>`).join("")
+  $("#weights").innerHTML = FEAT.map((k) => `<label title="${HELP[k]}">${k}<input type="range" min="-60" max="60" step="0.5" value="${W.w[k]}" data-k="${k}"><span>${W.w[k].toFixed(1)}</span></label>`).join("")
     + `<label title="intercept">bias<input type="range" min="-10" max="10" step="0.1" value="${W.bias}" data-k="__bias"><span>${W.bias.toFixed(1)}</span></label>`
     + `<div class="wbtn"><button id="wreset">Reset to ${M.weights.version}</button><button id="wcopy">Copy weights JSON</button></div>`;
 }

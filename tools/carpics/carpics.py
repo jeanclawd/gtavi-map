@@ -30,7 +30,7 @@ CACHE = os.path.join(VIDEO_DIRS[0], "carpics")
 
 VEHICLE = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck", 8: "boat"}
 FEATURES = ["area", "conf", "sharp", "sharp_rel", "center", "cut", "aspect",
-            "bright", "contrast", "colorful", "yellow", "flat", "others"]
+            "bright", "contrast", "colorful", "yellow", "flat", "others", "person"]
 INP = 416
 
 
@@ -68,7 +68,7 @@ def detect(img, thr=0.25):
     g, s = grids()
     xy = (o[:, :2] + g) * s; wh = np.exp(o[:, 2:4]) * s
     cls = o[:, 5:].argmax(1); conf = o[:, 4] * o[np.arange(len(o)), 5 + cls]
-    keep = (conf > thr) & np.isin(cls, list(VEHICLE))
+    keep = (conf > thr) & np.isin(cls, list(VEHICLE) + [0])
     if not keep.any():
         return []
     xy, wh, conf, cls = xy[keep] / r, wh[keep] / r, conf[keep], cls[keep]
@@ -91,7 +91,25 @@ def flatness(gray):
     gy = np.abs(np.diff(gray.astype(np.int16), axis=0))[:, :-1]
     return float(((gx < 3) & (gy < 3)).mean())
 
-def features(img, box, nveh, frame_flat, frame_lap):
+def subtitle_share(c):
+    """Share of the crop covered by burnt-in caption text: bright white or yellow strokes with a
+    dark outline right next to them (TikTok/CapCut caption style), dilated to word blobs."""
+    hsv = cv2.cvtColor(c, cv2.COLOR_BGR2HSV)
+    bright = ((hsv[..., 2] > 225) & ((hsv[..., 1] < 40) | ((hsv[..., 0] >= 18) & (hsv[..., 0] <= 38) & (hsv[..., 1] > 120)))).astype(np.uint8)
+    dark = (hsv[..., 2] < 50).astype(np.uint8)
+    k = np.ones((5, 5), np.uint8)
+    strokes = bright & cv2.dilate(dark, k)            # bright pixels touching an outline
+    blobs = cv2.dilate(strokes, np.ones((9, 25), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(blobs)
+    keep = np.zeros_like(blobs)
+    for i in range(1, n):                               # text-like: wide, short, dense in strokes
+        x, y, w, h, a = st[i]
+        if w > 2.0 * h and h < c.shape[0] * 0.25 and strokes[y:y + h, x:x + w].mean() > 0.06:
+            keep[lab == i] = 1
+    return float(keep.mean())
+
+
+def features(img, box, nveh, frame_flat, frame_lap, persons=()):
     h, w = img.shape[:2]
     x0, y0, x1, y1, conf, _ = box
     bw, bh = x1 - x0, y1 - y0
@@ -101,12 +119,15 @@ def features(img, box, nveh, frame_flat, frame_lap):
     b, gch, rch = [crop[..., i].astype(float) for i in range(3)]
     rg, yb = rch - gch, 0.5 * (rch + gch) - b
     colorful = math.sqrt(rg.std() ** 2 + yb.std() ** 2) + 0.3 * math.sqrt(rg.mean() ** 2 + yb.mean() ** 2)
-    yellow = ((hsv[..., 0] >= 20) & (hsv[..., 0] <= 35) & (hsv[..., 1] > 150) & (hsv[..., 2] > 200)).mean()
-    white = ((hsv[..., 1] < 25) & (hsv[..., 2] > 240)).mean()     # white subtitle text
+    text = subtitle_share(crop43(img, box))   # caption text inside the picture we would publish
     edge = 3
     cut = sum([x0 <= edge, y0 <= edge, x1 >= w - edge, y1 >= h - edge]) / 4
     cx, cy = (x0 + x1) / 2 / w - 0.5, (y0 + y1) / 2 / h - 0.5
     sharp = lapvar(g)
+    occl = 0.0  # share of the vehicle box covered by people (the player standing in front, gunfire)
+    for p in persons:
+        ix = max(0, min(x1, p[2]) - max(x0, p[0])); iy = max(0, min(y1, p[3]) - max(y0, p[1]))
+        occl += ix * iy / max(bw * bh, 1)
     return {
         "area": bw * bh / (w * h),
         "conf": conf,
@@ -118,9 +139,10 @@ def features(img, box, nveh, frame_flat, frame_lap):
         "bright": float(hsv[..., 2].mean() / 255),
         "contrast": float(g.std() / 128),
         "colorful": colorful / 100,
-        "yellow": float(yellow + white),
+        "yellow": text,
         "flat": frame_flat,
         "others": min(nveh - 1, 5) / 5,
+        "person": min(occl, 1.0),
     }
 
 def score(f, W):
@@ -258,7 +280,7 @@ def main():
             vtt, qs0, qe = f
             nxt = [v[1] for k, v in starts.items() if v[0] == vtt and v[1] > qs0 + 1]
             t0 = max(0.0, qs0 - 3)
-            t1 = min([qs0 + 35] + [n - 1 for n in nxt] + [dur])
+            t1 = min([qs0 + 35] + [n - 4 for n in nxt] + [dur])
             t1 = max(t1, qe + 3)
             how = f"quote at {qs0:.1f}s in {os.path.basename(os.path.dirname(vtt))}"
         else:
@@ -269,11 +291,13 @@ def main():
             gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
             small = cv2.resize(gray, (270, 480)) if img.shape[0] > img.shape[1] else cv2.resize(gray, (480, 270))
             fl, flap = flatness(small), lapvar(gray)
-            dets = detect(img)
+            alld = detect(img)
+            persons = [d for d in alld if d[5] == 0]
+            dets = [d for d in alld if d[5] != 0]
             if not dets:
                 continue
             for d in sorted(dets, key=lambda d: -(d[2] - d[0]) * (d[3] - d[1]) * d[4])[:2]:
-                ft = features(img, d, len(dets), fl, flap)
+                ft = features(img, d, len(dets), fl, flap, persons)
                 cands.append({"t": round(t, 2), "box": [round(v) for v in d[:4]], "cls": VEHICLE[d[5]],
                               "f": {k: round(v, 4) for k, v in ft.items()}, "score": score(ft, W), "_img": img})
         cands.sort(key=lambda c: -c["score"])
