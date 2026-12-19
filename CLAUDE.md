@@ -6,6 +6,26 @@ side-quest layer: `data/quests.json` (same schema as points + `done`), the `#que
 `js/app.js`. To log progress, set `"done": true` in `data/quests.json` and update the quest-log table in `README.md`.
 The upstream notes below describe LiveBlip; the Vercel, liveblip.com and Swedish-reporting parts don't apply here.
 
+### One pin per item: merge repeat sources
+
+Many videos show the same vehicles and loot (bulletproof cars, legendary weapons, Scoop containers). **Never add a
+second pin for an item that is already on the map**; append the new video as a source on the existing quest instead.
+
+- **Before drafting, check every item the video shows** two ways: by name and by position. Names drift between
+  videos and transcripts (Zoruso / Zorusso, "Horner's" / Hauners, "pain spray" = Pay 'n' Spray), so search for
+  several spellings, the place, and any code. Titles are often generic ("Supercar with bulletproof wheels"), so also
+  check every pin within ~150 px of the new position.
+- **Same item** = same vehicle or weapon at the same building or spot. Two videos may place it up to ~50 px apart.
+  A same-model vehicle somewhere else (another garage, another container) is a different item and gets its own pin.
+- **To merge**, append to the existing quest's `source.note`:
+  `Second source: <uploader> on TikTok (<canonical URL>), "<verbatim quote from its transcript>"` (then "Third source", and so on).
+  Keep the first `source.name` / `source.url` as they are. Add to `text` only facts the new video adds (a code,
+  a price, a build tip), and say they come from another video.
+- **Better position:** if the new frames match on the official map and the old pin was placed by hand (no
+  `precision`), move it to the agreeing matches, set `"precision": "map"`, and say in the note how far it moved and why.
+- A video with nothing new still gets a batch paragraph in README.md that says which pins it was added to. It gets no
+  quest-log row.
+
 ---
 
 # LiveBlip
