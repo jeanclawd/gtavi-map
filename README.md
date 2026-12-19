@@ -84,6 +84,9 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Scoop container: AMG-style sedan | Vice Beach baseball field | vehicle | ☐ |
 | Scoop container: four-wheeler (west Vice City junkyard) | Junkyard, west Vice City | vehicle | ☐ |
 | Bulletproof SWAT truck (Brigade), evening police raid | Grayson | vehicle | ☐ |
+| Legendary Carbon RS motorbike hanging in a tree | Between Ambrosia and Belville | vehicle | ☐ |
+| Cultivator Sand King in the Industrial Weed Grow | Breakwater Quarry, north of Big Pine | vehicle | ☐ |
+| Love Fist van + private jet in a hangar | VCIA | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -144,6 +147,9 @@ Sixteenth batch: [mrroflwaffles on TikTok, "ALL *BULLETPROOF* cars in GTA 6"](ht
 
 Seventeenth batch: [uuser8887757288070 on TikTok, "I Turned a Bulletproof Supercar Into the Batmobile (Maxed Off-Road Zorrusso Build)"](https://www.tiktok.com/@uuser8887757288070/video/7720687930599034125)
 (2026-12-18): no new pin. A third source for the Peacock Estates Zorusso, with a build tip; its map frames and the sixteenth batch's matched together, so that pin moved 24 px and is now matched.
+
+Eighteenth batch: [hazardoushdtv on TikTok, "5 Best Legendary Vehicles in GTA 6"](https://www.tiktok.com/@hazardoushdtv/video/7720805368913317150)
+(2026-12-19): the tree-hung Carbon RS and the VCIA Love Fist hangar matched automatically, the weed-grow Sand King placed by hand; its Peacock Estates Zorusso was already pinned and got it as a fourth source.
 
 ---
 

@@ -351,7 +351,7 @@
     "id": "q-peacock-estates-supercar",
     "title": "Supercar with bulletproof wheels + Candy Suxxx bat",
     "category": "quest_ride",
-    "text": "Mansion on the eastern Peacock Estates finger, the one with a long driveway and two garages visible from the front gate. Jump the gate and unlock the LEFT garage. Needs a key cloner (Randy's missions) and the ability to register advanced-tracker vehicles. Grab the unique Candy Suxxx bat behind the car. Register for $87,400. Only the wheels are bulletproof, but it drives over spike strips. Build tip from a third video: Euroform (turbo, transmission level 3, roll cage), then Capri Classic's classic-muscle wheel kit, which raises every stat.",
+    "text": "Mansion on the eastern Peacock Estates finger, the one with a long driveway and two garages visible from the front gate. Jump the gate and unlock the LEFT garage. Needs a key cloner (Randy's missions) and the ability to register advanced-tracker vehicles. Grab the unique Candy Suxxx bat behind the car. Register for $87,400. Only the wheels are bulletproof, but it drives over spike strips. Build tip from a third video: Euroform (turbo, transmission level 3, roll cage), then Capri Classic's classic-muscle wheel kit, which raises every stat. A fourth video warns it is one of a kind: destroy or sell it and it never comes back.",
     "x": 3649,
     "y": 5053,
     "precision": "map",
@@ -361,7 +361,7 @@
       "name": "gta6blackout on TikTok",
       "url": "https://www.tiktok.com/@gta6blackout/video/7716611216772304159",
       "quote": "you want to head to Peacock Estates to this house located on the map. You'll notice the correct house because when you get here, you'll be able to see the two garages from the front gate. Simply jump the gate and you want to unlock the left garage. To steal this car, you'll have to progress Randy's missions enough as you'll need a key cloner [...] don't forget to pick up the unique baseball bat behind the car. [...] register the vehicle for a whopping eighty seven thousand and four hundred dollars. The only thing bulletproof about this car is the wheels.",
-      "note": "First placed by hand from gta6blackout's night-palette frame (01:15); moved 24 px on 2026-12-19 to where three day-palette frames matched on the official map agree within 10 px (mrroflwaffles 01:11, uuser8887757288070 00:46-00:47). Bat name as shown on screen. Second source: mrroflwaffles on TikTok (https://www.tiktok.com/@mrroflwaffles/video/7720644170737601814), \"the fourth bulletproof car, the Tsunami Zoruso. To steal this one you're going to need to head to the Peacock Estates area and you'll find it inside a mansion garage and you will need a key cloner for this one but when you get it its tires are bulletproof so even spike strips won't be able to stop you\". Third source: uuser8887757288070 on TikTok (https://www.tiktok.com/@uuser8887757288070/video/7720687930599034125), \"Travel to this exact location in the Peacock Estates. You'll see this mansion with a long driveway and a couple garages to the left. You'll find the Tsunami Zoruso in the garage, it does have an advanced tracker\"; build: \"Head to performance and under induction you're going to grab the turbo upgrade [...] for transmission we're going to hit the transmission upgrade level 3 [...] under interior you're going to go and install a roll cage [...] once you're at Capri Classic you're going to want to go to the wheel kits and select the classic muscle setup. This insane mod boosts literally every single stat\"."
+      "note": "First placed by hand from gta6blackout's night-palette frame (01:15); moved 24 px on 2026-12-19 to where three day-palette frames matched on the official map agree within 10 px (mrroflwaffles 01:11, uuser8887757288070 00:46-00:47). Bat name as shown on screen. Second source: mrroflwaffles on TikTok (https://www.tiktok.com/@mrroflwaffles/video/7720644170737601814), \"the fourth bulletproof car, the Tsunami Zoruso. To steal this one you're going to need to head to the Peacock Estates area and you'll find it inside a mansion garage and you will need a key cloner for this one but when you get it its tires are bulletproof so even spike strips won't be able to stop you\". Third source: uuser8887757288070 on TikTok (https://www.tiktok.com/@uuser8887757288070/video/7720687930599034125), \"Travel to this exact location in the Peacock Estates. You'll see this mansion with a long driveway and a couple garages to the left. You'll find the Tsunami Zoruso in the garage, it does have an advanced tracker\"; build: \"Head to performance and under induction you're going to grab the turbo upgrade [...] for transmission we're going to hit the transmission upgrade level 3 [...] under interior you're going to go and install a roll cage [...] once you're at Capri Classic you're going to want to go to the wheel kits and select the classic muscle setup. This insane mod boosts literally every single stat\". Fourth source: hazardoushdtv on TikTok (https://www.tiktok.com/@hazardoushdtv/video/7720805368913317150), \"It's in the south side of Peacock Estates, and once you sneak into the mansion, you'll get this garage with the Tsunami Zaruso parked inside, and if you accidentally destroy or sell this car, you'll never get it back again\"."
     },
     "added": "2026-12-11"
   },
@@ -1012,6 +1012,59 @@
       "url": "https://www.tiktok.com/@mrroflwaffles/video/7720644170737601814",
       "quote": "it's still not as strong as the Horner's Brigade which is a bulletproof SWAT truck and you can find this one in the evenings in Grayson when there's a police raid happening and you can take the cops out or just sneak into the driver's seat but it does have a military tracker so they will chase you down.",
       "note": "Position from the pause-map frames (01:33-01:35, night palette): the 01:34 frame matched on the official map and lands on Grayson's coast road; the zoomed-out 01:33 frame (cursor just south of the Grayson label, on the shore) agrees by eye; the other matches failed, so precision is not set (within ~30 px). On-screen caption reads 'Hauners Brigade'; transcript 'Horner's'."
+    },
+    "added": "2026-12-19"
+  },
+  {
+    "id": "q-belville-tree-carbon-rs",
+    "title": "Legendary Carbon RS motorbike hanging in a tree",
+    "category": "quest_ride",
+    "text": "Between Ambrosia and Belville, south of Lake Leonida: a big tree with a motorbike hanging from it by chains. Shoot the chains and the bike drops: the legendary Carbon RS, one of the fastest rides in the game. Engine upgrades and a nitrous boost ($5,000 each at a mod shop) make it faster still.",
+    "x": 3350,
+    "y": 2633,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "hazardoushdtv on TikTok",
+      "url": "https://www.tiktok.com/@hazardoushdtv/video/7720805368913317150",
+      "quote": "First, go to the spot on the map. It's in Ambrosia, Leonard County, and you'll see this tree near Belleville with a bike literally dangling off of it. Shoot the chains and you'll get the legendary hung Carbon RS, which is one of the fastest rides in the game, and it becomes even faster once you install a few engine upgrades on it and give it a shot of nitrous.",
+      "note": "Position from the destination pin in the map frames at 00:06-00:08: three frames matched on the official map and agree to the pixel. Transcript 'Belleville' = Belville. Not the Scoop-container Smokescreen Carbon RS in Port Gellhorn: a different bike in a different place."
+    },
+    "added": "2026-12-19"
+  },
+  {
+    "id": "q-breakwater-weed-grow-sand-king",
+    "title": "Cultivator Sand King pickup in the Industrial Weed Grow",
+    "category": "quest_ride",
+    "text": "The Industrial Weed Grow, an illegal operation in the Breakwater Quarry compound north of Big Pine, just north of Highway 82. Armed guards inside: clear them out and the Sand King is parked in the building. A huge, powerful pickup; fit a snorkel (Rounded Snorkel, $395) and it drives under water.",
+    "x": 2068,
+    "y": 4475,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "hazardoushdtv on TikTok",
+      "url": "https://www.tiktok.com/@hazardoushdtv/video/7720805368913317150",
+      "quote": "if you head over to this illegal operation right here in North Mariana County, it's called the Industrial Weed Grow. Inside, you'll find a bunch of pissed off security guards, but once you clean them out, you'll also find this wonderful truck parked in here, and it's the best pickup in the entire game, called the Cultivator Sand King. And not only is it absolutely ginormous, but it's also extremely powerful, and if you put a snorkel on it, you can turn it into a submarine as well.",
+      "note": "Placed by hand from the map frames (00:52-00:55): the automatic match failed. Lined up on the round tanks of the quarry compound and on this site's Ammu-Nation marker (the icon in the same frame); the two estimates are 67 px apart, so the pin sits between them (rough, within ~40 px). Snorkel name and price as shown on screen."
+    },
+    "added": "2026-12-19"
+  },
+  {
+    "id": "q-vcia-love-fist-hangar",
+    "title": "Love Fist van and private jet in a VCIA hangar",
+    "category": "quest_ride",
+    "text": "A hangar on the north side of Vice City International Airport. Inside: the Bravado Love Fist Youga van (locked, no tracker, $5,400 to register) and the Love Fist private jet. Stealing either gives you an instant 3-star wanted level, and getting away from the airport is hard.",
+    "x": 3107,
+    "y": 4086,
+    "precision": "map",
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "hazardoushdtv on TikTok",
+      "url": "https://www.tiktok.com/@hazardoushdtv/video/7720805368913317150",
+      "quote": "visit this hangar in VCIA, and you'll find the bravado Love Fist Yuga, and in that same hangar, you'll also find the Love Fish of All Private Jet, which is one of the coolest airplanes in the game as well. But be careful, because you'll instantly get a want to level if you steal these vehicles, and escaping the cops at the Vice City International Airport is very hard.",
+      "note": "Position from the destination pin in the map frames at 01:15-01:16: two frames matched on the official map and agree within 3 px. Van name, access, tracker and register cost read from the on-screen card ('Bravado Love Fist Youga'); 3 stars from the HUD. Transcript 'Love Fish of All' = Love Fist."
     },
     "added": "2026-12-19"
   }
