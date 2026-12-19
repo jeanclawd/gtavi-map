@@ -1,6 +1,6 @@
 {
- "version": "v1-hand",
- "note": "Hand-set starting weights; replaced by train.py from bench labels. score = sigmoid(bias + sum w_k * (f_k - mean_k) / std_k). v1: + inset -8 (picture-in-picture frame). person_front and solid are measured but weighted 0: on the 247 labels they did not improve the #1 pick.",
+ "version": "v2-hand",
+ "note": "Hand-set weights; replaced by train.py from bench labels. score = sigmoid(bias + sum w_k * (f_k - mean_k) / std_k). v1: + inset -8 (picture-in-picture frame). person_front and solid are measured but weighted 0: on the 247 labels they did not improve the #1 pick. v2: + ref_sim 10 (centred on 0.72): similarity to a stock picture of the pin's model; on the 204 labels it lifts the #1 pick from 21/31 to 23/31 videos (weight picked on those same labels).",
  "bias": -2.0,
  "w": {
   "area": 6.0,
@@ -19,8 +19,11 @@
   "person": -3.0,
   "person_front": 0.0,
   "inset": -8.0,
-  "solid": 0.0
+  "solid": 0.0,
+  "ref_sim": 10.0
  },
- "mean": {},
+ "mean": {
+  "ref_sim": 0.72
+ },
  "std": {}
 }

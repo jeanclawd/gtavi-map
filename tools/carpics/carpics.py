@@ -9,10 +9,16 @@ For every quest_ride pin:
      the next pin from the same video (or +30 s);
   2. sample the window at 2 fps;
   3. detect vehicles with YOLOX-Nano (Apache-2.0, COCO, 3.5 MB ONNX) through cv2.dnn;
-  4. compute cheap features for the best vehicle box of each frame;
+  4. compute cheap features for the best vehicle box of each frame, plus ref_sim: cosine
+     similarity between the box and a stock picture of the pin's vehicle model (MobileNetV2
+     ImageNet embedding of grayscale crops, so liveries matter less than shape);
   5. score with a logistic model (weights.json; same formula in bench/app.js);
   6. de-duplicate (perceptual hash + 1.5 s gap) and save the top N crops (4:3) and
      manifest.json (features, scores, window) for the test bench.
+
+Reference pictures are not part of the repo (they belong to their publishers): put one per
+pin in $CARPICS_REFS (default work/carpics/refs/<quest-id>.<ext>, any image format cv2 reads).
+Pins without one get ref_sim = REF_NEUTRAL, which leaves their ranking unchanged.
 
 Needs: opencv (with dnn), numpy, yt-dlp on PATH for videos not already in work/.
 """
@@ -27,11 +33,15 @@ MODEL_URL = "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1
 TRANSCRIPTS = os.environ.get("CARPICS_TRANSCRIPTS", "/root/Projects/transcript-lab/transcripts")
 VIDEO_DIRS = os.environ.get("CARPICS_VIDEOS", "/root/Projects/gtavi-map/work").split(":")
 CACHE = os.path.join(VIDEO_DIRS[0], "carpics")
+EMB_MODEL = os.path.join(HERE, "models", "mobilenetv2-12.onnx")   # 14 MB, Apache-2.0 (ONNX model zoo)
+EMB_URL = "https://github.com/onnx/models/raw/main/validated/vision/classification/mobilenet/model/mobilenetv2-12.onnx"
+REFS = os.environ.get("CARPICS_REFS", os.path.join(CACHE, "refs"))
+REF_NEUTRAL = 0.72  # ref_sim for pins without a reference picture (the mean over labelled crops)
 
 VEHICLE = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck", 8: "boat"}
 FEATURES = ["area", "conf", "sharp", "sharp_rel", "center", "cut", "aspect",
             "bright", "contrast", "colorful", "yellow", "flat", "others", "person",
-            "person_front", "inset", "solid"]
+            "person_front", "inset", "solid", "ref_sim"]
 INP = 416
 
 
@@ -80,6 +90,52 @@ def detect(img, thr=0.25):
         x, y, bw, bh = boxes[i]
         out.append((max(0, x), max(0, y), min(w, x + bw), min(h, y + bh), float(conf[i]), int(cls[i])))
     return out
+
+
+# ---------- reference similarity ----------
+_emb = None
+_refs = {}
+def embed(img):
+    """MobileNetV2 (ImageNet) global-pool embedding of a grayscale picture, L2-normalised."""
+    global _emb
+    if _emb is None:
+        if not os.path.exists(EMB_MODEL):
+            os.makedirs(os.path.dirname(EMB_MODEL), exist_ok=True)
+            subprocess.run(["curl", "-sSL", "-o", EMB_MODEL, EMB_URL], check=True)
+        _emb = cv2.dnn.readNetFromONNX(EMB_MODEL)
+    g = cv2.cvtColor(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2RGB)
+    x = cv2.resize(g, (224, 224), interpolation=cv2.INTER_AREA) / 255.0
+    x = ((x - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]).transpose(2, 0, 1)[None].astype(np.float32)
+    _emb.setInput(x)
+    o = _emb.forward("464").reshape(-1)          # output of GlobalAveragePool_97, 1280-d
+    return o / (np.linalg.norm(o) + 1e-9)
+
+def tight(img, box, pad=0.08):
+    h, w = img.shape[:2]
+    x0, y0, x1, y1 = box[:4]; bw, bh = x1 - x0, y1 - y0
+    return img[max(0, int(y0 - pad * bh)):min(h, int(y1 + pad * bh)), max(0, int(x0 - pad * bw)):min(w, int(x1 + pad * bw))]
+
+def reference(qid):
+    """Embeddings (as is + mirrored) of the pin's reference picture, cropped to its biggest
+    vehicle box; None when there is no reference."""
+    if qid not in _refs:
+        _refs[qid] = None
+        for p in sorted(glob.glob(os.path.join(REFS, qid + ".*"))):
+            img = cv2.imread(p)
+            if img is None:
+                continue
+            d = [b for b in detect(img) if b[5] != 0]
+            if d:
+                img = tight(img, max(d, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]) * b[4]))
+            _refs[qid] = np.stack([embed(img), embed(img[:, ::-1].copy())])
+            break
+    return _refs[qid]
+
+def ref_sim(img, box, ref):
+    """Cosine similarity between the vehicle box and the reference (best of the two mirrors)."""
+    if ref is None:
+        return REF_NEUTRAL
+    return float((ref @ embed(tight(img, box))).max())
 
 
 # ---------- features ----------
@@ -145,7 +201,7 @@ def solid_share(crop):
     return float(near / crop.shape[0] / crop.shape[1])
 
 
-def features(img, box, nveh, frame_flat, frame_lap, persons=()):
+def features(img, box, nveh, frame_flat, frame_lap, persons=(), ref=None):
     h, w = img.shape[:2]
     x0, y0, x1, y1, conf, _ = box
     bw, bh = x1 - x0, y1 - y0
@@ -187,10 +243,11 @@ def features(img, box, nveh, frame_flat, frame_lap, persons=()):
         "person_front": min(front, 1.0),
         "inset": inset_sides(img, box),
         "solid": solid_share(crop),
+        "ref_sim": ref_sim(img, box, ref),
     }
 
 def score(f, W):
-    z = W["bias"] + sum(W["w"][k] * (f[k] - W["mean"].get(k, 0)) / W["std"].get(k, 1) for k in FEATURES)
+    z = W["bias"] + sum(W["w"].get(k, 0) * (f.get(k, REF_NEUTRAL if k == "ref_sim" else 0) - W["mean"].get(k, 0)) / W["std"].get(k, 1) for k in FEATURES)
     return 1 / (1 + math.exp(-z))
 
 
@@ -339,6 +396,8 @@ def main():
             t0, t1, how = 0.0, dur, "whole video (quote not found in a transcript)"
         print(f"   window {t0:.1f}-{t1:.1f}s ({how})", flush=True)
         cands = []
+        ref = reference(qid)
+        print(f"   reference: {'yes' if ref is not None else 'none'}", flush=True)
         for t, img in frames(vpath, t0, t1):
             gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
             small = cv2.resize(gray, (270, 480)) if img.shape[0] > img.shape[1] else cv2.resize(gray, (480, 270))
@@ -349,7 +408,7 @@ def main():
             if not dets:
                 continue
             for d in sorted(dets, key=lambda d: -(d[2] - d[0]) * (d[3] - d[1]) * d[4])[:2]:
-                ft = features(img, d, len(dets), fl, flap, persons)
+                ft = features(img, d, len(dets), fl, flap, persons, ref)
                 cands.append({"t": round(t, 2), "box": [round(v) for v in d[:4]], "cls": VEHICLE[d[5]],
                               "f": {k: round(v, 4) for k, v in ft.items()}, "score": score(ft, W), "_img": img})
         cands.sort(key=lambda c: -c["score"])
@@ -405,7 +464,7 @@ def refeat(labels_path, boxes_manifest, out_path):
         alld = detect(img); persons = [d for d in alld if d[5] == 0]; dets = [d for d in alld if d[5] != 0]
         best = max(dets, key=lambda d: iou(d, box), default=None)
         d = best if best is not None and iou(best, box) > 0.5 else (*box, r["f"]["conf"], 2)
-        ft = features(img, d, max(len(dets), 1), flatness(small), lapvar(gray), persons)
+        ft = features(img, d, max(len(dets), 1), flatness(small), lapvar(gray), persons, reference(r["quest"]))
         rows.append({**r, "f": {k: round(v, 4) for k, v in ft.items()}})
     json.dump({**L, "features": FEATURES, "rows": rows}, open(out_path, "w"), indent=1)
     print(f"{len(rows)}/{len(L['rows'])} rows re-featured -> {out_path}")

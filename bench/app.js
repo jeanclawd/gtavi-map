@@ -12,11 +12,15 @@ const HELP = {
   contrast: "contrast", colorful: "colourfulness", yellow: "caption text in the crop (bright strokes with dark outline)",
   flat: "flat frame (pause map / menu)", others: "other vehicles in frame", person: "share of box covered by people",
   person_front: "people covering the box while standing in front of the vehicle (feet below its middle)", inset: "straight frame edges just outside the box (picture-in-picture inset)", solid: "share of box in one flat colour (container / trailer side)",
+  ref_sim: "shape similarity to a stock picture of the pin's model (grayscale MobileNetV2 cosine; 0.72 when the pin has no reference)",
 };
+const REF_NEUTRAL = 0.72; // same as carpics.py: value of ref_sim for pins without a reference picture
+const fv = (f, k) => (k in f ? f[k] : k === "ref_sim" ? REF_NEUTRAL : 0);
+const wv = (k) => W.w[k] || 0;
 
 function score(f) {
   let z = W.bias;
-  for (const k of FEAT) z += W.w[k] * ((f[k] - (W.mean[k] || 0)) / (W.std[k] || 1));
+  for (const k of FEAT) z += wv(k) * ((fv(f, k) - (W.mean[k] || 0)) / (W.std[k] || 1));
   return 1 / (1 + Math.exp(-z));
 }
 
@@ -46,7 +50,7 @@ function show(id) {
   if (!fr.length) { $("#grid").innerHTML = `<p class="empty">No vehicle detected in this window.</p>`; return; }
   $("#grid").innerHTML = fr.map((f, i) => {
     const l = labels[f.file];
-    const rows = FEAT.map((k) => `<tr><td title="${HELP[k]}">${k}</td><td class="c">${f.f[k].toFixed(3)}</td><td class="c">${(W.w[k] * ((f.f[k] - (W.mean[k] || 0)) / (W.std[k] || 1))).toFixed(2)}</td></tr>`).join("");
+    const rows = FEAT.map((k) => `<tr><td title="${HELP[k]}">${k}</td><td class="c">${fv(f.f, k).toFixed(3)}</td><td class="c">${(wv(k) * ((fv(f.f, k) - (W.mean[k] || 0)) / (W.std[k] || 1))).toFixed(2)}</td></tr>`).join("");
     return `<div class="card ${i === 0 ? "best" : ""} ${l === 1 ? "up" : l === 0 ? "down" : ""}" data-file="${f.file}">
       <span class="rank">#${i + 1}</span>
       <img loading="lazy" src="data/${f.file}" alt="candidate ${i + 1}">
@@ -58,7 +62,7 @@ function show(id) {
 }
 
 function weightsPanel() {
-  $("#weights").innerHTML = FEAT.map((k) => `<label title="${HELP[k]}">${k}<input type="range" min="-60" max="60" step="0.5" value="${W.w[k]}" data-k="${k}"><span>${W.w[k].toFixed(1)}</span></label>`).join("")
+  $("#weights").innerHTML = FEAT.map((k) => `<label title="${HELP[k]}">${k}<input type="range" min="-60" max="60" step="0.5" value="${wv(k)}" data-k="${k}"><span>${wv(k).toFixed(1)}</span></label>`).join("")
     + `<label title="intercept">bias<input type="range" min="-10" max="10" step="0.1" value="${W.bias}" data-k="__bias"><span>${W.bias.toFixed(1)}</span></label>`
     + `<div class="wbtn"><button id="wreset">Reset to ${M.weights.version}</button><button id="wcopy">Copy weights JSON</button></div>`;
 }
