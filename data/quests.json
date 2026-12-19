@@ -1067,5 +1067,56 @@
       "note": "Position from the destination pin in the map frames at 01:15-01:16: two frames matched on the official map and agree within 3 px. Van name, access, tracker and register cost read from the on-screen card ('Bravado Love Fist Youga'); 3 stars from the HUD. Transcript 'Love Fish of All' = Love Fist."
     },
     "added": "2026-12-19"
+  },
+  {
+    "id": "q-ocean-beach-garage-gold-porsche",
+    "title": "Gold Porsche, no tracker (car park, south tip of Vice Beach)",
+    "category": "quest_ride",
+    "text": "The multi-storey car park at the bottom of Vice Beach, by the park at the southern tip. Second floor: the gold Porsche (yellow with a black stripe) is parked there. Hop in: no tracker, so you can register it straight away.",
+    "x": 4657,
+    "y": 4137,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "ytlukeyy on TikTok",
+      "url": "https://www.tiktok.com/@ytlukeyy/video/7718903751217532182",
+      "quote": "First of all we have the Golden Porsche which is so fast and it just looks sick. This spawns inside this car park at the bottom of Vice Beach on the second floor. Hop straight in, it's got no trackers, you can take it and register it straight away.",
+      "note": "Position from the map frames (00:08-00:10, night palette): the zoomed-out 00:10 frame matched on the official map (169 inliers) and the cursor sits at the north end of the park at Vice Beach's southern tip, as in the closer frames; the closer frames did not match, so precision is not set."
+    },
+    "added": "2026-12-19"
+  },
+  {
+    "id": "q-vespucci-island-ferrari-sf90",
+    "title": "Ferrari SF90 with nitrous, no tracker (open garage)",
+    "category": "quest_ride",
+    "text": "Vespucci Island (the oval island in the Rialto Islands chain), north half, west side: the building at the end of the short street north of the bridge road. The garage is already open; the SF90 comes fully upgraded with nitrous and has no tracker. Not the Penumbra FF house on the same island, which is a few doors east.",
+    "x": 4210,
+    "y": 3555,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "ytlukeyy on TikTok",
+      "url": "https://www.tiktok.com/@ytlukeyy/video/7718903751217532182",
+      "quote": "Next up we have this Ferrari SF90, it comes fully equipped with nitrous already. Just come to this building on this island and the garage will be open already so you can just hop straight in. This comes with no tracker and it has literally got so many upgrades on it already.",
+      "note": "Placed by hand from the tilted map frames (00:22-00:24): the island is crossed by the bridge road with a north lobe and a south lobe ending in a loop road, Catalan Island to the west, which fits only Vespucci Island; the destination pin sits in the north-west part of the north lobe. Automatic matching failed (3D tilt). Rough, within ~30 px."
+    },
+    "added": "2026-12-19"
+  },
+  {
+    "id": "q-panos-plaza-garage-bmw",
+    "title": "BMW with an art livery, no tracker (Panos Plaza car park)",
+    "category": "quest_ride",
+    "text": "Panos Plaza, on the waterfront next to downtown Vice City (north of Sahara Arena). Enter the car park and turn right: the BMW with the art livery is right there. No tracker: hop in and register it. Handles well and is very fast.",
+    "x": 3946,
+    "y": 3774,
+    "done": false,
+    "status": "unconfirmed",
+    "source": {
+      "name": "ytlukeyy on TikTok",
+      "url": "https://www.tiktok.com/@ytlukeyy/video/7718903751217532182",
+      "quote": "Finally we have this sick BMW, one of my favourite cars in the game right now. It handles really good and it is really really fast. You want to come to Panos Plaza next to Vice City. As soon as you enter the car park just go to your right and it is literally right there for you to just hop straight into, register it as your own",
+      "note": "Position from the map frame at 00:39 (cursor on the in-game 'Panos Plaza' label), matched on the official map; the 00:40 frame did not match, so precision is not set. The poster labels the spot FLAM, north of Sahara Arena."
+    },
+    "added": "2026-12-19"
   }
 ]

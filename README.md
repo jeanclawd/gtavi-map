@@ -87,6 +87,9 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Legendary Carbon RS motorbike hanging in a tree | Between Ambrosia and Belville | vehicle | ☐ |
 | Cultivator Sand King in the Industrial Weed Grow | Breakwater Quarry, north of Big Pine | vehicle | ☐ |
 | Love Fist van + private jet in a hangar | VCIA | vehicle | ☐ |
+| Gold Porsche, no tracker (car park, 2nd floor) | South tip of Vice Beach | vehicle | ☐ |
+| Ferrari SF90 with nitrous, no tracker (open garage) | Vespucci Island | vehicle | ☐ |
+| BMW with an art livery, no tracker (car park) | Panos Plaza, Vice City | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -150,6 +153,9 @@ Seventeenth batch: [uuser8887757288070 on TikTok, "I Turned a Bulletproof Superc
 
 Eighteenth batch: [hazardoushdtv on TikTok, "5 Best Legendary Vehicles in GTA 6"](https://www.tiktok.com/@hazardoushdtv/video/7720805368913317150)
 (2026-12-19): the tree-hung Carbon RS and the VCIA Love Fist hangar matched automatically, the weed-grow Sand King placed by hand; its Peacock Estates Zorusso was already pinned and got it as a fourth source.
+
+Nineteenth batch: [ytlukeyy on TikTok, "Top 3 No Tracker GTA 6 Cars"](https://www.tiktok.com/@ytlukeyy/video/7718903751217532182)
+(2026-12-13): three new no-tracker cars. The Vice Beach Porsche and Panos Plaza BMW matched on one frame each; the Vespucci Island SF90 placed by hand from a tilted map. None repeated an existing pin (the Penumbra FF on Vespucci Island is a different car and house).
 
 ---
 
