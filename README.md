@@ -142,6 +142,9 @@ Fifteenth batch: [schlayerr on TikTok, "This is EVERY Scoop Container Car in GTA
 Sixteenth batch: [mrroflwaffles on TikTok, "ALL *BULLETPROOF* cars in GTA 6"](https://www.tiktok.com/@mrroflwaffles/video/7720644170737601814)
 (2026-12-18): the Grayson SWAT truck placed from the night pause map (one frame matched, checked by eye); the Devil's Rope Gauntlet, Stockyard Windsor, Emancipator Stallion (code 120113) and Peacock Estates Zorusso were already pinned and got it as a second source.
 
+Seventeenth batch: [uuser8887757288070 on TikTok, "I Turned a Bulletproof Supercar Into the Batmobile (Maxed Off-Road Zorrusso Build)"](https://www.tiktok.com/@uuser8887757288070/video/7720687930599034125)
+(2026-12-18): no new pin. A third source for the Peacock Estates Zorusso, with a build tip; its map frames and the sixteenth batch's matched together, so that pin moved 24 px and is now matched.
+
 ---
 
 ## Upstream: LiveBlip
