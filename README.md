@@ -83,6 +83,7 @@ It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. 
 | Scoop container: Dinka Flipside Enduro | South-west Lummox County, winding road | vehicle | ☐ |
 | Scoop container: AMG-style sedan | Vice Beach baseball field | vehicle | ☐ |
 | Scoop container: four-wheeler (west Vice City junkyard) | Junkyard, west Vice City | vehicle | ☐ |
+| Bulletproof SWAT truck (Brigade), evening police raid | Grayson | vehicle | ☐ |
 
 Source for the first batch: [luko on TikTok, "best suppressed weapons in GTA 6"](https://www.tiktok.com/@lukogta/video/7714441696712330510)
 (2026-12-01). To place the pins, the video's in-game map frames were matched to the official map with the same SIFT
@@ -137,6 +138,9 @@ Fourteenth batch: [jjfocusgta on TikTok, "5 SECRET Legendary Item Locations in G
 
 Fifteenth batch: [schlayerr on TikTok, "This is EVERY Scoop Container Car in GTA 6!"](https://www.tiktok.com/@schlayerr/video/7718402193748921631)
 (2026-12-12): 17 Scoop container vehicles. Fourteen matched automatically from the pause-map frames (with a matcher that masks the map's fog and tries several scales), nine of them on two or more agreeing frames; Draper Island top, Draper Island quay and Lummox County placed by hand.
+
+Sixteenth batch: [mrroflwaffles on TikTok, "ALL *BULLETPROOF* cars in GTA 6"](https://www.tiktok.com/@mrroflwaffles/video/7720644170737601814)
+(2026-12-18): the Grayson SWAT truck placed from the night pause map (one frame matched, checked by eye); the Devil's Rope Gauntlet, Stockyard Windsor, Emancipator Stallion (code 120113) and Peacock Estates Zorusso were already pinned and got it as a second source.
 
 ---
 
