@@ -1,5 +1,7 @@
 # Leonida Side Quests
 
+[![Map of Leonida covered in quest pins, next to the title Leonida Side Quests](icons/thumbnail.jpg)](https://jeanclawd.github.io/gtavi-map/)
+
 A personal GTA VI side-quest tracker: where to find the best guns and vehicles in Leonida, and how far along I am.
 It is a fork of [LiveBlip](https://github.com/eeebuilds/gtavimap) by eeebuilds. Everything LiveBlip does still works, described below.
 
@@ -227,4 +229,5 @@ Rockstar Games or Take-Two Interactive.
 - Map engine: Leaflet 1.9.4 (`vendor/leaflet`, BSD-2 licence).
 - Device linking: PeerJS 1.5.4 (`vendor/peerjs`, MIT licence), loaded only when linking is used.
 - `scripts/make_preview.py` builds a single-file copy of the page for previews.
+- `scripts/make_thumbnail.py` renders the link-preview image (`icons/thumbnail.jpg`) from the app. Needs Playwright and Chrome.
 - `scripts/mapshots.py` reads shop positions out of screenshots of the in-game map (needs `opencv-python-headless` and `numpy`).
